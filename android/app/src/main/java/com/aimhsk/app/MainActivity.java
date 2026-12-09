@@ -48,8 +48,8 @@ import java.util.Locale;
 public class MainActivity extends Activity implements TextToSpeech.OnInitListener {
 
     private static final String PREFS_NAME = "aimhsk_prefs";
-    private static final String KEY_SERVER_URL = "server_url_v2";
-    private static final String DEFAULT_PROD_URL = "http://192.168.1.13:3001";
+    private static final String KEY_SERVER_URL = "server_url_v3";
+    private static final String DEFAULT_PROD_URL = "https://aim-hsk.vercel.app";
     private static final String DEFAULT_LAN_URL = "http://192.168.1.13:3001";
     private static final String DEFAULT_EMU_URL = "http://10.0.2.2:3001";
     private static final int FILE_CHOOSER_REQUEST_CODE = 1001;
