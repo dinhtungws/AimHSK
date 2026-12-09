@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Be_Vietnam_Pro, Itim } from "next/font/google";
+import { Be_Vietnam_Pro, Lora, Noto_Serif_SC } from "next/font/google";
 import { getServerSession } from "next-auth";
 import type { ReactNode } from "react";
 import { ChatAssistant } from "@/components/chat/ChatAssistant";
@@ -21,15 +21,22 @@ const bodyFont = Be_Vietnam_Pro({
   display: "swap",
 });
 
-const displayFont = Itim({
+const displayFont = Lora({
   subsets: ["latin", "vietnamese"],
-  weight: ["400"],
+  weight: ["600", "700"],
   variable: "--font-display",
   display: "swap",
 });
 
+const hanziFont = Noto_Serif_SC({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-hanzi",
+  display: "swap",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#DC2626",
+  themeColor: "#C4241E",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -50,7 +57,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const session = await getServerSession(authOptions).catch(() => null);
 
   return (
-    <html lang="vi" className={`${bodyFont.variable} ${displayFont.variable}`} suppressHydrationWarning>
+    <html lang="vi" className={`${bodyFont.variable} ${displayFont.variable} ${hanziFont.variable}`} suppressHydrationWarning>
       <body className="graph-paper flex min-h-screen flex-col">
         <AuthProvider session={session}>
           <ThemeProvider>

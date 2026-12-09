@@ -54,12 +54,14 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b-2 border-ink bg-card/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+      <div aria-hidden="true" className="imperial-stripe h-1 w-full" />
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5">
         {/* Logo */}
         <Link href="/" className="group flex shrink-0 items-center gap-1.5 font-display text-lg font-bold text-ink sm:gap-2 sm:text-xl">
           <MascotSvg className="mascot-wiggle h-8 w-8 sm:h-9 sm:w-9" />
           <span className="transition-colors group-hover:text-brand">{SITE_NAME}</span>
-          <span className="hidden rounded-md border-2 border-ink bg-accent px-1.5 py-0.5 text-[11px] font-bold text-zinc-950 transition-transform duration-200 group-hover:-rotate-3 sm:inline">
+          <span className="seal-stamp h-6 w-6 text-xs" aria-hidden="true">汉</span>
+          <span className="hidden rounded-md border-2 border-ink bg-accent/90 px-1.5 py-0.5 text-[11px] font-bold text-zinc-950 transition-transform duration-200 group-hover:-rotate-2 sm:inline">
             HSK 1→4
           </span>
         </Link>
@@ -73,7 +75,7 @@ export function Navbar() {
               className={cn(
                 "relative rounded-xl border-2 px-3 py-1.5 text-sm font-semibold transition-all duration-200 active:translate-y-[1px]",
                 isActive(item.href)
-                  ? "border-ink bg-accent text-zinc-950 shadow-neo-sm"
+                  ? "border-ink bg-brand text-amber-50 shadow-neo-sm"
                   : "border-transparent text-ink hover:-translate-y-[1px] hover:border-ink hover:bg-paper hover:shadow-neo-sm",
               )}
             >

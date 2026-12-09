@@ -5,9 +5,13 @@ import { SITE_NAME, SITE_TAGLINE } from "@/lib/constants";
 export function Footer() {
   return (
     <footer className="mt-12 border-t-2 border-ink bg-card pb-24 lg:mt-16 lg:pb-0">
+      <div aria-hidden="true" className="imperial-stripe h-1 w-full" />
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
         <div>
-          <p className="font-display text-lg font-bold">{SITE_NAME}</p>
+          <p className="flex items-center gap-2 font-display text-lg font-bold">
+            <span>{SITE_NAME}</span>
+            <span className="seal-stamp h-6 w-6 text-xs" aria-hidden="true">汉</span>
+          </p>
           <p className="mt-1 text-sm text-muted">{SITE_TAGLINE}</p>
           <p className="mt-3 text-xs text-muted">
             {dataMeta.lessons} bài từ vựng HSK · {dataMeta.grammarTopics} chuyên đề ngữ pháp · {dataMeta.sounds} mục

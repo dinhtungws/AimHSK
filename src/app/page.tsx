@@ -48,27 +48,32 @@ export default async function HomePage({
         </Card>
       ) : null}
 
-      {/* Hero Editorial Card */}
-      <section className="neo-card relative overflow-hidden p-5 sm:p-8">
+      {/* Hero Quốc Triều Trung Hoa (Thủy Mặc & Chu Sa) */}
+      <section className="chinese-frame relative overflow-hidden rounded-2xl p-5 sm:p-8">
+        <div aria-hidden="true" className="imperial-stripe absolute inset-x-0 top-0 h-1.5" />
+        {/* Họa tiết mây lành & chữ Hán thủy mặc mờ phía sau */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full bg-rose-400/20 blur-2xl"
-        />
+          className="pointer-events-none absolute -right-4 -top-2 select-none font-hanzi text-[120px] font-bold leading-none text-brand/[0.06] sm:text-[180px]"
+        >
+          漢語
+        </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-16 left-1/3 h-44 w-44 rounded-full bg-amber-300/25 blur-2xl"
+          className="pointer-events-none absolute -bottom-16 left-1/3 h-44 w-44 rounded-full bg-accent/20 blur-2xl"
         />
 
-        <div className="relative grid items-center gap-6 md:grid-cols-[1fr_auto]">
+        <div className="relative grid items-center gap-6 pt-1 md:grid-cols-[1fr_auto]">
           <div className="motion-stagger space-y-4">
             <div className="flex flex-wrap items-center gap-2">
-              <Badge className="inline-flex items-center gap-1.5 bg-accent">
+              <span className="seal-stamp h-7 px-2 text-xs">汉语</span>
+              <Badge className="inline-flex items-center gap-1.5 bg-accent/90 text-zinc-950">
                 <SparklesIcon className="h-3.5 w-3.5" />
                 Chuẩn HSK 1 → HSK 4 · Pinyin · Hán–Việt
               </Badge>
-              <Badge className="bg-emerald-300">Miễn phí bài 1 mọi cấp</Badge>
+              <Badge className="bg-jade text-white">Miễn phí bài 1 mọi cấp</Badge>
             </div>
-            <h1 className="text-3xl font-bold leading-[1.15] sm:text-5xl">
+            <h1 className="text-3xl font-bold leading-[1.18] sm:text-5xl">
               Chinh phục tiếng Trung từ <span className="highlight-pill motion-highlight-pop">HSK 1</span> đến{" "}
               <span className="highlight-pill motion-highlight-pop">HSK 4</span>
             </h1>
@@ -79,11 +84,11 @@ export default async function HomePage({
               Đấu trường Sprite-Stacking 3D cổ trang.
             </p>
             <div className="flex flex-wrap gap-2.5 pt-1 sm:gap-3">
-              <Link href="/roadmap" className="group neo-btn min-h-[46px] bg-ink px-5 py-2.5 text-sm text-card">
+              <Link href="/roadmap" className="group neo-btn min-h-[46px] bg-brand px-5 py-2.5 text-sm text-amber-50">
                 Bắt đầu theo lộ trình <span className="arrow-nudge">→</span>
               </Link>
-              <Link href="/battle" className="neo-btn min-h-[46px] bg-brand px-5 py-2.5 text-sm text-white">
-                <SwordsIcon className="h-4 w-4" />
+              <Link href="/battle" className="neo-btn min-h-[46px] bg-ink px-5 py-2.5 text-sm text-amber-100">
+                <SwordsIcon className="h-4 w-4 text-accent" />
                 Vào Đấu trường 3D
               </Link>
               {!user ? (
@@ -94,11 +99,13 @@ export default async function HomePage({
             </div>
           </div>
 
+          {/* Cổng Nguyệt Động (月洞门 — Moon Gate) chứa linh vật Gấu Trúc */}
           <div className="hidden flex-col items-center gap-2.5 md:flex">
-            <div className="flex h-36 w-36 items-center justify-center rounded-3xl border-2 border-ink bg-paper shadow-neo">
+            <div className="relative flex h-40 w-40 items-center justify-center rounded-full border-2 border-ink bg-gradient-to-b from-amber-50 to-rose-50/70 shadow-neo ring-4 ring-accent/35 dark:from-stone-900 dark:to-red-950/50">
               <MascotSvg float className="h-28 w-28 drop-shadow-[3px_4px_0_rgb(var(--c-ink))]" />
+              <span className="seal-stamp absolute -right-1 -top-1 h-8 w-8 text-sm">学</span>
             </div>
-            <span className="rounded-xl border-2 border-ink bg-accent/85 px-3 py-1 text-xs font-bold text-zinc-950 shadow-neo-sm">
+            <span className="rounded-xl border-2 border-ink bg-accent/90 px-3 py-1 text-xs font-bold text-zinc-950 shadow-neo-sm">
               {dataMeta.lessons} bài HSK · {dataMeta.grammarTopics} ngữ pháp
             </span>
           </div>
@@ -116,15 +123,15 @@ export default async function HomePage({
           <Link href="/battle" className="group block">
             <Card
               interactive
-              className="banner-sheen flex flex-col items-start justify-between gap-5 bg-gradient-to-r from-red-700 via-rose-600 to-amber-500 text-white sm:flex-row sm:items-center"
+              className="banner-sheen flex flex-col items-start justify-between gap-5 bg-gradient-to-r from-[#7F1412] via-[#B91C1C] to-[#B4690E] text-amber-50 sm:flex-row sm:items-center"
             >
               <div className="space-y-1.5">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1 rounded-full border-2 border-ink bg-white px-2.5 py-0.5 text-xs font-bold text-zinc-950 shadow-neo-sm">
-                    <SwordsIcon className="h-3.5 w-3.5 text-rose-600" />
-                    SPRITE STACK 3D · ARENA
+                  <span className="inline-flex items-center gap-1 rounded-full border-2 border-ink bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-zinc-950 shadow-neo-sm">
+                    <SwordsIcon className="h-3.5 w-3.5 text-brand" />
+                    武 · SPRITE STACK 3D ARENA
                   </span>
-                  <span className="text-xs font-semibold text-amber-100">Đấu máy &amp; PvP 1v1 Leo Rank Elo</span>
+                  <span className="text-xs font-semibold text-amber-200">Đấu máy &amp; PvP 1v1 Leo Rank Elo</span>
                 </div>
                 <h2 className="text-2xl font-bold leading-snug sm:text-3xl">
                   Đấu trí chữ Hán — Đáp nhanh trước, tung chiêu 3D!

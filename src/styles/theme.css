@@ -1,39 +1,80 @@
-/* Biến màu theo chủ đề sáng / tối chuẩn tương phản WCAG AA (>= 4.5:1) */
+/* Chủ đề Quốc Triều Trung Hoa (Thủy Mặc · Chu Sa · Lưu Ly · Ngọc Bích) — chuẩn WCAG AA (>= 4.5:1) */
 :root {
-  --c-paper: 250 246 238;   /* #FAF6EE giấy kem ấm */
-  --c-card: 255 255 255;    /* thẻ trắng nổi trên giấy */
-  --c-ink: 24 24 27;        /* #18181B mực đậm */
-  --c-muted: 74 74 84;      /* #4A4A54 chữ phụ tương phản cao >= 7:1 trên trắng */
-  --c-line: 226 218 202;    /* đường kẻ ô ly tinh tế */
-  --c-brand: 220 38 38;     /* đỏ hoàng gia */
-  --c-accent: 245 158 11;   /* vàng hổ phách */
-  --c-indigo: 79 70 229;    /* xanh Oxford indigo (từ UI/UX Pro Max MASTER.md) */
-  --c-good: 22 163 74;      /* xanh thành công */
-  --c-bad: 225 29 72;       /* đỏ cảnh báo */
+  --c-paper: 251 245 234;   /* #FBF5EA Giấy Tuyên (Xuan Rice Paper) */
+  --c-card: 255 253 248;    /* #FFFDF8 Sứ Bạch ấm */
+  --c-ink: 34 23 20;        /* #221714 Mực Tùng Yên (Pine-Soot Ink) */
+  --c-muted: 96 78 68;      /* #604E44 Nâu Thủy Mặc — tương phản cao */
+  --c-line: 224 198 174;    /* #E0C6AE Đường kẻ ô chữ Điền (田字格) */
+  --c-brand: 196 36 30;     /* #C4241E Đỏ Chu Sa (Imperial Vermilion) */
+  --c-accent: 217 154 38;   /* #D99A26 Vàng Lưu Ly (Imperial Gold) */
+  --c-jade: 42 126 108;     /* #2A7E6C Xanh Ngọc Bích (Celadon Jade) */
+  --c-indigo: 46 82 138;    /* #2E528A Xanh Sứ Thanh Hoa */
+  --c-good: 34 128 96;      /* Xanh Ngọc thành công */
+  --c-bad: 196 36 30;       /* Đỏ Chu Sa cảnh báo */
 }
 
 [data-theme="dark"] {
-  --c-paper: 18 20 27;
-  --c-card: 29 33 44;
-  --c-ink: 244 244 248;
-  --c-muted: 182 186 200;   /* tương phản >= 7:1 trên nền tối */
-  --c-line: 44 50 66;
-  --c-brand: 248 113 113;
-  --c-accent: 251 191 36;
-  --c-indigo: 129 140 248;
-  --c-good: 74 222 128;
-  --c-bad: 251 113 133;
+  --c-paper: 22 15 14;      /* #160F0E Tử Cấm Dạ (Lacquer Night) */
+  --c-card: 35 24 22;       /* #231816 Gỗ Sơn Mài tối */
+  --c-ink: 247 239 226;     /* #F7EFE2 Ngà ấm */
+  --c-muted: 196 178 162;   /* Chữ phụ sáng dễ đọc trên nền sơn mài */
+  --c-line: 74 48 42;       /* Đường kẻ ô chữ Điền nền tối */
+  --c-brand: 232 74 64;     /* Đỏ Chu Sa phát sáng */
+  --c-accent: 238 184 74;   /* Vàng Lưu Ly sáng */
+  --c-jade: 74 186 158;     /* Ngọc Bích sáng */
+  --c-indigo: 112 156 224;  /* Thanh Hoa sáng */
+  --c-good: 74 186 158;
+  --c-bad: 244 96 86;
 }
 
-/* Nền giấy kẻ ô nhẹ giống sổ tay học thuật Châu Âu */
+/* Nền giấy tập viết chữ Hán (田字格 — Điền Tự Cách) + ánh Chu Sa & Lưu Ly nhẹ */
 .graph-paper {
   background-color: rgb(var(--c-paper));
   background-image:
-    radial-gradient(circle at 12% 4%, rgb(var(--c-accent) / 0.08), transparent 34%),
-    radial-gradient(circle at 88% 12%, rgb(var(--c-indigo) / 0.07), transparent 36%),
-    linear-gradient(to right, rgb(var(--c-line) / 0.52) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(var(--c-line) / 0.52) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    radial-gradient(circle at 8% 4%, rgb(var(--c-brand) / 0.08), transparent 32%),
+    radial-gradient(circle at 92% 10%, rgb(var(--c-accent) / 0.10), transparent 34%),
+    linear-gradient(to right, rgb(var(--c-line) / 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--c-line) / 0.42) 1px, transparent 1px),
+    linear-gradient(to right, rgb(var(--c-line) / 0.20) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(var(--c-line) / 0.20) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px, 28px 28px, 28px 28px;
+}
+
+/* Triện Ấn Đỏ Trung Hoa (印章 — Red Seal Stamp) */
+.seal-stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgb(var(--c-brand));
+  background-color: rgb(var(--c-brand));
+  color: #fff9f0;
+  font-family: var(--font-hanzi), serif;
+  font-weight: 700;
+  line-height: 1;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 245, 230, 0.45), 2px 2px 0 rgb(var(--c-ink));
+  transform: rotate(-3deg);
+  user-select: none;
+}
+
+/* Khung Cung Đình Quốc Triều (viền mực + chỉ vàng lưu ly bên trong) */
+.chinese-frame {
+  position: relative;
+  border: 2px solid rgb(var(--c-ink));
+  background-color: rgb(var(--c-card));
+  box-shadow:
+    inset 0 0 0 1px rgb(var(--c-accent) / 0.35),
+    4px 4px 0 0 rgb(var(--c-ink));
+}
+
+/* Dải hoa văn đỏ-vàng cung đình ở đỉnh thẻ / thanh điều hướng */
+.imperial-stripe {
+  background: linear-gradient(
+    90deg,
+    rgb(var(--c-brand)) 0%,
+    rgb(var(--c-accent)) 50%,
+    rgb(var(--c-brand)) 100%
+  );
 }
 
 /* Safe area hỗ trợ tai thỏ & thanh điều hướng iPhone / Android */

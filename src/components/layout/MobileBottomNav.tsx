@@ -31,6 +31,7 @@ export function MobileBottomNav() {
       aria-label="Điều hướng nhanh trên điện thoại"
       className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t-2 border-ink bg-card/95 backdrop-blur-md lg:hidden"
     >
+      <div aria-hidden="true" className="imperial-stripe h-0.5 w-full" />
       <div className="mx-auto grid max-w-lg grid-cols-5 gap-1 px-2 pt-1.5">
         {items.map(({ href, label, Icon, exact, accent, badge }) => {
           const active = isActive(href, exact);

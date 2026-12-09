@@ -17,12 +17,14 @@ const config: Config = {
         line: "rgb(var(--c-line) / <alpha-value>)",
         brand: "rgb(var(--c-brand) / <alpha-value>)",
         accent: "rgb(var(--c-accent) / <alpha-value>)",
+        jade: "rgb(var(--c-jade) / <alpha-value>)",
         good: "rgb(var(--c-good) / <alpha-value>)",
         bad: "rgb(var(--c-bad) / <alpha-value>)",
       },
       fontFamily: {
         sans: ["var(--font-body)", "system-ui", "sans-serif"],
-        display: ["var(--font-display)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-hanzi)", "Georgia", "serif"],
+        hanzi: ["var(--font-hanzi)", "serif"],
         mono: ["ui-monospace", "SFMono-Regular", "Consolas", "monospace"],
       },
       boxShadow: {
