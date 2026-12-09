@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
+import { BambooAsset } from "./BambooAsset";
 import type { MinigameMode } from "./LessonMinigame";
 
 interface Minigame25DStageProps {
@@ -237,24 +238,22 @@ export function Minigame25DStage({ mode, score, total, outcome, stepKey }: Minig
         </div>
       ) : null}
 
-      {/* 3. ĐIỀN TỪ: VƯỜN TRÚC XANH 2.5D */}
+      {/* 3. ĐIỀN TỪ: VƯỜN TRÚC XANH 2.5D (phong cách quán trà Trung Hoa) */}
       {mode === "cloze" ? (
-        <div className="relative flex h-full w-full items-end justify-around bg-gradient-to-t from-emerald-200/80 via-[#F4FBF6] to-sky-100/80 px-4 pb-2 dark:from-emerald-950/60 dark:via-card dark:to-stone-900">
+        <div className="relative flex h-full w-full items-end justify-around overflow-hidden bg-gradient-to-b from-[#E3F4E4] via-[#CDEBD0] to-[#A8D8A8] px-3 pb-1 dark:from-emerald-950/70 dark:via-emerald-950/50 dark:to-stone-900">
+          {/* Sàn đá xanh lát gạch */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-7 bg-[repeating-linear-gradient(90deg,#BFE3C2_0_34px,#B2D9B6_34px_36px)] opacity-80" />
           {Array.from({ length: cappedTotal }).map((_, i) => {
             const grown = i < filled;
-            const h = 42 + (i % 3) * 16;
+            const h = 78 + (i % 3) * 14;
             return (
-              <div key={i} className="flex flex-col items-center">
+              <div key={i} className="relative z-10 flex items-end justify-center" style={{ width: 52 }}>
                 {grown ? (
-                  <div className="bb-bamboo flex flex-col items-center" style={{ height: `${h}px` }}>
-                    <div className="flex -space-x-1">
-                      <span className="h-3 w-5 -rotate-12 rounded-full border border-ink bg-gradient-to-r from-emerald-400 to-emerald-600 shadow-sm" />
-                      <span className="h-3 w-5 rotate-12 rounded-full border border-ink bg-gradient-to-r from-emerald-300 to-emerald-500 shadow-sm" />
-                    </div>
-                    <div className="w-3.5 flex-1 rounded-sm border-2 border-ink bg-gradient-to-r from-emerald-300 via-emerald-500 to-emerald-700 shadow-sm" />
+                  <div className="bb-bamboo" style={{ height: h }}>
+                    <BambooAsset height={h} variant={i} />
                   </div>
                 ) : (
-                  <div className="h-2.5 w-3.5 rounded-full border border-ink/50 bg-amber-800/40" />
+                  <div className="mb-1 h-2 w-5 rounded-full bg-[#8CBF8E]/70" />
                 )}
               </div>
             );
