@@ -13,6 +13,12 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from expand_hsk_pack import (
+    EXTRA_ACADEMIC_SOURCES,
+    EXTRA_DICTIONARY_PACK,
+    EXTRA_GRAMMAR_TOPICS,
+    EXTRA_LESSONS,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "src" / "data" / "generated"
@@ -1099,7 +1105,14 @@ def main():
     lessons = []
     dict_map: dict[tuple[str, str], dict] = {}
 
-    for lesson_id, level, title, title_zh, icon, words in LESSON_SPECS:
+    all_lesson_specs = list(LESSON_SPECS) + list(EXTRA_LESSONS)
+    all_grammar_topics = list(GRAMMAR_TOPICS) + list(EXTRA_GRAMMAR_TOPICS)
+    all_extra_dict = list(EXTRA_DICTIONARY) + [
+        (hanzi, pinyin, "từ vựng", level, han_viet, vi)
+        for hanzi, pinyin, han_viet, vi, level in EXTRA_DICTIONARY_PACK
+    ]
+
+    for lesson_id, level, title, title_zh, icon, words in all_lesson_specs:
         word_objs = []
         for idx, (hanzi, pinyin, pos, han_viet, vi, ex_zh, ex_vi) in enumerate(words, start=1):
             word_objs.append(
@@ -1136,7 +1149,7 @@ def main():
             }
         )
 
-    for hanzi, pinyin, pos, level, han_viet, vi in EXTRA_DICTIONARY:
+    for hanzi, pinyin, pos, level, han_viet, vi in all_extra_dict:
         key = (hanzi, pos)
         if key not in dict_map:
             dict_map[key] = {
@@ -1154,7 +1167,7 @@ def main():
     # Validate unique exercise IDs
     ex_ids = set()
     total_ex = 0
-    for topic in GRAMMAR_TOPICS:
+    for topic in all_grammar_topics:
         for ex in topic["exercises"]:
             if ex["id"] in ex_ids:
                 raise ValueError(f"Duplicate exercise id: {ex['id']}")
@@ -1170,18 +1183,14 @@ def main():
         },
         "lessons": len(lessons),
         "lessonWords": sum(len(l["words"]) for l in lessons),
-        "grammarTopics": len(GRAMMAR_TOPICS),
+        "grammarTopics": len(all_grammar_topics),
         "grammarExercises": total_ex,
         "sounds": len(PINYIN_SOUNDS),
-        "sources": [
-            {"name": "HSK Standard Curriculum (1–4)", "owner": "Hanban / CLEC", "url": "https://www.chinesetest.cn/"},
-            {"name": "CC-CEDICT", "owner": "MDBG Open Chinese-English Dictionary", "url": "https://cc-cedict.org/"},
-            {"name": "Hán–Việt & Pinyin Standard", "owner": "AimHSK Curated Vietnamese Edition", "url": "https://github.com/"},
-        ],
+        "sources": EXTRA_ACADEMIC_SOURCES,
     }
 
     (OUT_DIR / "lessons.json").write_text(json.dumps(lessons, ensure_ascii=False, indent=2), encoding="utf-8")
-    (OUT_DIR / "grammar.json").write_text(json.dumps(GRAMMAR_TOPICS, ensure_ascii=False, indent=2), encoding="utf-8")
+    (OUT_DIR / "grammar.json").write_text(json.dumps(all_grammar_topics, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT_DIR / "sounds.json").write_text(json.dumps(PINYIN_SOUNDS, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT_DIR / "dictionary.json").write_text(json.dumps(dictionary, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT_DIR / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -1,30 +1,55 @@
 {
-  "generatedAt": "2026-12-09T00:08:26.450676+00:00",
+  "generatedAt": "2026-12-09T06:08:12.424264+00:00",
   "dictionary": {
-    "total": 399,
-    "with_ipa": 399,
-    "with_definition": 399
+    "total": 482,
+    "with_ipa": 482,
+    "with_definition": 482
   },
-  "lessons": 24,
-  "lessonWords": 240,
-  "grammarTopics": 16,
-  "grammarExercises": 96,
+  "lessons": 32,
+  "lessonWords": 320,
+  "grammarTopics": 20,
+  "grammarExercises": 120,
   "sounds": 52,
   "sources": [
     {
       "name": "HSK Standard Curriculum (1–4)",
-      "owner": "Hanban / CLEC",
+      "owner": "Hanban / CLEC (孔子学院)",
       "url": "https://www.chinesetest.cn/"
     },
     {
-      "name": "CC-CEDICT",
-      "owner": "MDBG Open Chinese-English Dictionary",
+      "name": "CC-CEDICT Open Dictionary",
+      "owner": "MDBG Chinese-English Dictionary",
       "url": "https://cc-cedict.org/"
+    },
+    {
+      "name": "Chinese Grammar Wiki",
+      "owner": "AllSet Learning (HSK 1–4)",
+      "url": "https://resources.allsetlearning.com/chinese/grammar/"
+    },
+    {
+      "name": "Make Me a Hanzi",
+      "owner": "Skritter / Open Stroke Order",
+      "url": "https://github.com/skishore/makemeahanzi"
+    },
+    {
+      "name": "Tatoeba Mandarin Corpus",
+      "owner": "Tatoeba Open Sentences",
+      "url": "https://tatoeba.org/"
+    },
+    {
+      "name": "Peking University CCL Corpus",
+      "owner": "Center for Chinese Linguistics PKU",
+      "url": "http://ccl.pku.edu.cn/"
+    },
+    {
+      "name": "Arch Chinese Pinyin & Strokes",
+      "owner": "Arch Chinese Reference",
+      "url": "https://www.archchinese.com/"
     },
     {
       "name": "Hán–Việt & Pinyin Standard",
       "owner": "AimHSK Curated Vietnamese Edition",
-      "url": "https://github.com/"
+      "url": "https://github.com/dinhtungws/AimHSK"
     }
   ]
 }

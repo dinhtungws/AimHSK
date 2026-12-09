@@ -88,6 +88,14 @@
     "vi": "xe taxi"
   },
   {
+    "w": "出租车",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "chū zū chē",
+    "def": "Hán–Việt: xuất tô xa",
+    "vi": "xe taxi"
+  },
+  {
     "w": "菜",
     "pos": "danh từ",
     "level": "HSK1",
@@ -104,6 +112,14 @@
     "vi": "máy vi tính"
   },
   {
+    "w": "电脑",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "diàn nǎo",
+    "def": "Hán–Việt: điện não",
+    "vi": "máy tính"
+  },
+  {
     "w": "电视",
     "pos": "danh từ",
     "level": "HSK1",
@@ -112,12 +128,28 @@
     "vi": "ti vi"
   },
   {
+    "w": "电视",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "diàn shì",
+    "def": "Hán–Việt: điện thị",
+    "vi": "tivi"
+  },
+  {
     "w": "电影",
     "pos": "danh từ",
     "level": "HSK1",
     "ipa": "diàn yǐng",
     "def": "Hán–Việt: điện ảnh",
     "vi": "phim điện ảnh"
+  },
+  {
+    "w": "电影",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "diàn yǐng",
+    "def": "Hán–Việt: điện ảnh",
+    "vi": "phim ảnh"
   },
   {
     "w": "点",
@@ -192,6 +224,14 @@
     "vi": "máy bay"
   },
   {
+    "w": "飞机",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "fēi jī",
+    "def": "Hán–Việt: phi cơ",
+    "vi": "máy bay"
+  },
+  {
     "w": "分钟",
     "pos": "danh từ",
     "level": "HSK1",
@@ -200,12 +240,28 @@
     "vi": "phút"
   },
   {
+    "w": "风",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "fēng",
+    "def": "Hán–Việt: phong",
+    "vi": "gió"
+  },
+  {
     "w": "高兴",
     "pos": "tính từ",
     "level": "HSK1",
     "ipa": "gāo xìng",
     "def": "Hán–Việt: cao hứng",
     "vi": "vui mừng"
+  },
+  {
+    "w": "高兴",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "gāo xìng",
+    "def": "Hán–Việt: cao hứng",
+    "vi": "vui vẻ"
   },
   {
     "w": "狗",
@@ -408,6 +464,14 @@
     "vi": "xinh đẹp"
   },
   {
+    "w": "漂亮",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "piào liang",
+    "def": "Hán–Việt: phiếu lượng",
+    "vi": "xinh đẹp"
+  },
+  {
     "w": "朋友",
     "pos": "danh từ",
     "level": "HSK1",
@@ -418,6 +482,14 @@
   {
     "w": "苹果",
     "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "píng guǒ",
+    "def": "Hán–Việt: bình quả",
+    "vi": "quả táo"
+  },
+  {
+    "w": "苹果",
+    "pos": "từ vựng",
     "level": "HSK1",
     "ipa": "píng guǒ",
     "def": "Hán–Việt: bình quả",
@@ -464,6 +536,14 @@
     "vi": "quen biết"
   },
   {
+    "w": "认识",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "rèn shi",
+    "def": "Hán–Việt: nhận thức",
+    "vi": "quen biết"
+  },
+  {
     "w": "睡觉",
     "pos": "động từ",
     "level": "HSK1",
@@ -504,6 +584,14 @@
     "vi": "hoa quả, trái cây"
   },
   {
+    "w": "水果",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "shuǐ guǒ",
+    "def": "Hán–Việt: thủy quả",
+    "vi": "hoa quả"
+  },
+  {
     "w": "上午",
     "pos": "danh từ",
     "level": "HSK1",
@@ -534,6 +622,14 @@
     "ipa": "shí",
     "def": "Hán–Việt: thập",
     "vi": "mười"
+  },
+  {
+    "w": "山",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shān",
+    "def": "Hán–Việt: sơn",
+    "vi": "núi"
   },
   {
     "w": "商店",
@@ -578,6 +674,14 @@
   {
     "w": "天气",
     "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "tiān qì",
+    "def": "Hán–Việt: thiên khí",
+    "vi": "thời tiết"
+  },
+  {
+    "w": "天气",
+    "pos": "từ vựng",
     "level": "HSK1",
     "ipa": "tiān qì",
     "def": "Hán–Việt: thiên khí",
@@ -646,6 +750,30 @@
     "ipa": "xià wǔ",
     "def": "Hán–Việt: hạ ngọ",
     "vi": "buổi chiều"
+  },
+  {
+    "w": "下雪",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xià xuě",
+    "def": "Hán–Việt: hạ tuyết",
+    "vi": "tuyết rơi"
+  },
+  {
+    "w": "下雨",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xià yǔ",
+    "def": "Hán–Việt: hạ vũ",
+    "vi": "trời mưa"
+  },
+  {
+    "w": "下雨",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "xià yǔ",
+    "def": "Hán–Việt: hạ vũ",
+    "vi": "trời mưa"
   },
   {
     "w": "现在",
@@ -736,6 +864,14 @@
     "vi": "thích"
   },
   {
+    "w": "喜欢",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "xǐ huan",
+    "def": "Hán–Việt: hỉ hoan",
+    "vi": "thích"
+  },
+  {
     "w": "一",
     "pos": "số từ",
     "level": "HSK1",
@@ -744,8 +880,24 @@
     "vi": "một"
   },
   {
-    "w": "医生",
+    "w": "衣服",
     "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "yī fu",
+    "def": "Hán–Việt: y phục",
+    "vi": "quần áo"
+  },
+  {
+    "w": "衣服",
+    "pos": "từ vựng",
+    "level": "HSK1",
+    "ipa": "yī fu",
+    "def": "Hán–Việt: y phục",
+    "vi": "quần áo"
+  },
+  {
+    "w": "医生",
+    "pos": "từ vựng",
     "level": "HSK1",
     "ipa": "yī shēng",
     "def": "Hán–Việt: y sinh",
@@ -754,6 +906,14 @@
   {
     "w": "医院",
     "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "yī yuàn",
+    "def": "Hán–Việt: y viện",
+    "vi": "bệnh viện"
+  },
+  {
+    "w": "医院",
+    "pos": "từ vựng",
     "level": "HSK1",
     "ipa": "yī yuàn",
     "def": "Hán–Việt: y viện",
@@ -888,6 +1048,14 @@
     "vi": "giúp đỡ"
   },
   {
+    "w": "帮助",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "bāng zhù",
+    "def": "Hán–Việt: bang trợ",
+    "vi": "giúp đỡ"
+  },
+  {
     "w": "宾馆",
     "pos": "danh từ",
     "level": "HSK2",
@@ -904,6 +1072,14 @@
     "vi": "so với"
   },
   {
+    "w": "比赛",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "bǐ sài",
+    "def": "Hán–Việt: tỉ tái",
+    "vi": "trận đấu, cuộc thi"
+  },
+  {
     "w": "穿",
     "pos": "động từ",
     "level": "HSK2",
@@ -917,7 +1093,15 @@
     "level": "HSK2",
     "ipa": "chàng gē",
     "def": "Hán–Việt: xướng ca",
-    "vi": "ca hát"
+    "vi": "hát"
+  },
+  {
+    "w": "唱歌",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "chàng gē",
+    "def": "Hán–Việt: xướng ca",
+    "vi": "hát"
   },
   {
     "w": "长",
@@ -984,6 +1168,14 @@
     "vi": "chơi bóng rổ"
   },
   {
+    "w": "打篮球",
+    "pos": "cụm ĐT",
+    "level": "HSK2",
+    "ipa": "dǎ lán qiú",
+    "def": "Hán–Việt: đả lam cầu",
+    "vi": "chơi bóng rổ"
+  },
+  {
     "w": "房间",
     "pos": "danh từ",
     "level": "HSK2",
@@ -998,6 +1190,14 @@
     "ipa": "fú wù yuán",
     "def": "Hán–Việt: phục vụ viên",
     "vi": "nhân viên phục vụ"
+  },
+  {
+    "w": "发烧",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "fā shāo",
+    "def": "Hán–Việt: phát thiêu",
+    "vi": "bị sốt"
   },
   {
     "w": "非常",
@@ -1088,6 +1288,14 @@
     "vi": "chiếc (áo), việc"
   },
   {
+    "w": "健康",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "jiàn kāng",
+    "def": "Hán–Việt: kiện khang",
+    "vi": "khỏe mạnh"
+  },
+  {
     "w": "教室",
     "pos": "danh từ",
     "level": "HSK2",
@@ -1098,6 +1306,14 @@
   {
     "w": "介绍",
     "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "jiè shào",
+    "def": "Hán–Việt: giới thiệu",
+    "vi": "giới thiệu"
+  },
+  {
+    "w": "介绍",
+    "pos": "từ vựng",
     "level": "HSK2",
     "ipa": "jiè shào",
     "def": "Hán–Việt: giới thiệu",
@@ -1166,6 +1382,14 @@
     "ipa": "kuài lè",
     "def": "Hán–Việt: khoái lạc",
     "vi": "vui vẻ, hạnh phúc"
+  },
+  {
+    "w": "看电影",
+    "pos": "cụm ĐT",
+    "level": "HSK2",
+    "ipa": "kàn diàn yǐng",
+    "def": "Hán–Việt: khán điện ảnh",
+    "vi": "xem phim"
   },
   {
     "w": "咖啡",
@@ -1304,6 +1528,14 @@
     "vi": "chạy bộ"
   },
   {
+    "w": "跑步",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "pǎo bù",
+    "def": "Hán–Việt: bào bộ",
+    "vi": "chạy bộ"
+  },
+  {
     "w": "晴",
     "pos": "tính từ",
     "level": "HSK2",
@@ -1368,12 +1600,28 @@
     "vi": "cơ thể, sức khỏe"
   },
   {
+    "w": "身体",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "shēn tǐ",
+    "def": "Hán–Việt: thân thể",
+    "vi": "cơ thể, sức khỏe"
+  },
+  {
     "w": "生病",
     "pos": "động từ",
     "level": "HSK2",
     "ipa": "shēng bìng",
     "def": "Hán–Việt: sinh bệnh",
     "vi": "bị ốm, đổ bệnh"
+  },
+  {
+    "w": "生病",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "shēng bìng",
+    "def": "Hán–Việt: sinh bệnh",
+    "vi": "bị ốm"
   },
   {
     "w": "手表",
@@ -1413,11 +1661,35 @@
     "level": "HSK2",
     "ipa": "tiào wǔ",
     "def": "Hán–Việt: khiêu vũ",
+    "vi": "nhảy, múa"
+  },
+  {
+    "w": "跳舞",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "tiào wǔ",
+    "def": "Hán–Việt: khiêu vũ",
     "vi": "nhảy múa"
+  },
+  {
+    "w": "头疼",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "tóu téng",
+    "def": "Hán–Việt: đầu đông",
+    "vi": "đau đầu"
   },
   {
     "w": "踢足球",
     "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "tī zú qiú",
+    "def": "Hán–Việt: thích túc cầu",
+    "vi": "đá bóng"
+  },
+  {
+    "w": "踢足球",
+    "pos": "cụm ĐT",
     "level": "HSK2",
     "ipa": "tī zú qiú",
     "def": "Hán–Việt: thích túc cầu",
@@ -1442,6 +1714,14 @@
   {
     "w": "休息",
     "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "xiū xi",
+    "def": "Hán–Việt: hưu tức",
+    "vi": "nghỉ ngơi"
+  },
+  {
+    "w": "休息",
+    "pos": "từ vựng",
     "level": "HSK2",
     "ipa": "xiū xi",
     "def": "Hán–Việt: hưu tức",
@@ -1528,8 +1808,24 @@
     "vi": "ý nghĩa, thú vị"
   },
   {
+    "w": "游戏",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "yóu xì",
+    "def": "Hán–Việt: du hí",
+    "vi": "trò chơi, game"
+  },
+  {
     "w": "游泳",
     "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "yóu yǒng",
+    "def": "Hán–Việt: du vịnh",
+    "vi": "bơi lội"
+  },
+  {
+    "w": "游泳",
+    "pos": "từ vựng",
     "level": "HSK2",
     "ipa": "yóu yǒng",
     "def": "Hán–Việt: du vịnh",
@@ -1542,6 +1838,22 @@
     "ipa": "yùn dòng",
     "def": "Hán–Việt: vận động",
     "vi": "tập thể dục, thể thao"
+  },
+  {
+    "w": "运动",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "yùn dòng",
+    "def": "Hán–Việt: vận động",
+    "vi": "vận động, thể thao"
+  },
+  {
+    "w": "医生",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "yī shēng",
+    "def": "Hán–Việt: y sinh",
+    "vi": "bác sĩ"
   },
   {
     "w": "阴",
@@ -1600,6 +1912,14 @@
     "vi": "chuẩn bị"
   },
   {
+    "w": "准备",
+    "pos": "từ vựng",
+    "level": "HSK2",
+    "ipa": "zhǔn bèi",
+    "def": "Hán–Việt: chuẩn bị",
+    "vi": "chuẩn bị"
+  },
+  {
     "w": "变化",
     "pos": "danh từ",
     "level": "HSK3",
@@ -1648,6 +1968,14 @@
     "vi": "thành phố"
   },
   {
+    "w": "城市",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "chéng shì",
+    "def": "Hán–Việt: thành thị",
+    "vi": "thành phố"
+  },
+  {
     "w": "春天",
     "pos": "danh từ",
     "level": "HSK3",
@@ -1680,6 +2008,14 @@
     "vi": "thông minh"
   },
   {
+    "w": "电子邮件",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "diàn zǐ yóu jiàn",
+    "def": "Hán–Việt: điện tử bưu kiện",
+    "vi": "email, thư điện tử"
+  },
+  {
     "w": "带",
     "pos": "động từ",
     "level": "HSK3",
@@ -1704,12 +2040,28 @@
     "vi": "bản đồ"
   },
   {
+    "w": "地图",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "dì tú",
+    "def": "Hán–Việt: địa đồ",
+    "vi": "bản đồ"
+  },
+  {
     "w": "担心",
     "pos": "động từ",
     "level": "HSK3",
     "ipa": "dān xīn",
     "def": "Hán–Việt: đam tâm",
     "vi": "lo lắng"
+  },
+  {
+    "w": "导游",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "dǎo yóu",
+    "def": "Hán–Việt: đạo du",
+    "vi": "hướng dẫn viên"
   },
   {
     "w": "放",
@@ -1728,6 +2080,14 @@
     "vi": "ôn tập"
   },
   {
+    "w": "发短信",
+    "pos": "cụm ĐT",
+    "level": "HSK3",
+    "ipa": "fā duǎn xìn",
+    "def": "Hán–Việt: phát đoản tín",
+    "vi": "gửi tin nhắn"
+  },
+  {
     "w": "发现",
     "pos": "động từ",
     "level": "HSK3",
@@ -1741,7 +2101,31 @@
     "level": "HSK3",
     "ipa": "fāng biàn",
     "def": "Hán–Việt: phương tiện",
-    "vi": "thuận tiện"
+    "vi": "tiện lợi, thuận tiện"
+  },
+  {
+    "w": "方便",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "fāng biàn",
+    "def": "Hán–Việt: phương tiện",
+    "vi": "tiện lợi"
+  },
+  {
+    "w": "分享",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "fēn xiǎng",
+    "def": "Hán–Việt: phân hưởng",
+    "vi": "chia sẻ"
+  },
+  {
+    "w": "风景",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "fēng jǐng",
+    "def": "Hán–Việt: phong cảnh",
+    "vi": "phong cảnh"
   },
   {
     "w": "关心",
@@ -1816,12 +2200,12 @@
     "vi": "hộ chiếu"
   },
   {
-    "w": "健康",
-    "pos": "tính từ",
+    "w": "护照",
+    "pos": "từ vựng",
     "level": "HSK3",
-    "ipa": "jiàn kāng",
-    "def": "Hán–Việt: kiện khang",
-    "vi": "khỏe mạnh"
+    "ipa": "hù zhào",
+    "def": "Hán–Việt: hộ chiếu",
+    "vi": "hộ chiếu"
   },
   {
     "w": "借",
@@ -1854,6 +2238,22 @@
     "ipa": "jiǎn dān",
     "def": "Hán–Việt: giản đơn",
     "vi": "đơn giản"
+  },
+  {
+    "w": "酒店",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "jiǔ diàn",
+    "def": "Hán–Việt: tửu điếm",
+    "vi": "khách sạn"
+  },
+  {
+    "w": "酒店",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "jiǔ diàn",
+    "def": "Hán–Việt: tửu điếm",
+    "vi": "khách sạn"
   },
   {
     "w": "决定",
@@ -1944,12 +2344,36 @@
     "vi": "lịch sử"
   },
   {
+    "w": "历史",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "lì shǐ",
+    "def": "Hán–Việt: lịch sử",
+    "vi": "lịch sử"
+  },
+  {
     "w": "邻居",
     "pos": "danh từ",
     "level": "HSK3",
     "ipa": "lín jū",
     "def": "Hán–Việt: lân cư",
     "vi": "hàng xóm"
+  },
+  {
+    "w": "旅游",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "lǚ yóu",
+    "def": "Hán–Việt: lữ du",
+    "vi": "du lịch"
+  },
+  {
+    "w": "密码",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "mì mǎ",
+    "def": "Hán–Việt: mật mã",
+    "vi": "mật khẩu"
   },
   {
     "w": "明白",
@@ -2136,6 +2560,38 @@
     "vi": "văn hóa"
   },
   {
+    "w": "文化",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "wén huà",
+    "def": "Hán–Việt: văn hóa",
+    "vi": "văn hóa"
+  },
+  {
+    "w": "网络",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "wǎng luò",
+    "def": "Hán–Việt: võng lạc",
+    "vi": "mạng internet"
+  },
+  {
+    "w": "网络",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "wǎng luò",
+    "def": "Hán–Việt: võng lạc",
+    "vi": "mạng internet"
+  },
+  {
+    "w": "下载",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "xià zài",
+    "def": "Hán–Việt: hạ tải",
+    "vi": "tải xuống"
+  },
+  {
     "w": "校长",
     "pos": "danh từ",
     "level": "HSK3",
@@ -2176,6 +2632,22 @@
     "vi": "thói quen, quen với"
   },
   {
+    "w": "行李",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "xíng li",
+    "def": "Hán–Việt: hành lý",
+    "vi": "hành lý"
+  },
+  {
+    "w": "行李",
+    "pos": "từ vựng",
+    "level": "HSK3",
+    "ipa": "xíng li",
+    "def": "Hán–Việt: hành lý",
+    "vi": "hành lý"
+  },
+  {
     "w": "行李箱",
     "pos": "danh từ",
     "level": "HSK3",
@@ -2206,6 +2678,14 @@
     "ipa": "yí dìng",
     "def": "Hán–Việt: nhất định",
     "vi": "nhất định"
+  },
+  {
+    "w": "预订",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "yù dìng",
+    "def": "Hán–Việt: dự định",
+    "vi": "đặt trước"
   },
   {
     "w": "要求",
@@ -2344,6 +2824,22 @@
     "vi": "diễn đạt, bày tỏ"
   },
   {
+    "w": "半途而废",
+    "pos": "thành ngữ",
+    "level": "HSK4",
+    "ipa": "bàn tú ér fèi",
+    "def": "Hán–Việt: bán đồ nhi phế",
+    "vi": "bỏ dở giữa chừng"
+  },
+  {
+    "w": "半途而废",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "bàn tú ér fèi",
+    "def": "Hán–Việt: bán đồ nhi phế",
+    "vi": "bỏ dở giữa chừng"
+  },
+  {
     "w": "报名",
     "pos": "động từ",
     "level": "HSK4",
@@ -2394,6 +2890,14 @@
   {
     "w": "成功",
     "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "chéng gōng",
+    "def": "Hán–Việt: thành công",
+    "vi": "thành công"
+  },
+  {
+    "w": "成功",
+    "pos": "từ vựng",
     "level": "HSK4",
     "ipa": "chéng gōng",
     "def": "Hán–Việt: thành công",
@@ -2560,6 +3064,22 @@
     "vi": "khích lệ, động viên"
   },
   {
+    "w": "鼓励",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "gǔ lì",
+    "def": "Hán–Việt: cổ lệ",
+    "vi": "khích lệ"
+  },
+  {
+    "w": "环境",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "huán jìng",
+    "def": "Hán–Việt: hoàn cảnh",
+    "vi": "môi trường"
+  },
+  {
     "w": "获得",
     "pos": "động từ",
     "level": "HSK4",
@@ -2600,12 +3120,36 @@
     "vi": "kết quả"
   },
   {
+    "w": "节约",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jié yuē",
+    "def": "Hán–Việt: tiết ước",
+    "vi": "tiết kiệm"
+  },
+  {
     "w": "坚持",
     "pos": "động từ",
     "level": "HSK4",
     "ipa": "jiān chí",
     "def": "Hán–Việt: kiên trì",
     "vi": "kiên trì"
+  },
+  {
+    "w": "坚持",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "jiān chí",
+    "def": "Hán–Việt: kiên trì",
+    "vi": "kiên trì"
+  },
+  {
+    "w": "坚持不懈",
+    "pos": "thành ngữ",
+    "level": "HSK4",
+    "ipa": "jiān chí bú xiè",
+    "def": "Hán–Việt: kiên trì bất giải",
+    "vi": "kiên trì không ngừng"
   },
   {
     "w": "将来",
@@ -2622,6 +3166,14 @@
     "ipa": "jiāo liú",
     "def": "Hán–Việt: giao lưu",
     "vi": "giao lưu, trao đổi"
+  },
+  {
+    "w": "骄傲",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "jiāo ào",
+    "def": "Hán–Việt: kiêu ngạo",
+    "vi": "tự hào; kiêu ngạo"
   },
   {
     "w": "解释",
@@ -2672,6 +3224,14 @@
     "vi": "tiếp tục"
   },
   {
+    "w": "竞争",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jìng zhēng",
+    "def": "Hán–Việt: cạnh tranh",
+    "vi": "cạnh tranh"
+  },
+  {
     "w": "及时",
     "pos": "tính từ",
     "level": "HSK4",
@@ -2720,8 +3280,24 @@
     "vi": "kinh tế"
   },
   {
+    "w": "经济",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "jīng jì",
+    "def": "Hán–Việt: kinh tế",
+    "vi": "kinh tế"
+  },
+  {
     "w": "经验",
     "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jīng yàn",
+    "def": "Hán–Việt: kinh nghiệm",
+    "vi": "kinh nghiệm"
+  },
+  {
+    "w": "经验",
+    "pos": "từ vựng",
     "level": "HSK4",
     "ipa": "jīng yàn",
     "def": "Hán–Việt: kinh nghiệm",
@@ -2760,6 +3336,14 @@
     "vi": "trôi chảy, lưu loát"
   },
   {
+    "w": "礼貌",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "lǐ mào",
+    "def": "Hán–Việt: lễ mạo",
+    "vi": "lễ phép, lịch sự"
+  },
+  {
     "w": "明显",
     "pos": "tính từ",
     "level": "HSK4",
@@ -2774,6 +3358,14 @@
     "ipa": "mù biāo",
     "def": "Hán–Việt: mục tiêu",
     "vi": "mục tiêu"
+  },
+  {
+    "w": "马马虎虎",
+    "pos": "thành ngữ",
+    "level": "HSK4",
+    "ipa": "mǎ mǎ hū hū",
+    "def": "Hán–Việt: mã mã hổ hổ",
+    "vi": "tạm tạm, qua loa"
   },
   {
     "w": "耐心",
@@ -2846,6 +3438,22 @@
     "ipa": "rán ér",
     "def": "Hán–Việt: nhiên nhi",
     "vi": "tuy nhiên"
+  },
+  {
+    "w": "入乡随俗",
+    "pos": "thành ngữ",
+    "level": "HSK4",
+    "ipa": "rù xiāng suí sú",
+    "def": "Hán–Việt: nhập hương tùy tục",
+    "vi": "nhập gia tùy tục"
+  },
+  {
+    "w": "入乡随俗",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "rù xiāng suí sú",
+    "def": "Hán–Việt: nhập hương tùy tục",
+    "vi": "nhập gia tùy tục"
   },
   {
     "w": "社会",
@@ -2968,6 +3576,14 @@
     "vi": "bất kể, dù cho"
   },
   {
+    "w": "污染",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "wū rǎn",
+    "def": "Hán–Việt: ô nhiễm",
+    "vi": "ô nhiễm"
+  },
+  {
     "w": "效果",
     "pos": "danh từ",
     "level": "HSK4",
@@ -3032,12 +3648,36 @@
     "vi": "ấn tượng"
   },
   {
+    "w": "印象",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "yìn xiàng",
+    "def": "Hán–Việt: ấn tượng",
+    "vi": "ấn tượng"
+  },
+  {
     "w": "压力",
     "pos": "danh từ",
     "level": "HSK4",
     "ipa": "yā lì",
     "def": "Hán–Việt: áp lực",
     "vi": "áp lực"
+  },
+  {
+    "w": "一举两得",
+    "pos": "thành ngữ",
+    "level": "HSK4",
+    "ipa": "yī jǔ liǎng dé",
+    "def": "Hán–Việt: nhất cử lưỡng đắc",
+    "vi": "một công đôi việc"
+  },
+  {
+    "w": "一举两得",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "yī jǔ liǎng dé",
+    "def": "Hán–Việt: nhất cử lưỡng đắc",
+    "vi": "một công đôi việc"
   },
   {
     "w": "因此",
@@ -3104,6 +3744,14 @@
     "vi": "nổi tiếng"
   },
   {
+    "w": "支持",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zhī chí",
+    "def": "Hán–Việt: chi trì",
+    "vi": "ủng hộ, hỗ trợ"
+  },
+  {
     "w": "只要",
     "pos": "liên từ",
     "level": "HSK4",
@@ -3128,6 +3776,14 @@
     "vi": "trách nhiệm"
   },
   {
+    "w": "责任",
+    "pos": "từ vựng",
+    "level": "HSK4",
+    "ipa": "zé rèn",
+    "def": "Hán–Việt: trách nhiệm",
+    "vi": "trách nhiệm"
+  },
+  {
     "w": "自信",
     "pos": "tính từ",
     "level": "HSK4",
@@ -3138,6 +3794,14 @@
   {
     "w": "尊重",
     "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zūn zhòng",
+    "def": "Hán–Việt: tôn trọng",
+    "vi": "tôn trọng"
+  },
+  {
+    "w": "尊重",
+    "pos": "từ vựng",
     "level": "HSK4",
     "ipa": "zūn zhòng",
     "def": "Hán–Việt: tôn trọng",

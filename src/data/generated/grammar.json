@@ -1802,5 +1802,385 @@
         "explanation": "是 + 妈妈 + 亲手做的 nhấn mạnh người thực hiện."
       }
     ]
+  },
+  {
+    "slug": "hsk1-measure-words",
+    "level": "HSK1",
+    "title": "Lượng từ cơ bản (个, 本, 张, 杯)",
+    "summary": "Trong tiếng Trung, giữa số từ và danh từ bắt buộc phải có lượng từ.",
+    "points": [
+      "Công thức: Số từ / 这 / 那 + Lượng từ + Danh từ.",
+      "个 (gè): lượng từ phổ biến nhất cho người, đồ vật chung (一个人, 三个苹果).",
+      "本 (běn): dùng cho sách vở (两本书); 张 (zhāng): vật phẳng như bàn, giấy, vé (一张桌子); 杯 (bēi): cốc, ly (一杯茶)."
+    ],
+    "examples": [
+      {
+        "en": "我买了一本书和两杯茶。",
+        "vi": "Tôi mua một quyển sách và hai cốc trà."
+      },
+      {
+        "en": "教室里有三张桌子。",
+        "vi": "Trong lớp học có ba cái bàn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "h1mw-1",
+        "prompt": "Tôi có hai quyển sách tiếng Trung: 我有两___汉语书。",
+        "options": [
+          "本",
+          "个",
+          "张",
+          "杯"
+        ],
+        "answerIndex": 0,
+        "explanation": "本 (běn) là lượng từ chuyên dùng cho sách vở."
+      },
+      {
+        "id": "h1mw-2",
+        "prompt": "Cho tôi một cốc nước: 请给我一___水。",
+        "options": [
+          "张",
+          "本",
+          "杯",
+          "只"
+        ],
+        "answerIndex": 2,
+        "explanation": "杯 (bēi) dùng cho đồ uống đựng trong cốc/ly."
+      },
+      {
+        "id": "h1mw-3",
+        "prompt": "Nhà tôi có bốn người: 我家有四___人。",
+        "options": [
+          "本",
+          "张",
+          "个",
+          "杯"
+        ],
+        "answerIndex": 2,
+        "explanation": "个 (gè) dùng phổ biến cho người (hoặc 口 khi đếm nhân khẩu)."
+      },
+      {
+        "id": "h1mw-4",
+        "prompt": "Một chiếc bàn: 一___桌子。",
+        "options": [
+          "张",
+          "本",
+          "杯",
+          "位"
+        ],
+        "answerIndex": 0,
+        "explanation": "张 (zhāng) dùng cho vật có bề mặt phẳng như bàn, giấy, ảnh."
+      },
+      {
+        "id": "h1mw-5",
+        "prompt": "Một vị giáo viên (lịch sự): 一___老师。",
+        "options": [
+          "个",
+          "位",
+          "本",
+          "张"
+        ],
+        "answerIndex": 1,
+        "explanation": "位 (wèi) là lượng từ lịch sự dành cho người."
+      },
+      {
+        "id": "h1mw-6",
+        "prompt": "Ba quả táo: 三___苹果。",
+        "options": [
+          "本",
+          "张",
+          "个",
+          "杯"
+        ],
+        "answerIndex": 2,
+        "explanation": "Trái cây tròn như táo dùng 个."
+      }
+    ]
+  },
+  {
+    "slug": "hsk2-duration",
+    "level": "HSK2",
+    "title": "Bổ ngữ thời lượng (động tác kéo dài bao lâu)",
+    "summary": "Diễn tả hành động diễn ra trong khoảng thời gian bao lâu.",
+    "points": [
+      "Động từ + 了 + Khoảng thời gian (+ Danh từ): 我学了一年汉语。",
+      "Nếu động từ mang tân ngữ (như 睡觉, 游泳), lặp lại động từ: 我每天跑步跑半个小时。",
+      "Nhấn mạnh vẫn đang tiếp diễn đến hiện tại: Động từ + 了 + Thời gian + 了 (我等了十分钟了)."
+    ],
+    "examples": [
+      {
+        "en": "我学汉语学了两年了。",
+        "vi": "Tôi đã học tiếng Hán được hai năm rồi."
+      },
+      {
+        "en": "她昨天睡了八个小时。",
+        "vi": "Hôm qua cô ấy ngủ 8 tiếng."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "h2dur-1",
+        "prompt": "Tôi đợi bạn nửa tiếng rồi: 我等了你___了。",
+        "options": [
+          "半个小时",
+          "三点",
+          "明天",
+          "很"
+        ],
+        "answerIndex": 0,
+        "explanation": "Bổ ngữ thời lượng dùng khoảng thời gian (半个小时 = nửa tiếng)."
+      },
+      {
+        "id": "h2dur-2",
+        "prompt": "Hôm qua tôi xem TV 2 tiếng: 昨天我看了___电视。",
+        "options": [
+          "两点",
+          "两个小时",
+          "二点",
+          "两次"
+        ],
+        "answerIndex": 1,
+        "explanation": "两个小时 là khoảng thời gian (2 tiếng), còn 两点 là 2 giờ (mốc thời gian)."
+      },
+      {
+        "id": "h2dur-3",
+        "prompt": "Cô ấy đã sống ở Bắc Kinh 3 năm rồi: 她在北京住___三年了。",
+        "options": [
+          "了",
+          "过",
+          "着",
+          "在"
+        ],
+        "answerIndex": 0,
+        "explanation": "Động từ + 了 + Thời gian + 了 diễn tả kéo dài đến hiện tại."
+      },
+      {
+        "id": "h2dur-4",
+        "prompt": "Sắp xếp đúng: 'Tôi học tiếng Trung 1 năm':",
+        "options": [
+          "我学了一年汉语。",
+          "我一年学汉语了。",
+          "我汉语一年学了。",
+          "一年我学了汉语。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Cấu trúc chuẩn: Chủ ngữ + Động từ + 了 + Thời lượng + Tân ngữ."
+      },
+      {
+        "id": "h2dur-5",
+        "prompt": "Động từ ly hợp '睡觉' (ngủ) đi với '8 tiếng':",
+        "options": [
+          "睡了八个小时觉",
+          "睡觉八个小时了",
+          "八个小时睡觉",
+          "睡八点觉"
+        ],
+        "answerIndex": 0,
+        "explanation": "Thời lượng chèn giữa động từ ly hợp: 睡了 + 八个小时 + 觉."
+      },
+      {
+        "id": "h2dur-6",
+        "prompt": "'Chờ một chút' dùng bổ ngữ thời lượng ngắn:",
+        "options": [
+          "等一下",
+          "等一点",
+          "等一小时",
+          "等一次"
+        ],
+        "answerIndex": 0,
+        "explanation": "一下 diễn tả hành động diễn ra nhanh/một chút."
+      }
+    ]
+  },
+  {
+    "slug": "hsk3-directional",
+    "level": "HSK3",
+    "title": "Bổ ngữ xu hướng (起来, 下去, 出来)",
+    "summary": "Kết hợp động từ với 来/去 để chỉ hướng di chuyển hoặc nghĩa mở rộng.",
+    "points": [
+      "Động từ + 来/去: hướng về phía người nói dùng 来 (进来, 回来), ra xa dùng 去 (出去, 回去).",
+      "起来 (qǐ lái): bắt đầu một hành động/trạng thái (笑起来 = bật cười).",
+      "下去 (xià qù): tiếp tục làm gì đó (坚持下去 = kiên trì tiếp tục)."
+    ],
+    "examples": [
+      {
+        "en": "请大家坐下来，我们开始上课。",
+        "vi": "Mời mọi người ngồi xuống, chúng ta bắt đầu vào học."
+      },
+      {
+        "en": "听到这个好消息，她笑起来了。",
+        "vi": "Nghe tin vui này, cô ấy bật cười."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "h3dir-1",
+        "prompt": "Người ở trong phòng gọi bạn vào: 请___吧！",
+        "options": [
+          "进来",
+          "进去",
+          "出来",
+          "出去"
+        ],
+        "answerIndex": 0,
+        "explanation": "Người nói đang ở trong phòng nên hướng về phía người nói dùng 来 → 进来."
+      },
+      {
+        "id": "h3dir-2",
+        "prompt": "Hãy kiên trì tiếp tục nhé: 请坚持___！",
+        "options": [
+          "下去",
+          "起来",
+          "过来",
+          "上去"
+        ],
+        "answerIndex": 0,
+        "explanation": "Động từ + 下去 mang nghĩa tiếp tục duy trì hành động."
+      },
+      {
+        "id": "h3dir-3",
+        "prompt": "Trời bắt đầu mưa rồi: 天___了。",
+        "options": [
+          "下起雨来",
+          "下下去雨",
+          "下出来雨",
+          "下进去雨"
+        ],
+        "answerIndex": 0,
+        "explanation": "起来 biểu thị hành động bắt đầu; tân ngữ 雨 đặt giữa 起 và 来."
+      },
+      {
+        "id": "h3dir-4",
+        "prompt": "Tôi nhớ ra rồi! 我想___了！",
+        "options": [
+          "起来",
+          "下去",
+          "出去",
+          "回来"
+        ],
+        "answerIndex": 0,
+        "explanation": "想起来 nghĩa là nhớ ra."
+      },
+      {
+        "id": "h3dir-5",
+        "prompt": "Anh ấy đi ra ngoài rồi (người nói ở trong): 他___了。",
+        "options": [
+          "出去",
+          "出来",
+          "进来",
+          "进去"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ra xa khỏi người nói ở trong phòng → 出去."
+      },
+      {
+        "id": "h3dir-6",
+        "prompt": "Lấy điện thoại ra: 把手机拿___。",
+        "options": [
+          "出来",
+          "进去",
+          "上来",
+          "下去"
+        ],
+        "answerIndex": 0,
+        "explanation": "拿出来 = lấy ra ngoài (hướng về phía người nói)."
+      }
+    ]
+  },
+  {
+    "slug": "hsk4-passive-bei",
+    "level": "HSK4",
+    "title": "Câu bị động (被 / 让 / 叫) & 不仅...而且...",
+    "summary": "Diễn đạt câu bị động chuẩn HSK 4 và cấu trúc tăng tiến 'không những... mà còn...'.",
+    "points": [
+      "Câu bị động: Chủ ngữ (chịu tác động) + 被/让/叫 + (Tác nhân) + Động từ + Thành phần khác.",
+      "Ví dụ: 我的手机被弟弟拿走了 (Điện thoại của tôi bị em trai lấy mất rồi).",
+      "不仅...而且... (bù jǐn ... ér qiě ...): Không những... mà còn..."
+    ],
+    "examples": [
+      {
+        "en": "蛋糕被妹妹吃完了。",
+        "vi": "Bánh ngọt bị em gái ăn hết rồi."
+      },
+      {
+        "en": "她不仅会说汉语，而且写得很好。",
+        "vi": "Cô ấy không những biết nói tiếng Hán mà còn viết rất đẹp."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "h4bei-1",
+        "prompt": "Xe đạp của tôi bị trộm lấy mất rồi: 我的自行车___小偷偷走了。",
+        "options": [
+          "被",
+          "把",
+          "对",
+          "给"
+        ],
+        "answerIndex": 0,
+        "explanation": "Câu bị động dùng 被 trước tác nhân (小偷)."
+      },
+      {
+        "id": "h4bei-2",
+        "prompt": "Trong câu bị động với 让 hoặc 叫, có thể lược bỏ tác nhân không?",
+        "options": [
+          "Không, phải có tác nhân sau 让/叫",
+          "Có, lược bỏ tự do",
+          "Chỉ dùng cho câu hỏi",
+          "Không dùng với động từ"
+        ],
+        "answerIndex": 0,
+        "explanation": "被 có thể lược bỏ tác nhân (被偷走了), nhưng 让/叫 bắt buộc phải có tác nhân phía sau."
+      },
+      {
+        "id": "h4bei-3",
+        "prompt": "Anh ấy không những thông minh mà còn chăm chỉ: 他___聪明，___很努力。",
+        "options": [
+          "不仅 / 而且",
+          "虽然 / 但是",
+          "因为 / 所以",
+          "如果 / 就"
+        ],
+        "answerIndex": 0,
+        "explanation": "不仅...而且... diễn tả quan hệ tăng tiến."
+      },
+      {
+        "id": "h4bei-4",
+        "prompt": "Cốc nước bị mèo làm vỡ rồi: 杯子被猫___了。",
+        "options": [
+          "打破",
+          "打",
+          "破",
+          "拿"
+        ],
+        "answerIndex": 0,
+        "explanation": "Động từ trong câu 被 thường cần bổ ngữ kết quả như 打破 (làm vỡ)."
+      },
+      {
+        "id": "h4bei-5",
+        "prompt": "Phủ định của câu chữ 被 đặt 没 trước từ nào?",
+        "options": [
+          "没 + 被",
+          "被 + 没",
+          "Đặt cuối câu",
+          "Dùng 不 sau động từ"
+        ],
+        "answerIndex": 0,
+        "explanation": "Phó từ phủ định 没/没有 đứng trước 被: 没被发现 (không bị phát hiện)."
+      },
+      {
+        "id": "h4bei-6",
+        "prompt": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "作业已经被我做完了。",
+          "我已经被作业做完了。",
+          "作业被做我完了。",
+          "作业把被我做完了。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Chủ ngữ chịu tác động (作业) đứng đầu, theo sau là 被 + tác nhân (我) + động từ + bổ ngữ."
+      }
+    ]
   }
 ]
