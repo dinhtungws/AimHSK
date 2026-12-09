@@ -1,0 +1,3194 @@
+[
+  {
+    "w": "北京",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "Běi jīng",
+    "def": "Hán–Việt: Bắc Kinh",
+    "vi": "Bắc Kinh"
+  },
+  {
+    "w": "汉语",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "Hàn yǔ",
+    "def": "Hán–Việt: Hán ngữ",
+    "vi": "tiếng Trung, tiếng Hán"
+  },
+  {
+    "w": "中国",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "Zhōng guó",
+    "def": "Hán–Việt: Trung Quốc",
+    "vi": "Trung Quốc"
+  },
+  {
+    "w": "爸爸",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "bà ba",
+    "def": "Hán–Việt: ba ba",
+    "vi": "bố, cha"
+  },
+  {
+    "w": "不客气",
+    "pos": "câu đáp",
+    "level": "HSK1",
+    "ipa": "bú kè qi",
+    "def": "Hán–Việt: bất khách khí",
+    "vi": "đừng khách sáo, không có gì"
+  },
+  {
+    "w": "不是",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "bú shì",
+    "def": "Hán–Việt: bất thị",
+    "vi": "không phải"
+  },
+  {
+    "w": "八",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "bā",
+    "def": "Hán–Việt: bát",
+    "vi": "tám"
+  },
+  {
+    "w": "杯子",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "bēi zi",
+    "def": "Hán–Việt: bôi tử",
+    "vi": "cái cốc, ly"
+  },
+  {
+    "w": "茶",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "chá",
+    "def": "Hán–Việt: trà",
+    "vi": "trà, chè"
+  },
+  {
+    "w": "吃",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "chī",
+    "def": "Hán–Việt: ngật",
+    "vi": "ăn"
+  },
+  {
+    "w": "出租车",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "chū zū chē",
+    "def": "Hán–Việt: xuất tô xa",
+    "vi": "xe taxi"
+  },
+  {
+    "w": "菜",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "cài",
+    "def": "Hán–Việt: thái",
+    "vi": "món ăn, rau"
+  },
+  {
+    "w": "电脑",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "diàn nǎo",
+    "def": "Hán–Việt: điện não",
+    "vi": "máy vi tính"
+  },
+  {
+    "w": "电视",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "diàn shì",
+    "def": "Hán–Việt: điện thị",
+    "vi": "ti vi"
+  },
+  {
+    "w": "电影",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "diàn yǐng",
+    "def": "Hán–Việt: điện ảnh",
+    "vi": "phim điện ảnh"
+  },
+  {
+    "w": "点",
+    "pos": "lượng từ",
+    "level": "HSK1",
+    "ipa": "diǎn",
+    "def": "Hán–Việt: điểm",
+    "vi": "giờ (đồng hồ)"
+  },
+  {
+    "w": "对不起",
+    "pos": "câu xin lỗi",
+    "level": "HSK1",
+    "ipa": "duì bu qǐ",
+    "def": "Hán–Việt: đối bất khởi",
+    "vi": "xin lỗi"
+  },
+  {
+    "w": "多",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "duō",
+    "def": "Hán–Việt: đa",
+    "vi": "nhiều"
+  },
+  {
+    "w": "多少",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "duō shao",
+    "def": "Hán–Việt: đa thiểu",
+    "vi": "bao nhiêu"
+  },
+  {
+    "w": "大",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "dà",
+    "def": "Hán–Việt: đại",
+    "vi": "to, lớn"
+  },
+  {
+    "w": "读",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "dú",
+    "def": "Hán–Việt: độc",
+    "vi": "đọc (thành tiếng)"
+  },
+  {
+    "w": "打电话",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "dǎ diàn huà",
+    "def": "Hán–Việt: đả điện thoại",
+    "vi": "gọi điện thoại"
+  },
+  {
+    "w": "饭馆",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "fàn guǎn",
+    "def": "Hán–Việt: phạn quán",
+    "vi": "nhà hàng, quán ăn"
+  },
+  {
+    "w": "飞机",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "fēi jī",
+    "def": "Hán–Việt: phi cơ",
+    "vi": "máy bay"
+  },
+  {
+    "w": "分钟",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "fēn zhōng",
+    "def": "Hán–Việt: phân chung",
+    "vi": "phút"
+  },
+  {
+    "w": "高兴",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "gāo xìng",
+    "def": "Hán–Việt: cao hứng",
+    "vi": "vui mừng"
+  },
+  {
+    "w": "狗",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "gǒu",
+    "def": "Hán–Việt: cẩu",
+    "vi": "con chó"
+  },
+  {
+    "w": "火车站",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "huǒ chē zhàn",
+    "def": "Hán–Việt: hỏa xa trạm",
+    "vi": "ga tàu hỏa"
+  },
+  {
+    "w": "喝",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "hē",
+    "def": "Hán–Việt: hát",
+    "vi": "uống"
+  },
+  {
+    "w": "好",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "hǎo",
+    "def": "Hán–Việt: hảo",
+    "vi": "tốt, đẹp"
+  },
+  {
+    "w": "叫",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "jiào",
+    "def": "Hán–Việt: khiếu",
+    "vi": "tên là, gọi là"
+  },
+  {
+    "w": "家",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "jiā",
+    "def": "Hán–Việt: gia",
+    "vi": "nhà, gia đình"
+  },
+  {
+    "w": "九",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "jiǔ",
+    "def": "Hán–Việt: cửu",
+    "vi": "chín"
+  },
+  {
+    "w": "今天",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "jīn tiān",
+    "def": "Hán–Việt: kim thiên",
+    "vi": "hôm nay"
+  },
+  {
+    "w": "看",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "kàn",
+    "def": "Hán–Việt: khán",
+    "vi": "nhìn, xem, đọc"
+  },
+  {
+    "w": "看见",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "kàn jiàn",
+    "def": "Hán–Việt: khán kiến",
+    "vi": "nhìn thấy"
+  },
+  {
+    "w": "六",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "liù",
+    "def": "Hán–Việt: lục",
+    "vi": "sáu"
+  },
+  {
+    "w": "来",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "lái",
+    "def": "Hán–Việt: lai",
+    "vi": "đến, tới"
+  },
+  {
+    "w": "老师",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "lǎo shī",
+    "def": "Hán–Việt: lão sư",
+    "vi": "giáo viên, thầy/cô"
+  },
+  {
+    "w": "没关系",
+    "pos": "câu đáp",
+    "level": "HSK1",
+    "ipa": "méi guān xi",
+    "def": "Hán–Việt: một quan hệ",
+    "vi": "không sao đâu"
+  },
+  {
+    "w": "没有",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "méi yǒu",
+    "def": "Hán–Việt: một hữu",
+    "vi": "không có"
+  },
+  {
+    "w": "明天",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "míng tiān",
+    "def": "Hán–Việt: minh thiên",
+    "vi": "ngày mai"
+  },
+  {
+    "w": "妈妈",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "mā ma",
+    "def": "Hán–Việt: ma ma",
+    "vi": "mẹ, má"
+  },
+  {
+    "w": "猫",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "māo",
+    "def": "Hán–Việt: miêu",
+    "vi": "con mèo"
+  },
+  {
+    "w": "买",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "mǎi",
+    "def": "Hán–Việt: mãi",
+    "vi": "mua"
+  },
+  {
+    "w": "米饭",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "mǐ fàn",
+    "def": "Hán–Việt: mễ phạn",
+    "vi": "cơm trắng"
+  },
+  {
+    "w": "哪儿",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "nǎr",
+    "def": "Hán–Việt: na nhi",
+    "vi": "ở đâu"
+  },
+  {
+    "w": "你",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "nǐ",
+    "def": "Hán–Việt: nhĩ",
+    "vi": "bạn, anh, chị"
+  },
+  {
+    "w": "你好",
+    "pos": "câu chào",
+    "level": "HSK1",
+    "ipa": "nǐ hǎo",
+    "def": "Hán–Việt: nhĩ hảo",
+    "vi": "xin chào"
+  },
+  {
+    "w": "女儿",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "nǚ ér",
+    "def": "Hán–Việt: nữ nhi",
+    "vi": "con gái"
+  },
+  {
+    "w": "漂亮",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "piào liang",
+    "def": "Hán–Việt: phiếu lượng",
+    "vi": "xinh đẹp"
+  },
+  {
+    "w": "朋友",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "péng you",
+    "def": "Hán–Việt: bằng hữu",
+    "vi": "bạn bè"
+  },
+  {
+    "w": "苹果",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "píng guǒ",
+    "def": "Hán–Việt: bình quả",
+    "vi": "quả táo"
+  },
+  {
+    "w": "钱",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "qián",
+    "def": "Hán–Việt: tiền",
+    "vi": "tiền"
+  },
+  {
+    "w": "去",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "qù",
+    "def": "Hán–Việt: khứ",
+    "vi": "đi"
+  },
+  {
+    "w": "七",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "qī",
+    "def": "Hán–Việt: thất",
+    "vi": "bảy"
+  },
+  {
+    "w": "请",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "qǐng",
+    "def": "Hán–Việt: thỉnh",
+    "vi": "mời, xin vui lòng"
+  },
+  {
+    "w": "认识",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "rèn shi",
+    "def": "Hán–Việt: nhận thức",
+    "vi": "quen biết"
+  },
+  {
+    "w": "睡觉",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "shuì jiào",
+    "def": "Hán–Việt: thụy giác",
+    "vi": "đi ngủ"
+  },
+  {
+    "w": "谁",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "shuí",
+    "def": "Hán–Việt: thùy",
+    "vi": "ai"
+  },
+  {
+    "w": "说",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "shuō",
+    "def": "Hán–Việt: thuyết",
+    "vi": "nói"
+  },
+  {
+    "w": "水",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shuǐ",
+    "def": "Hán–Việt: thủy",
+    "vi": "nước"
+  },
+  {
+    "w": "水果",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shuǐ guǒ",
+    "def": "Hán–Việt: thủy quả",
+    "vi": "hoa quả, trái cây"
+  },
+  {
+    "w": "上午",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shàng wǔ",
+    "def": "Hán–Việt: thượng ngọ",
+    "vi": "buổi sáng"
+  },
+  {
+    "w": "什么",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "shén me",
+    "def": "Hán–Việt: thập ma",
+    "vi": "cái gì"
+  },
+  {
+    "w": "是",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "shì",
+    "def": "Hán–Việt: thị",
+    "vi": "là"
+  },
+  {
+    "w": "十",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "shí",
+    "def": "Hán–Việt: thập",
+    "vi": "mười"
+  },
+  {
+    "w": "商店",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shāng diàn",
+    "def": "Hán–Việt: thương điếm",
+    "vi": "cửa hàng"
+  },
+  {
+    "w": "书",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "shū",
+    "def": "Hán–Việt: thư",
+    "vi": "sách"
+  },
+  {
+    "w": "少",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "shǎo",
+    "def": "Hán–Việt: thiểu",
+    "vi": "ít"
+  },
+  {
+    "w": "四",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "sì",
+    "def": "Hán–Việt: tứ",
+    "vi": "bốn"
+  },
+  {
+    "w": "三",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "sān",
+    "def": "Hán–Việt: tam",
+    "vi": "ba"
+  },
+  {
+    "w": "天气",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "tiān qì",
+    "def": "Hán–Việt: thiên khí",
+    "vi": "thời tiết"
+  },
+  {
+    "w": "同学",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "tóng xué",
+    "def": "Hán–Việt: đồng học",
+    "vi": "bạn học cùng lớp"
+  },
+  {
+    "w": "他",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "tā",
+    "def": "Hán–Việt: tha",
+    "vi": "anh ấy, ông ấy"
+  },
+  {
+    "w": "她",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "tā",
+    "def": "Hán–Việt: tha",
+    "vi": "cô ấy, bà ấy"
+  },
+  {
+    "w": "听",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "tīng",
+    "def": "Hán–Việt: thính",
+    "vi": "nghe"
+  },
+  {
+    "w": "我",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "wǒ",
+    "def": "Hán–Việt: ngã",
+    "vi": "tôi, mình"
+  },
+  {
+    "w": "我们",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "wǒ men",
+    "def": "Hán–Việt: ngã môn",
+    "vi": "chúng tôi, chúng ta"
+  },
+  {
+    "w": "五",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "wǔ",
+    "def": "Hán–Việt: ngũ",
+    "vi": "năm"
+  },
+  {
+    "w": "下午",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xià wǔ",
+    "def": "Hán–Việt: hạ ngọ",
+    "vi": "buổi chiều"
+  },
+  {
+    "w": "现在",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xiàn zài",
+    "def": "Hán–Việt: hiện tại",
+    "vi": "bây giờ"
+  },
+  {
+    "w": "谢谢",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xiè xie",
+    "def": "Hán–Việt: tạ tạ",
+    "vi": "cảm ơn"
+  },
+  {
+    "w": "先生",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xiān sheng",
+    "def": "Hán–Việt: tiên sinh",
+    "vi": "ông, ngài, chồng"
+  },
+  {
+    "w": "写",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xiě",
+    "def": "Hán–Việt: tả",
+    "vi": "viết"
+  },
+  {
+    "w": "小",
+    "pos": "tính từ",
+    "level": "HSK1",
+    "ipa": "xiǎo",
+    "def": "Hán–Việt: tiểu",
+    "vi": "nhỏ, bé"
+  },
+  {
+    "w": "小姐",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xiǎo jiě",
+    "def": "Hán–Việt: tiểu thư",
+    "vi": "cô, tiểu thư"
+  },
+  {
+    "w": "学生",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xué sheng",
+    "def": "Hán–Việt: học sinh",
+    "vi": "học sinh, sinh viên"
+  },
+  {
+    "w": "学校",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xué xiào",
+    "def": "Hán–Việt: học hiệu",
+    "vi": "trường học"
+  },
+  {
+    "w": "学习",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xué xí",
+    "def": "Hán–Việt: học tập",
+    "vi": "học, học tập"
+  },
+  {
+    "w": "星期",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "xīng qī",
+    "def": "Hán–Việt: tinh kỳ",
+    "vi": "tuần, thứ"
+  },
+  {
+    "w": "喜欢",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "xǐ huan",
+    "def": "Hán–Việt: hỉ hoan",
+    "vi": "thích"
+  },
+  {
+    "w": "一",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "yī",
+    "def": "Hán–Việt: nhất",
+    "vi": "một"
+  },
+  {
+    "w": "医生",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "yī shēng",
+    "def": "Hán–Việt: y sinh",
+    "vi": "bác sĩ"
+  },
+  {
+    "w": "医院",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "yī yuàn",
+    "def": "Hán–Việt: y viện",
+    "vi": "bệnh viện"
+  },
+  {
+    "w": "有",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "yǒu",
+    "def": "Hán–Việt: hữu",
+    "vi": "có"
+  },
+  {
+    "w": "住",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "zhù",
+    "def": "Hán–Việt: trú",
+    "vi": "sống, ở"
+  },
+  {
+    "w": "中午",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "zhōng wǔ",
+    "def": "Hán–Việt: trung ngọ",
+    "vi": "buổi trưa"
+  },
+  {
+    "w": "做",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "zuò",
+    "def": "Hán–Việt: tác",
+    "vi": "làm, nấu"
+  },
+  {
+    "w": "坐",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "zuò",
+    "def": "Hán–Việt: tọa",
+    "vi": "ngồi, đi (phương tiện)"
+  },
+  {
+    "w": "昨天",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "zuó tiān",
+    "def": "Hán–Việt: tạc thiên",
+    "vi": "hôm qua"
+  },
+  {
+    "w": "在",
+    "pos": "giới từ",
+    "level": "HSK1",
+    "ipa": "zài",
+    "def": "Hán–Việt: tại",
+    "vi": "ở, đang"
+  },
+  {
+    "w": "再见",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "zài jiàn",
+    "def": "Hán–Việt: tái kiến",
+    "vi": "tạm biệt"
+  },
+  {
+    "w": "字",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "zì",
+    "def": "Hán–Việt: tự",
+    "vi": "chữ, chữ Hán"
+  },
+  {
+    "w": "怎么",
+    "pos": "đại từ",
+    "level": "HSK1",
+    "ipa": "zěn me",
+    "def": "Hán–Việt: chẩm ma",
+    "vi": "như thế nào, làm sao"
+  },
+  {
+    "w": "爱",
+    "pos": "động từ",
+    "level": "HSK1",
+    "ipa": "ài",
+    "def": "Hán–Việt: ái",
+    "vi": "yêu, thích"
+  },
+  {
+    "w": "二",
+    "pos": "số từ",
+    "level": "HSK1",
+    "ipa": "èr",
+    "def": "Hán–Việt: nhị",
+    "vi": "hai"
+  },
+  {
+    "w": "儿子",
+    "pos": "danh từ",
+    "level": "HSK1",
+    "ipa": "ér zi",
+    "def": "Hán–Việt: nhi tử",
+    "vi": "con trai"
+  },
+  {
+    "w": "报纸",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "bào zhǐ",
+    "def": "Hán–Việt: báo chỉ",
+    "vi": "tờ báo"
+  },
+  {
+    "w": "白",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "bái",
+    "def": "Hán–Việt: bạch",
+    "vi": "màu trắng"
+  },
+  {
+    "w": "帮助",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "bāng zhù",
+    "def": "Hán–Việt: bang trợ",
+    "vi": "giúp đỡ"
+  },
+  {
+    "w": "宾馆",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "bīn guǎn",
+    "def": "Hán–Việt: tân quán",
+    "vi": "khách sạn"
+  },
+  {
+    "w": "比",
+    "pos": "giới từ",
+    "level": "HSK2",
+    "ipa": "bǐ",
+    "def": "Hán–Việt: tỉ",
+    "vi": "so với"
+  },
+  {
+    "w": "穿",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "chuān",
+    "def": "Hán–Việt: xuyên",
+    "vi": "mặc, đi (giày)"
+  },
+  {
+    "w": "唱歌",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "chàng gē",
+    "def": "Hán–Việt: xướng ca",
+    "vi": "ca hát"
+  },
+  {
+    "w": "长",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "cháng",
+    "def": "Hán–Việt: trường",
+    "vi": "dài"
+  },
+  {
+    "w": "错",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "cuò",
+    "def": "Hán–Việt: thác",
+    "vi": "sai, nhầm"
+  },
+  {
+    "w": "次",
+    "pos": "lượng từ",
+    "level": "HSK2",
+    "ipa": "cì",
+    "def": "Hán–Việt: thứ",
+    "vi": "lần"
+  },
+  {
+    "w": "对",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "duì",
+    "def": "Hán–Việt: đối",
+    "vi": "đúng"
+  },
+  {
+    "w": "但是",
+    "pos": "liên từ",
+    "level": "HSK2",
+    "ipa": "dàn shì",
+    "def": "Hán–Việt: đãn thị",
+    "vi": "nhưng mà"
+  },
+  {
+    "w": "弟弟",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "dì di",
+    "def": "Hán–Việt: đệ đệ",
+    "vi": "em trai"
+  },
+  {
+    "w": "等",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "děng",
+    "def": "Hán–Việt: đẳng",
+    "vi": "đợi, chờ"
+  },
+  {
+    "w": "打篮球",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "dǎ lán qiú",
+    "def": "Hán–Việt: đả lam cầu",
+    "vi": "chơi bóng rổ"
+  },
+  {
+    "w": "房间",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "fáng jiān",
+    "def": "Hán–Việt: phòng gian",
+    "vi": "căn phòng"
+  },
+  {
+    "w": "服务员",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "fú wù yuán",
+    "def": "Hán–Việt: phục vụ viên",
+    "vi": "nhân viên phục vụ"
+  },
+  {
+    "w": "非常",
+    "pos": "phó từ",
+    "level": "HSK2",
+    "ipa": "fēi cháng",
+    "def": "Hán–Việt: phi thường",
+    "vi": "vô cùng, rất"
+  },
+  {
+    "w": "贵",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "guì",
+    "def": "Hán–Việt: quý",
+    "vi": "đắt, mắc"
+  },
+  {
+    "w": "告诉",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "gào su",
+    "def": "Hán–Việt: cáo tố",
+    "vi": "nói cho biết, bảo"
+  },
+  {
+    "w": "高",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "gāo",
+    "def": "Hán–Việt: cao",
+    "vi": "cao"
+  },
+  {
+    "w": "哥哥",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "gē ge",
+    "def": "Hán–Việt: ca ca",
+    "vi": "anh trai"
+  },
+  {
+    "w": "给",
+    "pos": "giới từ",
+    "level": "HSK2",
+    "ipa": "gěi",
+    "def": "Hán–Việt: cấp",
+    "vi": "cho, đưa cho"
+  },
+  {
+    "w": "公共汽车",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "gōng gòng qì chē",
+    "def": "Hán–Việt: công cộng khí xa",
+    "vi": "xe buýt"
+  },
+  {
+    "w": "公司",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "gōng sī",
+    "def": "Hán–Việt: công ty",
+    "vi": "công ty"
+  },
+  {
+    "w": "红",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "hóng",
+    "def": "Hán–Việt: hồng",
+    "vi": "màu đỏ"
+  },
+  {
+    "w": "黑",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "hēi",
+    "def": "Hán–Việt: hắc",
+    "vi": "màu đen, tối"
+  },
+  {
+    "w": "件",
+    "pos": "lượng từ",
+    "level": "HSK2",
+    "ipa": "jiàn",
+    "def": "Hán–Việt: kiện",
+    "vi": "chiếc (áo), việc"
+  },
+  {
+    "w": "教室",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "jiào shì",
+    "def": "Hán–Việt: giáo thất",
+    "vi": "phòng học"
+  },
+  {
+    "w": "介绍",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "jiè shào",
+    "def": "Hán–Việt: giới thiệu",
+    "vi": "giới thiệu"
+  },
+  {
+    "w": "旧",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "jiù",
+    "def": "Hán–Việt: cựu",
+    "vi": "cũ"
+  },
+  {
+    "w": "姐姐",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "jiě jie",
+    "def": "Hán–Việt: tỉ tỉ",
+    "vi": "chị gái"
+  },
+  {
+    "w": "觉得",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "jué de",
+    "def": "Hán–Việt: giác đắc",
+    "vi": "cảm thấy, cho rằng"
+  },
+  {
+    "w": "近",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "jìn",
+    "def": "Hán–Việt: cận",
+    "vi": "gần"
+  },
+  {
+    "w": "机场",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "jī chǎng",
+    "def": "Hán–Việt: cơ trường",
+    "vi": "sân bay"
+  },
+  {
+    "w": "鸡蛋",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "jī dàn",
+    "def": "Hán–Việt: kê đản",
+    "vi": "trứng gà"
+  },
+  {
+    "w": "快",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "kuài",
+    "def": "Hán–Việt: khoái",
+    "vi": "nhanh"
+  },
+  {
+    "w": "快乐",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "kuài lè",
+    "def": "Hán–Việt: khoái lạc",
+    "vi": "vui vẻ, hạnh phúc"
+  },
+  {
+    "w": "咖啡",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "kā fēi",
+    "def": "Hán–Việt: ca phê",
+    "vi": "cà phê"
+  },
+  {
+    "w": "可能",
+    "pos": "phó từ",
+    "level": "HSK2",
+    "ipa": "kě néng",
+    "def": "Hán–Việt: khả năng",
+    "vi": "có lẽ, có thể"
+  },
+  {
+    "w": "可以",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "kě yǐ",
+    "def": "Hán–Việt: khả dĩ",
+    "vi": "có thể, được phép"
+  },
+  {
+    "w": "考试",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "kǎo shì",
+    "def": "Hán–Việt: khảo thí",
+    "vi": "thi cử, kiểm tra"
+  },
+  {
+    "w": "累",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "lèi",
+    "def": "Hán–Việt: lụy",
+    "vi": "mệt mỏi"
+  },
+  {
+    "w": "离",
+    "pos": "giới từ",
+    "level": "HSK2",
+    "ipa": "lí",
+    "def": "Hán–Việt: ly",
+    "vi": "cách (khoảng cách)"
+  },
+  {
+    "w": "冷",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "lěng",
+    "def": "Hán–Việt: lãnh",
+    "vi": "lạnh"
+  },
+  {
+    "w": "旅游",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "lǚ yóu",
+    "def": "Hán–Việt: lữ du",
+    "vi": "du lịch"
+  },
+  {
+    "w": "面条",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "miàn tiáo",
+    "def": "Hán–Việt: miến điều",
+    "vi": "mì sợi"
+  },
+  {
+    "w": "卖",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "mài",
+    "def": "Hán–Việt: mại",
+    "vi": "bán"
+  },
+  {
+    "w": "慢",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "màn",
+    "def": "Hán–Việt: mạn",
+    "vi": "chậm"
+  },
+  {
+    "w": "忙",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "máng",
+    "def": "Hán–Việt: mang",
+    "vi": "bận rộn"
+  },
+  {
+    "w": "妹妹",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "mèi mei",
+    "def": "Hán–Việt: muội muội",
+    "vi": "em gái"
+  },
+  {
+    "w": "牛奶",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "niú nǎi",
+    "def": "Hán–Việt: ngưu nãi",
+    "vi": "sữa bò"
+  },
+  {
+    "w": "票",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "piào",
+    "def": "Hán–Việt: phiếu",
+    "vi": "vé (tàu, máy bay, phim)"
+  },
+  {
+    "w": "便宜",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "pián yi",
+    "def": "Hán–Việt: tiện nghi",
+    "vi": "rẻ, giá hời"
+  },
+  {
+    "w": "跑步",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "pǎo bù",
+    "def": "Hán–Việt: bào bộ",
+    "vi": "chạy bộ"
+  },
+  {
+    "w": "晴",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "qíng",
+    "def": "Hán–Việt: tình",
+    "vi": "nắng đẹp, quang đãng"
+  },
+  {
+    "w": "妻子",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "qī zi",
+    "def": "Hán–Việt: thê tử",
+    "vi": "vợ"
+  },
+  {
+    "w": "起床",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "qǐ chuáng",
+    "def": "Hán–Việt: khởi sàng",
+    "vi": "thức dậy"
+  },
+  {
+    "w": "让",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "ràng",
+    "def": "Hán–Việt: nhượng",
+    "vi": "bảo, để cho, nhường"
+  },
+  {
+    "w": "热",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "rè",
+    "def": "Hán–Việt: nhiệt",
+    "vi": "nóng"
+  },
+  {
+    "w": "说话",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "shuō huà",
+    "def": "Hán–Việt: thuyết thoại",
+    "vi": "nói chuyện"
+  },
+  {
+    "w": "上班",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "shàng bān",
+    "def": "Hán–Việt: thượng ban",
+    "vi": "đi làm"
+  },
+  {
+    "w": "身体",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "shēn tǐ",
+    "def": "Hán–Việt: thân thể",
+    "vi": "cơ thể, sức khỏe"
+  },
+  {
+    "w": "生病",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "shēng bìng",
+    "def": "Hán–Việt: sinh bệnh",
+    "vi": "bị ốm, đổ bệnh"
+  },
+  {
+    "w": "手表",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "shǒu biǎo",
+    "def": "Hán–Việt: thủ biểu",
+    "vi": "đồng hồ đeo tay"
+  },
+  {
+    "w": "手机",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "shǒu jī",
+    "def": "Hán–Việt: thủ cơ",
+    "vi": "điện thoại di động"
+  },
+  {
+    "w": "所以",
+    "pos": "liên từ",
+    "level": "HSK2",
+    "ipa": "suǒ yǐ",
+    "def": "Hán–Việt: sở dĩ",
+    "vi": "cho nên, vì vậy"
+  },
+  {
+    "w": "送",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "sòng",
+    "def": "Hán–Việt: tống",
+    "vi": "tặng, tiễn, giao hàng"
+  },
+  {
+    "w": "跳舞",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "tiào wǔ",
+    "def": "Hán–Việt: khiêu vũ",
+    "vi": "nhảy múa"
+  },
+  {
+    "w": "踢足球",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "tī zú qiú",
+    "def": "Hán–Việt: thích túc cầu",
+    "vi": "đá bóng"
+  },
+  {
+    "w": "问题",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "wèn tí",
+    "def": "Hán–Việt: vấn đề",
+    "vi": "câu hỏi, vấn đề"
+  },
+  {
+    "w": "笑",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "xiào",
+    "def": "Hán–Việt: tiếu",
+    "vi": "cười"
+  },
+  {
+    "w": "休息",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "xiū xi",
+    "def": "Hán–Việt: hưu tức",
+    "vi": "nghỉ ngơi"
+  },
+  {
+    "w": "雪",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "xuě",
+    "def": "Hán–Việt: tuyết",
+    "vi": "tuyết"
+  },
+  {
+    "w": "西瓜",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "xī guā",
+    "def": "Hán–Việt: tây qua",
+    "vi": "dưa hấu"
+  },
+  {
+    "w": "希望",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "xī wàng",
+    "def": "Hán–Việt: hi vọng",
+    "vi": "hy vọng, mong muốn"
+  },
+  {
+    "w": "新",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "xīn",
+    "def": "Hán–Việt: tân",
+    "vi": "mới"
+  },
+  {
+    "w": "洗",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "xǐ",
+    "def": "Hán–Việt: tẩy",
+    "vi": "rửa, giặt"
+  },
+  {
+    "w": "远",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "yuǎn",
+    "def": "Hán–Việt: viễn",
+    "vi": "xa"
+  },
+  {
+    "w": "药",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "yào",
+    "def": "Hán–Việt: dược",
+    "vi": "thuốc"
+  },
+  {
+    "w": "颜色",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "yán sè",
+    "def": "Hán–Việt: nhan sắc",
+    "vi": "màu sắc"
+  },
+  {
+    "w": "一起",
+    "pos": "phó từ",
+    "level": "HSK2",
+    "ipa": "yì qǐ",
+    "def": "Hán–Việt: nhất khởi",
+    "vi": "cùng nhau"
+  },
+  {
+    "w": "意思",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "yì si",
+    "def": "Hán–Việt: ý tứ",
+    "vi": "ý nghĩa, thú vị"
+  },
+  {
+    "w": "游泳",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "yóu yǒng",
+    "def": "Hán–Việt: du vịnh",
+    "vi": "bơi lội"
+  },
+  {
+    "w": "运动",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "yùn dòng",
+    "def": "Hán–Việt: vận động",
+    "vi": "tập thể dục, thể thao"
+  },
+  {
+    "w": "阴",
+    "pos": "tính từ",
+    "level": "HSK2",
+    "ipa": "yīn",
+    "def": "Hán–Việt: âm",
+    "vi": "âm u, nhiều mây"
+  },
+  {
+    "w": "因为",
+    "pos": "liên từ",
+    "level": "HSK2",
+    "ipa": "yīn wèi",
+    "def": "Hán–Việt: nhân vi",
+    "vi": "bởi vì"
+  },
+  {
+    "w": "已经",
+    "pos": "phó từ",
+    "level": "HSK2",
+    "ipa": "yǐ jīng",
+    "def": "Hán–Việt: dĩ kinh",
+    "vi": "đã, rồi"
+  },
+  {
+    "w": "丈夫",
+    "pos": "danh từ",
+    "level": "HSK2",
+    "ipa": "zhàng fu",
+    "def": "Hán–Việt: trượng phu",
+    "vi": "chồng"
+  },
+  {
+    "w": "知道",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "zhī dào",
+    "def": "Hán–Việt: tri đạo",
+    "vi": "biết"
+  },
+  {
+    "w": "找",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "zhǎo",
+    "def": "Hán–Việt: trảo",
+    "vi": "tìm, thối tiền lại"
+  },
+  {
+    "w": "准备",
+    "pos": "động từ",
+    "level": "HSK2",
+    "ipa": "zhǔn bèi",
+    "def": "Hán–Việt: chuẩn bị",
+    "vi": "chuẩn bị"
+  },
+  {
+    "w": "变化",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "biàn huà",
+    "def": "Hán–Việt: biến hóa",
+    "vi": "thay đổi, biến chuyển"
+  },
+  {
+    "w": "必须",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "bì xū",
+    "def": "Hán–Việt: tất tu",
+    "vi": "nhất thiết phải"
+  },
+  {
+    "w": "把",
+    "pos": "giới từ",
+    "level": "HSK3",
+    "ipa": "bǎ",
+    "def": "Hán–Việt: bả",
+    "vi": "đem, lấy (câu chữ 把)"
+  },
+  {
+    "w": "衬衫",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "chèn shān",
+    "def": "Hán–Việt: sấn sam",
+    "vi": "áo sơ mi"
+  },
+  {
+    "w": "成绩",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "chéng jì",
+    "def": "Hán–Việt: thành tích",
+    "vi": "thành tích, điểm số"
+  },
+  {
+    "w": "城市",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "chéng shì",
+    "def": "Hán–Việt: thành thị",
+    "vi": "thành phố"
+  },
+  {
+    "w": "春天",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "chūn tiān",
+    "def": "Hán–Việt: xuân thiên",
+    "vi": "mùa xuân"
+  },
+  {
+    "w": "词典",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "cí diǎn",
+    "def": "Hán–Việt: từ điển",
+    "vi": "từ điển"
+  },
+  {
+    "w": "参加",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "cān jiā",
+    "def": "Hán–Việt: tham gia",
+    "vi": "tham gia"
+  },
+  {
+    "w": "聪明",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "cōng ming",
+    "def": "Hán–Việt: thông minh",
+    "vi": "thông minh"
+  },
+  {
+    "w": "带",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "dài",
+    "def": "Hán–Việt: đái",
+    "vi": "mang theo, dẫn theo"
+  },
+  {
+    "w": "地铁",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "dì tiě",
+    "def": "Hán–Việt: địa thiết",
+    "vi": "tàu điện ngầm"
+  },
+  {
+    "w": "地图",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "dì tú",
+    "def": "Hán–Việt: địa đồ",
+    "vi": "bản đồ"
+  },
+  {
+    "w": "担心",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "dān xīn",
+    "def": "Hán–Việt: đam tâm",
+    "vi": "lo lắng"
+  },
+  {
+    "w": "放",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "fàng",
+    "def": "Hán–Việt: phóng",
+    "vi": "đặt, để"
+  },
+  {
+    "w": "复习",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "fù xí",
+    "def": "Hán–Việt: phục tập",
+    "vi": "ôn tập"
+  },
+  {
+    "w": "发现",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "fā xiàn",
+    "def": "Hán–Việt: phát hiện",
+    "vi": "phát hiện, nhận ra"
+  },
+  {
+    "w": "方便",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "fāng biàn",
+    "def": "Hán–Việt: phương tiện",
+    "vi": "thuận tiện"
+  },
+  {
+    "w": "关心",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "guān xīn",
+    "def": "Hán–Việt: quan tâm",
+    "vi": "quan tâm, chăm sóc"
+  },
+  {
+    "w": "故事",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "gù shi",
+    "def": "Hán–Việt: cố sự",
+    "vi": "câu chuyện"
+  },
+  {
+    "w": "干净",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "gān jìng",
+    "def": "Hán–Việt: can tịnh",
+    "vi": "sạch sẽ"
+  },
+  {
+    "w": "刚才",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "gāng cái",
+    "def": "Hán–Việt: cương tài",
+    "vi": "vừa mới, lúc nãy"
+  },
+  {
+    "w": "还",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "huán",
+    "def": "Hán–Việt: hoàn",
+    "vi": "trả lại"
+  },
+  {
+    "w": "环境",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "huán jìng",
+    "def": "Hán–Việt: hoàn cảnh",
+    "vi": "môi trường"
+  },
+  {
+    "w": "花园",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "huā yuán",
+    "def": "Hán–Việt: hoa viên",
+    "vi": "vườn hoa"
+  },
+  {
+    "w": "河",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "hé",
+    "def": "Hán–Việt: hà",
+    "vi": "dòng sông"
+  },
+  {
+    "w": "护照",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "hù zhào",
+    "def": "Hán–Việt: hộ chiếu",
+    "vi": "hộ chiếu"
+  },
+  {
+    "w": "健康",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "jiàn kāng",
+    "def": "Hán–Việt: kiện khang",
+    "vi": "khỏe mạnh"
+  },
+  {
+    "w": "借",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "jiè",
+    "def": "Hán–Việt: tá",
+    "vi": "mượn, cho mượn"
+  },
+  {
+    "w": "解决",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "jiě jué",
+    "def": "Hán–Việt: giải quyết",
+    "vi": "giải quyết"
+  },
+  {
+    "w": "检查",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "jiǎn chá",
+    "def": "Hán–Việt: kiểm tra",
+    "vi": "kiểm tra"
+  },
+  {
+    "w": "简单",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "jiǎn dān",
+    "def": "Hán–Việt: giản đơn",
+    "vi": "đơn giản"
+  },
+  {
+    "w": "决定",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "jué dìng",
+    "def": "Hán–Việt: quyết định",
+    "vi": "quyết định"
+  },
+  {
+    "w": "记得",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "jì de",
+    "def": "Hán–Việt: ký đắc",
+    "vi": "nhớ"
+  },
+  {
+    "w": "季节",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "jì jié",
+    "def": "Hán–Việt: quý tiết",
+    "vi": "mùa"
+  },
+  {
+    "w": "经常",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "jīng cháng",
+    "def": "Hán–Việt: kinh thường",
+    "vi": "thường xuyên"
+  },
+  {
+    "w": "经理",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "jīng lǐ",
+    "def": "Hán–Việt: kinh lý",
+    "vi": "giám đốc"
+  },
+  {
+    "w": "筷子",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "kuài zi",
+    "def": "Hán–Việt: khoái tử",
+    "vi": "đôi đũa"
+  },
+  {
+    "w": "客人",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "kè rén",
+    "def": "Hán–Việt: khách nhân",
+    "vi": "khách"
+  },
+  {
+    "w": "可爱",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "kě ài",
+    "def": "Hán–Việt: khả ái",
+    "vi": "đáng yêu"
+  },
+  {
+    "w": "空气",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "kōng qì",
+    "def": "Hán–Việt: không khí",
+    "vi": "không khí"
+  },
+  {
+    "w": "练习",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "liàn xí",
+    "def": "Hán–Việt: luyện tập",
+    "vi": "luyện tập, bài tập"
+  },
+  {
+    "w": "历史",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "lì shǐ",
+    "def": "Hán–Việt: lịch sử",
+    "vi": "lịch sử"
+  },
+  {
+    "w": "邻居",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "lín jū",
+    "def": "Hán–Việt: lân cư",
+    "vi": "hàng xóm"
+  },
+  {
+    "w": "明白",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "míng bai",
+    "def": "Hán–Việt: minh bạch",
+    "vi": "hiểu rõ"
+  },
+  {
+    "w": "马上",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "mǎ shàng",
+    "def": "Hán–Việt: mã thượng",
+    "vi": "lập tức, ngay bây giờ"
+  },
+  {
+    "w": "满意",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "mǎn yì",
+    "def": "Hán–Việt: mãn ý",
+    "vi": "hài lòng"
+  },
+  {
+    "w": "拿",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "ná",
+    "def": "Hán–Việt: nã",
+    "vi": "cầm, lấy"
+  },
+  {
+    "w": "难",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "nán",
+    "def": "Hán–Việt: nan",
+    "vi": "khó"
+  },
+  {
+    "w": "秋天",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "qiū tiān",
+    "def": "Hán–Việt: thu thiên",
+    "vi": "mùa thu"
+  },
+  {
+    "w": "清楚",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "qīng chu",
+    "def": "Hán–Việt: thanh sở",
+    "vi": "rõ ràng"
+  },
+  {
+    "w": "热情",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "rè qíng",
+    "def": "Hán–Việt: nhiệt tình",
+    "vi": "nhiệt tình, nồng hậu"
+  },
+  {
+    "w": "认真",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "rèn zhēn",
+    "def": "Hán–Việt: nhận chân",
+    "vi": "nghiêm túc, chăm chỉ"
+  },
+  {
+    "w": "容易",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "róng yì",
+    "def": "Hán–Việt: dung dị",
+    "vi": "dễ dàng"
+  },
+  {
+    "w": "水平",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "shuǐ píng",
+    "def": "Hán–Việt: thủy bình",
+    "vi": "trình độ, mức độ"
+  },
+  {
+    "w": "世界",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "shì jiè",
+    "def": "Hán–Việt: thế giới",
+    "vi": "thế giới"
+  },
+  {
+    "w": "树",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "shù",
+    "def": "Hán–Việt: thụ",
+    "vi": "cây cối"
+  },
+  {
+    "w": "伞",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "sǎn",
+    "def": "Hán–Việt: tản",
+    "vi": "cái ô, dù"
+  },
+  {
+    "w": "太阳",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "tài yáng",
+    "def": "Hán–Việt: thái dương",
+    "vi": "mặt trời"
+  },
+  {
+    "w": "特别",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "tè bié",
+    "def": "Hán–Việt: đặc biệt",
+    "vi": "đặc biệt"
+  },
+  {
+    "w": "提高",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "tí gāo",
+    "def": "Hán–Việt: đề cao",
+    "vi": "nâng cao, cải thiện"
+  },
+  {
+    "w": "同意",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "tóng yì",
+    "def": "Hán–Việt: đồng ý",
+    "vi": "đồng ý, tán thành"
+  },
+  {
+    "w": "图书馆",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "tú shū guǎn",
+    "def": "Hán–Việt: đồ thư quán",
+    "vi": "thư viện"
+  },
+  {
+    "w": "突然",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "tū rán",
+    "def": "Hán–Việt: đột nhiên",
+    "vi": "đột nhiên, bỗng nhiên"
+  },
+  {
+    "w": "忘记",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "wàng jì",
+    "def": "Hán–Việt: vong ký",
+    "vi": "quên"
+  },
+  {
+    "w": "完成",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "wán chéng",
+    "def": "Hán–Việt: hoàn thành",
+    "vi": "hoàn thành"
+  },
+  {
+    "w": "文化",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "wén huà",
+    "def": "Hán–Việt: văn hóa",
+    "vi": "văn hóa"
+  },
+  {
+    "w": "校长",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "xiào zhǎng",
+    "def": "Hán–Việt: hiệu trưởng",
+    "vi": "hiệu trưởng"
+  },
+  {
+    "w": "熊猫",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "xióng māo",
+    "def": "Hán–Việt: hùng miêu",
+    "vi": "gấu trúc"
+  },
+  {
+    "w": "相信",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "xiāng xìn",
+    "def": "Hán–Việt: tương tín",
+    "vi": "tin tưởng"
+  },
+  {
+    "w": "选择",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "xuǎn zé",
+    "def": "Hán–Việt: tuyển trạch",
+    "vi": "lựa chọn"
+  },
+  {
+    "w": "习惯",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "xí guàn",
+    "def": "Hán–Việt: tập quán",
+    "vi": "thói quen, quen với"
+  },
+  {
+    "w": "行李箱",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "xíng li xiāng",
+    "def": "Hán–Việt: hành lý tương",
+    "vi": "va-li hành lý"
+  },
+  {
+    "w": "月亮",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "yuè liang",
+    "def": "Hán–Việt: nguyệt lượng",
+    "vi": "mặt trăng"
+  },
+  {
+    "w": "一直",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "yì zhí",
+    "def": "Hán–Việt: nhất trực",
+    "vi": "luôn luôn, đi thẳng"
+  },
+  {
+    "w": "一定",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "yí dìng",
+    "def": "Hán–Việt: nhất định",
+    "vi": "nhất định"
+  },
+  {
+    "w": "要求",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "yāo qiú",
+    "def": "Hán–Việt: yêu cầu",
+    "vi": "yêu cầu, đòi hỏi"
+  },
+  {
+    "w": "音乐",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "yīn yuè",
+    "def": "Hán–Việt: âm nhạc",
+    "vi": "âm nhạc"
+  },
+  {
+    "w": "应该",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "yīng gāi",
+    "def": "Hán–Việt: ưng cai",
+    "vi": "nên, phải"
+  },
+  {
+    "w": "眼镜",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "yǎn jìng",
+    "def": "Hán–Việt: nhãn kính",
+    "vi": "kính mắt"
+  },
+  {
+    "w": "以后",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "yǐ hòu",
+    "def": "Hán–Việt: dĩ hậu",
+    "vi": "sau này, sau khi"
+  },
+  {
+    "w": "以前",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "yǐ qián",
+    "def": "Hán–Việt: dĩ tiền",
+    "vi": "trước đây, trước khi"
+  },
+  {
+    "w": "影响",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "yǐng xiǎng",
+    "def": "Hán–Việt: ảnh hưởng",
+    "vi": "ảnh hưởng, tác động"
+  },
+  {
+    "w": "照相机",
+    "pos": "danh từ",
+    "level": "HSK3",
+    "ipa": "zhào xiàng jī",
+    "def": "Hán–Việt: chiếu tướng cơ",
+    "vi": "máy ảnh"
+  },
+  {
+    "w": "重要",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "zhòng yào",
+    "def": "Hán–Việt: trọng yếu",
+    "vi": "quan trọng"
+  },
+  {
+    "w": "注意",
+    "pos": "động từ",
+    "level": "HSK3",
+    "ipa": "zhù yì",
+    "def": "Hán–Việt: chú ý",
+    "vi": "chú ý, cẩn thận"
+  },
+  {
+    "w": "终于",
+    "pos": "phó từ",
+    "level": "HSK3",
+    "ipa": "zhōng yú",
+    "def": "Hán–Việt: chung ư",
+    "vi": "cuối cùng thì"
+  },
+  {
+    "w": "主要",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "zhǔ yào",
+    "def": "Hán–Việt: chủ yếu",
+    "vi": "chủ yếu"
+  },
+  {
+    "w": "安静",
+    "pos": "tính từ",
+    "level": "HSK3",
+    "ipa": "ān jìng",
+    "def": "Hán–Việt: an tĩnh",
+    "vi": "yên tĩnh"
+  },
+  {
+    "w": "长城",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "Cháng chéng",
+    "def": "Hán–Việt: Trường Thành",
+    "vi": "Vạn Lý Trường Thành"
+  },
+  {
+    "w": "故宫",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "Gù gōng",
+    "def": "Hán–Việt: Cố Cung",
+    "vi": "Tử Cấm Thành (Cố Cung)"
+  },
+  {
+    "w": "标准",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "biāo zhǔn",
+    "def": "Hán–Việt: tiêu chuẩn",
+    "vi": "tiêu chuẩn, chuẩn mực"
+  },
+  {
+    "w": "表达",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "biǎo dá",
+    "def": "Hán–Việt: biểu đạt",
+    "vi": "diễn đạt, bày tỏ"
+  },
+  {
+    "w": "报名",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "bào míng",
+    "def": "Hán–Việt: báo danh",
+    "vi": "đăng ký tham gia"
+  },
+  {
+    "w": "毕业",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "bì yè",
+    "def": "Hán–Việt: tốt nghiệp",
+    "vi": "tốt nghiệp"
+  },
+  {
+    "w": "不但",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "bú dàn",
+    "def": "Hán–Việt: bất đãn",
+    "vi": "không những"
+  },
+  {
+    "w": "保护",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "bǎo hù",
+    "def": "Hán–Việt: bảo hộ",
+    "vi": "bảo vệ"
+  },
+  {
+    "w": "保证",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "bǎo zhèng",
+    "def": "Hán–Việt: bảo chứng",
+    "vi": "đảm bảo, cam đoan"
+  },
+  {
+    "w": "传统",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "chuán tǒng",
+    "def": "Hán–Việt: truyền thống",
+    "vi": "truyền thống"
+  },
+  {
+    "w": "成功",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "chéng gōng",
+    "def": "Hán–Việt: thành công",
+    "vi": "thành công"
+  },
+  {
+    "w": "诚实",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "chéng shí",
+    "def": "Hán–Việt: thành thực",
+    "vi": "trung thực, thật thà"
+  },
+  {
+    "w": "成为",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "chéng wéi",
+    "def": "Hán–Việt: thành vi",
+    "vi": "trở thành"
+  },
+  {
+    "w": "出发",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "chū fā",
+    "def": "Hán–Việt: xuất phát",
+    "vi": "xuất phát"
+  },
+  {
+    "w": "参观",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "cān guān",
+    "def": "Hán–Việt: tham quan",
+    "vi": "tham quan"
+  },
+  {
+    "w": "调查",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "diào chá",
+    "def": "Hán–Việt: điều tra",
+    "vi": "khảo sát, điều tra"
+  },
+  {
+    "w": "答案",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "dá àn",
+    "def": "Hán–Việt: đáp án",
+    "vi": "đáp án, câu trả lời"
+  },
+  {
+    "w": "放弃",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "fàng qì",
+    "def": "Hán–Việt: phóng khí",
+    "vi": "từ bỏ"
+  },
+  {
+    "w": "负责",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "fù zé",
+    "def": "Hán–Việt: phụ trách",
+    "vi": "phụ trách, chịu trách nhiệm"
+  },
+  {
+    "w": "发展",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "fā zhǎn",
+    "def": "Hán–Việt: phát triển",
+    "vi": "phát triển"
+  },
+  {
+    "w": "方面",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "fāng miàn",
+    "def": "Hán–Việt: phương diện",
+    "vi": "phương diện, mặt"
+  },
+  {
+    "w": "丰富",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "fēng fù",
+    "def": "Hán–Việt: phong phú",
+    "vi": "phong phú"
+  },
+  {
+    "w": "风景",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "fēng jǐng",
+    "def": "Hán–Việt: phong cảnh",
+    "vi": "phong cảnh"
+  },
+  {
+    "w": "过程",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "guò chéng",
+    "def": "Hán–Việt: quá trình",
+    "vi": "quá trình"
+  },
+  {
+    "w": "观点",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "guān diǎn",
+    "def": "Hán–Việt: quan điểm",
+    "vi": "quan điểm, lập trường"
+  },
+  {
+    "w": "关键",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "guān jiàn",
+    "def": "Hán–Việt: quan kiện",
+    "vi": "then chốt, mấu chốt"
+  },
+  {
+    "w": "共同",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "gòng tóng",
+    "def": "Hán–Việt: cộng đồng",
+    "vi": "chung, cùng nhau"
+  },
+  {
+    "w": "改善",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "gǎi shàn",
+    "def": "Hán–Việt: cải thiện",
+    "vi": "cải thiện"
+  },
+  {
+    "w": "感动",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "gǎn dòng",
+    "def": "Hán–Việt: cảm động",
+    "vi": "cảm động"
+  },
+  {
+    "w": "感觉",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "gǎn jué",
+    "def": "Hán–Việt: cảm giác",
+    "vi": "cảm giác"
+  },
+  {
+    "w": "鼓励",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "gǔ lì",
+    "def": "Hán–Việt: cổ lệ",
+    "vi": "khích lệ, động viên"
+  },
+  {
+    "w": "获得",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "huò dé",
+    "def": "Hán–Việt: hoạch đắc",
+    "vi": "giành được, đạt được"
+  },
+  {
+    "w": "合适",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "hé shì",
+    "def": "Hán–Việt: hợp thích",
+    "vi": "phù hợp, thích hợp"
+  },
+  {
+    "w": "后悔",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "hòu huǐ",
+    "def": "Hán–Việt: hối hận",
+    "vi": "hối hận"
+  },
+  {
+    "w": "建议",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jiàn yì",
+    "def": "Hán–Việt: kiến nghị",
+    "vi": "đề nghị, lời khuyên"
+  },
+  {
+    "w": "结果",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jié guǒ",
+    "def": "Hán–Việt: kết quả",
+    "vi": "kết quả"
+  },
+  {
+    "w": "坚持",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jiān chí",
+    "def": "Hán–Việt: kiên trì",
+    "vi": "kiên trì"
+  },
+  {
+    "w": "将来",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jiāng lái",
+    "def": "Hán–Việt: tương lai",
+    "vi": "tương lai"
+  },
+  {
+    "w": "交流",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jiāo liú",
+    "def": "Hán–Việt: giao lưu",
+    "vi": "giao lưu, trao đổi"
+  },
+  {
+    "w": "解释",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jiě shì",
+    "def": "Hán–Việt: giải thích",
+    "vi": "giải thích"
+  },
+  {
+    "w": "减少",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jiǎn shǎo",
+    "def": "Hán–Việt: giảm thiểu",
+    "vi": "giảm bớt"
+  },
+  {
+    "w": "奖学金",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jiǎng xué jīn",
+    "def": "Hán–Việt: tưởng học kim",
+    "vi": "học bổng"
+  },
+  {
+    "w": "计划",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jì huà",
+    "def": "Hán–Việt: kế hoạch",
+    "vi": "kế hoạch, dự định"
+  },
+  {
+    "w": "既然",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "jì rán",
+    "def": "Hán–Việt: ký nhiên",
+    "vi": "đã… thì…"
+  },
+  {
+    "w": "继续",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jì xù",
+    "def": "Hán–Việt: kế tục",
+    "vi": "tiếp tục"
+  },
+  {
+    "w": "及时",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "jí shí",
+    "def": "Hán–Việt: cập thời",
+    "vi": "kịp thời"
+  },
+  {
+    "w": "即使",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "jí shǐ",
+    "def": "Hán–Việt: tức sử",
+    "vi": "cho dù, ngay cả khi"
+  },
+  {
+    "w": "机会",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jī huì",
+    "def": "Hán–Việt: cơ hội",
+    "vi": "cơ hội"
+  },
+  {
+    "w": "积极",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "jī jí",
+    "def": "Hán–Việt: tích cực",
+    "vi": "tích cực, chủ động"
+  },
+  {
+    "w": "积累",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "jī lěi",
+    "def": "Hán–Việt: tích lũy",
+    "vi": "tích lũy"
+  },
+  {
+    "w": "经济",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jīng jì",
+    "def": "Hán–Việt: kinh tế",
+    "vi": "kinh tế"
+  },
+  {
+    "w": "经验",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "jīng yàn",
+    "def": "Hán–Việt: kinh nghiệm",
+    "vi": "kinh nghiệm"
+  },
+  {
+    "w": "看法",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "kàn fǎ",
+    "def": "Hán–Việt: khán pháp",
+    "vi": "quan điểm, cách nhìn"
+  },
+  {
+    "w": "科技",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "kē jì",
+    "def": "Hán–Việt: khoa kỹ",
+    "vi": "khoa học công nghệ"
+  },
+  {
+    "w": "联系",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "lián xì",
+    "def": "Hán–Việt: liên hệ",
+    "vi": "liên hệ, kết nối"
+  },
+  {
+    "w": "流利",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "liú lì",
+    "def": "Hán–Việt: lưu lợi",
+    "vi": "trôi chảy, lưu loát"
+  },
+  {
+    "w": "明显",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "míng xiǎn",
+    "def": "Hán–Việt: minh hiển",
+    "vi": "rõ rệt, rõ ràng"
+  },
+  {
+    "w": "目标",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "mù biāo",
+    "def": "Hán–Việt: mục tiêu",
+    "vi": "mục tiêu"
+  },
+  {
+    "w": "耐心",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "nài xīn",
+    "def": "Hán–Việt: nại tâm",
+    "vi": "kiên nhẫn"
+  },
+  {
+    "w": "内容",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "nèi róng",
+    "def": "Hán–Việt: nội dung",
+    "vi": "nội dung"
+  },
+  {
+    "w": "能力",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "néng lì",
+    "def": "Hán–Việt: năng lực",
+    "vi": "năng lực, khả năng"
+  },
+  {
+    "w": "判断",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "pàn duàn",
+    "def": "Hán–Việt: phán đoán",
+    "vi": "phán đoán, đánh giá"
+  },
+  {
+    "w": "平时",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "píng shí",
+    "def": "Hán–Việt: bình thời",
+    "vi": "ngày thường"
+  },
+  {
+    "w": "普遍",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "pǔ biàn",
+    "def": "Hán–Việt: phổ biến",
+    "vi": "phổ biến, rộng khắp"
+  },
+  {
+    "w": "谦虚",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "qiān xū",
+    "def": "Hán–Việt: khiêm hư",
+    "vi": "khiêm tốn"
+  },
+  {
+    "w": "确实",
+    "pos": "phó từ",
+    "level": "HSK4",
+    "ipa": "què shí",
+    "def": "Hán–Việt: xác thực",
+    "vi": "quả thực, thực sự"
+  },
+  {
+    "w": "然而",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "rán ér",
+    "def": "Hán–Việt: nhiên nhi",
+    "vi": "tuy nhiên"
+  },
+  {
+    "w": "社会",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "shè huì",
+    "def": "Hán–Việt: xã hội",
+    "vi": "xã hội"
+  },
+  {
+    "w": "适应",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "shì yìng",
+    "def": "Hán–Việt: thích ứng",
+    "vi": "thích nghi"
+  },
+  {
+    "w": "顺利",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "shùn lì",
+    "def": "Hán–Việt: thuận lợi",
+    "vi": "thuận lợi, suôn sẻ"
+  },
+  {
+    "w": "熟悉",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "shú xī",
+    "def": "Hán–Việt: thục tất",
+    "vi": "quen thuộc, nắm rõ"
+  },
+  {
+    "w": "深入",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "shēn rù",
+    "def": "Hán–Việt: thâm nhập",
+    "vi": "sâu sắc"
+  },
+  {
+    "w": "失败",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "shī bài",
+    "def": "Hán–Việt: thất bại",
+    "vi": "thất bại"
+  },
+  {
+    "w": "虽然",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "suī rán",
+    "def": "Hán–Việt: tuy nhiên",
+    "vi": "mặc dù"
+  },
+  {
+    "w": "态度",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "tài du",
+    "def": "Hán–Việt: thái độ",
+    "vi": "thái độ"
+  },
+  {
+    "w": "提供",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "tí gōng",
+    "def": "Hán–Việt: đề cung",
+    "vi": "cung cấp"
+  },
+  {
+    "w": "提醒",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "tí xǐng",
+    "def": "Hán–Việt: đề tỉnh",
+    "vi": "nhắc nhở"
+  },
+  {
+    "w": "通过",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "tōng guò",
+    "def": "Hán–Việt: thông qua",
+    "vi": "vượt qua (kỳ thi), thông qua"
+  },
+  {
+    "w": "讨论",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "tǎo lùn",
+    "def": "Hán–Việt: thảo luận",
+    "vi": "thảo luận"
+  },
+  {
+    "w": "体验",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "tǐ yàn",
+    "def": "Hán–Việt: thể nghiệm",
+    "vi": "trải nghiệm"
+  },
+  {
+    "w": "完全",
+    "pos": "phó từ",
+    "level": "HSK4",
+    "ipa": "wán quán",
+    "def": "Hán–Việt: hoàn toàn",
+    "vi": "hoàn toàn"
+  },
+  {
+    "w": "无论",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "wú lùn",
+    "def": "Hán–Việt: vô luận",
+    "vi": "bất kể, dù cho"
+  },
+  {
+    "w": "效果",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "xiào guǒ",
+    "def": "Hán–Việt: hiệu quả",
+    "vi": "hiệu quả, tác dụng"
+  },
+  {
+    "w": "效率",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "xiào lǜ",
+    "def": "Hán–Việt: hiệu suất",
+    "vi": "hiệu suất, hiệu quả"
+  },
+  {
+    "w": "信息",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "xìn xī",
+    "def": "Hán–Việt: tín tức",
+    "vi": "thông tin"
+  },
+  {
+    "w": "信心",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "xìn xīn",
+    "def": "Hán–Việt: tín tâm",
+    "vi": "niềm tin, sự tự tin"
+  },
+  {
+    "w": "吸引",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "xī yǐn",
+    "def": "Hán–Việt: hấp dẫn",
+    "vi": "thu hút, hấp dẫn"
+  },
+  {
+    "w": "原因",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "yuán yīn",
+    "def": "Hán–Việt: nguyên nhân",
+    "vi": "nguyên nhân"
+  },
+  {
+    "w": "艺术",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "yì shù",
+    "def": "Hán–Việt: nghệ thuật",
+    "vi": "nghệ thuật"
+  },
+  {
+    "w": "印象",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "yìn xiàng",
+    "def": "Hán–Việt: ấn tượng",
+    "vi": "ấn tượng"
+  },
+  {
+    "w": "压力",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "yā lì",
+    "def": "Hán–Việt: áp lực",
+    "vi": "áp lực"
+  },
+  {
+    "w": "因此",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "yīn cǐ",
+    "def": "Hán–Việt: nhân thử",
+    "vi": "do đó, vì thế"
+  },
+  {
+    "w": "优秀",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "yōu xiù",
+    "def": "Hán–Việt: ưu tú",
+    "vi": "xuất sắc, ưu tú"
+  },
+  {
+    "w": "勇敢",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "yǒng gǎn",
+    "def": "Hán–Việt: dũng cảm",
+    "vi": "dũng cảm"
+  },
+  {
+    "w": "语法",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "yǔ fǎ",
+    "def": "Hán–Việt: ngữ pháp",
+    "vi": "ngữ pháp"
+  },
+  {
+    "w": "专门",
+    "pos": "phó từ",
+    "level": "HSK4",
+    "ipa": "zhuān mén",
+    "def": "Hán–Việt: chuyên môn",
+    "vi": "chuyên biệt, dành riêng"
+  },
+  {
+    "w": "证明",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zhèng míng",
+    "def": "Hán–Việt: chứng minh",
+    "vi": "chứng minh"
+  },
+  {
+    "w": "值得",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zhí dé",
+    "def": "Hán–Việt: trị đắc",
+    "vi": "đáng, xứng đáng"
+  },
+  {
+    "w": "著名",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "zhù míng",
+    "def": "Hán–Việt: trứ danh",
+    "vi": "nổi tiếng"
+  },
+  {
+    "w": "只要",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "zhǐ yào",
+    "def": "Hán–Việt: chỉ yếu",
+    "vi": "chỉ cần"
+  },
+  {
+    "w": "只有",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "zhǐ yǒu",
+    "def": "Hán–Việt: chỉ hữu",
+    "vi": "chỉ có… mới…"
+  },
+  {
+    "w": "责任",
+    "pos": "danh từ",
+    "level": "HSK4",
+    "ipa": "zé rèn",
+    "def": "Hán–Việt: trách nhiệm",
+    "vi": "trách nhiệm"
+  },
+  {
+    "w": "自信",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "zì xìn",
+    "def": "Hán–Việt: tự tín",
+    "vi": "tự tin"
+  },
+  {
+    "w": "尊重",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zūn zhòng",
+    "def": "Hán–Việt: tôn trọng",
+    "vi": "tôn trọng"
+  },
+  {
+    "w": "仔细",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "zǐ xì",
+    "def": "Hán–Việt: tử tế",
+    "vi": "cẩn thận, tỉ mỉ"
+  },
+  {
+    "w": "总结",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "zǒng jié",
+    "def": "Hán–Việt: tổng kết",
+    "vi": "tổng kết, đúc kết"
+  },
+  {
+    "w": "按照",
+    "pos": "giới từ",
+    "level": "HSK4",
+    "ipa": "àn zhào",
+    "def": "Hán–Việt: án chiếu",
+    "vi": "dựa theo, căn cứ theo"
+  },
+  {
+    "w": "而且",
+    "pos": "liên từ",
+    "level": "HSK4",
+    "ipa": "ér qiě",
+    "def": "Hán–Việt: nhi thả",
+    "vi": "mà còn"
+  },
+  {
+    "w": "安排",
+    "pos": "động từ",
+    "level": "HSK4",
+    "ipa": "ān pái",
+    "def": "Hán–Việt: an bài",
+    "vi": "sắp xếp, bố trí"
+  },
+  {
+    "w": "安全",
+    "pos": "tính từ",
+    "level": "HSK4",
+    "ipa": "ān quán",
+    "def": "Hán–Việt: an toàn",
+    "vi": "an toàn"
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "hero_knight": {
+    "name": "hero_knight",
+    "w": 38,
+    "h": 38,
+    "count": 38,
+    "slices": "/sprites/stacked/hero_knight_slices.png",
+    "emissive": "/sprites/stacked/hero_knight_emissive.png"
+  },
+  "hero_axe": {
+    "name": "hero_axe",
+    "w": 38,
+    "h": 38,
+    "count": 38,
+    "slices": "/sprites/stacked/hero_axe_slices.png",
+    "emissive": "/sprites/stacked/hero_axe_emissive.png"
+  },
+  "hero_assassin": {
+    "name": "hero_assassin",
+    "w": 38,
+    "h": 38,
+    "count": 38,
+    "slices": "/sprites/stacked/hero_assassin_slices.png",
+    "emissive": "/sprites/stacked/hero_assassin_emissive.png"
+  },
+  "hero_mage": {
+    "name": "hero_mage",
+    "w": 38,
+    "h": 38,
+    "count": 38,
+    "slices": "/sprites/stacked/hero_mage_slices.png",
+    "emissive": "/sprites/stacked/hero_mage_emissive.png"
+  },
+  "skill_knight": {
+    "name": "skill_knight",
+    "w": 32,
+    "h": 32,
+    "count": 24,
+    "slices": "/sprites/stacked/skill_knight_slices.png",
+    "emissive": "/sprites/stacked/skill_knight_emissive.png"
+  },
+  "skill_axe": {
+    "name": "skill_axe",
+    "w": 30,
+    "h": 30,
+    "count": 22,
+    "slices": "/sprites/stacked/skill_axe_slices.png",
+    "emissive": "/sprites/stacked/skill_axe_emissive.png"
+  },
+  "skill_assassin": {
+    "name": "skill_assassin",
+    "w": 30,
+    "h": 30,
+    "count": 22,
+    "slices": "/sprites/stacked/skill_assassin_slices.png",
+    "emissive": "/sprites/stacked/skill_assassin_emissive.png"
+  },
+  "skill_mage": {
+    "name": "skill_mage",
+    "w": 32,
+    "h": 32,
+    "count": 24,
+    "slices": "/sprites/stacked/skill_mage_slices.png",
+    "emissive": "/sprites/stacked/skill_mage_emissive.png"
+  },
+  "prop_jiangnan_house": {
+    "name": "prop_jiangnan_house",
+    "w": 38,
+    "h": 34,
+    "count": 34,
+    "slices": "/sprites/stacked/prop_jiangnan_house_slices.png",
+    "emissive": "/sprites/stacked/prop_jiangnan_house_emissive.png"
+  },
+  "prop_willow": {
+    "name": "prop_willow",
+    "w": 32,
+    "h": 32,
+    "count": 36,
+    "slices": "/sprites/stacked/prop_willow_slices.png"
+  },
+  "prop_peach_tree": {
+    "name": "prop_peach_tree",
+    "w": 30,
+    "h": 30,
+    "count": 34,
+    "slices": "/sprites/stacked/prop_peach_tree_slices.png"
+  },
+  "prop_sampan": {
+    "name": "prop_sampan",
+    "w": 22,
+    "h": 34,
+    "count": 18,
+    "slices": "/sprites/stacked/prop_sampan_slices.png",
+    "emissive": "/sprites/stacked/prop_sampan_emissive.png"
+  },
+  "prop_changan_gate": {
+    "name": "prop_changan_gate",
+    "w": 40,
+    "h": 34,
+    "count": 46,
+    "slices": "/sprites/stacked/prop_changan_gate_slices.png",
+    "emissive": "/sprites/stacked/prop_changan_gate_emissive.png"
+  },
+  "prop_red_lantern": {
+    "name": "prop_red_lantern",
+    "w": 18,
+    "h": 18,
+    "count": 32,
+    "slices": "/sprites/stacked/prop_red_lantern_slices.png",
+    "emissive": "/sprites/stacked/prop_red_lantern_emissive.png"
+  },
+  "prop_teahouse": {
+    "name": "prop_teahouse",
+    "w": 36,
+    "h": 32,
+    "count": 40,
+    "slices": "/sprites/stacked/prop_teahouse_slices.png",
+    "emissive": "/sprites/stacked/prop_teahouse_emissive.png"
+  },
+  "prop_pagoda": {
+    "name": "prop_pagoda",
+    "w": 36,
+    "h": 36,
+    "count": 52,
+    "slices": "/sprites/stacked/prop_pagoda_slices.png",
+    "emissive": "/sprites/stacked/prop_pagoda_emissive.png"
+  },
+  "prop_bamboo_scroll": {
+    "name": "prop_bamboo_scroll",
+    "w": 26,
+    "h": 20,
+    "count": 16,
+    "slices": "/sprites/stacked/prop_bamboo_scroll_slices.png",
+    "emissive": "/sprites/stacked/prop_bamboo_scroll_emissive.png"
+  },
+  "prop_lotus_lantern": {
+    "name": "prop_lotus_lantern",
+    "w": 22,
+    "h": 22,
+    "count": 16,
+    "slices": "/sprites/stacked/prop_lotus_lantern_slices.png",
+    "emissive": "/sprites/stacked/prop_lotus_lantern_emissive.png"
+  },
+  "prop_imperial_hall": {
+    "name": "prop_imperial_hall",
+    "w": 42,
+    "h": 36,
+    "count": 46,
+    "slices": "/sprites/stacked/prop_imperial_hall_slices.png",
+    "emissive": "/sprites/stacked/prop_imperial_hall_emissive.png"
+  },
+  "prop_dragon_pillar": {
+    "name": "prop_dragon_pillar",
+    "w": 22,
+    "h": 22,
+    "count": 34,
+    "slices": "/sprites/stacked/prop_dragon_pillar_slices.png",
+    "emissive": "/sprites/stacked/prop_dragon_pillar_emissive.png"
+  }
+}

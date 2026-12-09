@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-09T00:08:26.450676+00:00",
+  "dictionary": {
+    "total": 399,
+    "with_ipa": 399,
+    "with_definition": 399
+  },
+  "lessons": 24,
+  "lessonWords": 240,
+  "grammarTopics": 16,
+  "grammarExercises": 96,
+  "sounds": 52,
+  "sources": [
+    {
+      "name": "HSK Standard Curriculum (1–4)",
+      "owner": "Hanban / CLEC",
+      "url": "https://www.chinesetest.cn/"
+    },
+    {
+      "name": "CC-CEDICT",
+      "owner": "MDBG Open Chinese-English Dictionary",
+      "url": "https://cc-cedict.org/"
+    },
+    {
+      "name": "Hán–Việt & Pinyin Standard",
+      "owner": "AimHSK Curated Vietnamese Edition",
+      "url": "https://github.com/"
+    }
+  ]
+}

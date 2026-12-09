@@ -1,0 +1,1806 @@
+[
+  {
+    "slug": "cau-chu-shi",
+    "level": "HSK1",
+    "order": 1,
+    "title": "Câu chữ 是 (shì) — Khẳng định & Phủ định",
+    "titleEn": "“是”字句",
+    "summary": "Dùng 是 để nối hai danh từ (A là B) và 不是 để phủ định; tuyệt đối không đặt 是 trước tính từ như tiếng Anh.",
+    "sections": [
+      {
+        "heading": "Công thức cơ bản",
+        "body": "Chủ ngữ + 是 / 不是 + Danh từ (nghề nghiệp, quốc tịch, danh tính).",
+        "table": {
+          "headers": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "A + 是 + B",
+              "我是学生。(Wǒ shì xuésheng.)"
+            ],
+            [
+              "Phủ định",
+              "A + 不是 (bú shì) + B",
+              "他不是医生。(Tā bú shì yīshēng.)"
+            ],
+            [
+              "Nghi vấn",
+              "A + 是 + B + 吗？",
+              "你是越南人吗？(Nǐ shì Yuènán rén ma?)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "我是越南学生。(Wǒ shì Yuènán xuésheng.)",
+            "vi": "Tôi là học sinh Việt Nam."
+          },
+          {
+            "en": "这不是我的书。(Zhè bú shì wǒ de shū.)",
+            "vi": "Đây không phải là sách của tôi."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Chữ 不 đọc là bù, nhưng đứng trước thanh 4 như 是 (shì) phải biến âm thành bú shì!",
+      "Với tính từ (tốt, đẹp, bận) dùng 很 (hěn), KHÔNG dùng 是: 我很忙 (đúng), tránh nói 我是忙."
+    ],
+    "exercises": [
+      {
+        "id": "h1g1-1",
+        "type": "choice",
+        "question": "Chọn câu đúng nghĩa 'Tôi là học sinh':",
+        "options": [
+          "我是学生。",
+          "我很学生。",
+          "我有学生。",
+          "我在学生。"
+        ],
+        "answer": 0,
+        "explanation": "Dùng 是 để nối chủ ngữ với danh từ chỉ nghề nghiệp/danh tính."
+      },
+      {
+        "id": "h1g1-2",
+        "type": "choice",
+        "question": "Phủ định của '他是老师' là:",
+        "options": [
+          "他没老师。",
+          "他不是老师。",
+          "他不老师。",
+          "他没有老师。"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định của 是 luôn là 不是 (bú shì)."
+      },
+      {
+        "id": "h1g1-3",
+        "type": "choice",
+        "question": "Biến âm đúng của '不是' là:",
+        "options": [
+          "bù shì",
+          "bú shì",
+          "bǔ shì",
+          "bū shì"
+        ],
+        "answer": 1,
+        "explanation": "不 đứng trước thanh 4 (shì) đổi thành thanh 2 (bú)."
+      },
+      {
+        "id": "h1g1-4",
+        "type": "choice",
+        "question": "Câu nào SAI ngữ pháp tiếng Trung?",
+        "options": [
+          "她是医生。",
+          "我很忙。",
+          "我是很高兴。",
+          "他不是中国人。"
+        ],
+        "answer": 2,
+        "explanation": "Trước tính từ 高兴 chỉ dùng phó từ mức độ 很, không dùng 是."
+      },
+      {
+        "id": "h1g1-5",
+        "type": "choice",
+        "question": "Điền từ: 这___我的汉语书。",
+        "options": [
+          "是",
+          "很",
+          "吗",
+          "在"
+        ],
+        "answer": 0,
+        "explanation": "Nối đại từ 这 (đây) với cụm danh từ 我的汉语书 dùng 是."
+      },
+      {
+        "id": "h1g1-6",
+        "type": "choice",
+        "question": "Hỏi 'Bạn có phải là giáo viên không?':",
+        "options": [
+          "你是老师吗？",
+          "你什么老师？",
+          "你在老师吗？",
+          "你有老师吗？"
+        ],
+        "answer": 0,
+        "explanation": "Thêm trợ từ 吗 ở cuối câu trần thuật để tạo câu hỏi Có/Không."
+      }
+    ]
+  },
+  {
+    "slug": "cau-hoi-ma-shenme-na",
+    "level": "HSK1",
+    "order": 2,
+    "title": "Câu nghi vấn với 吗, 什么, 哪, 谁",
+    "titleEn": "疑问句 (吗 / 什么 / 哪)",
+    "summary": "Cách đặt câu hỏi Có/Không với 吗 và câu hỏi có từ nghi vấn (không đảo ngữ như tiếng Anh!).",
+    "sections": [
+      {
+        "heading": "Điểm cực dễ nhớ cho người Việt",
+        "body": "Trong tiếng Trung, từ để hỏi (什么, 谁, 哪儿) đặt ĐÚNG vị trí của câu trả lời — không cần đảo lên đầu câu!",
+        "examples": [
+          {
+            "en": "你叫什么名字？(Nǐ jiào shénme míngzi?)",
+            "vi": "Bạn tên là gì?"
+          },
+          {
+            "en": "他是谁？(Tā shì shuí?)",
+            "vi": "Anh ấy là ai?"
+          },
+          {
+            "en": "你去哪儿？(Nǐ qù nǎr?)",
+            "vi": "Bạn đi đâu thế?"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Đã có từ để hỏi (什么, 谁, 哪) thì KHÔNG thêm 吗 ở cuối câu!",
+      "哪 (nǎ, thanh 3) là 'nào', còn 那 (nà, thanh 4) là 'kia/đó'."
+    ],
+    "exercises": [
+      {
+        "id": "h1g2-1",
+        "type": "choice",
+        "question": "Điền từ: 你叫___名字？",
+        "options": [
+          "吗",
+          "什么",
+          "谁",
+          "哪儿"
+        ],
+        "answer": 1,
+        "explanation": "什么 (shénme) đứng trước danh từ 名字 để hỏi 'tên gì'."
+      },
+      {
+        "id": "h1g2-2",
+        "type": "choice",
+        "question": "Câu nào đúng ngữ pháp?",
+        "options": [
+          "你叫什么名字吗？",
+          "他是谁吗？",
+          "你喜欢喝茶吗？",
+          "你去哪儿吗？"
+        ],
+        "answer": 2,
+        "explanation": "Câu đã có 什么/谁/哪儿 không được thêm 吗."
+      },
+      {
+        "id": "h1g2-3",
+        "type": "choice",
+        "question": "Hỏi 'Bạn là người nước nào?':",
+        "options": [
+          "你是哪国人？",
+          "你是那国人？",
+          "你是谁国人？",
+          "你是吗国人？"
+        ],
+        "answer": 0,
+        "explanation": "哪国人 (nǎ guó rén) = người nước nào."
+      },
+      {
+        "id": "h1g2-4",
+        "type": "choice",
+        "question": "Điền từ: 那个老师是___？",
+        "options": [
+          "什么",
+          "谁",
+          "哪儿",
+          "多少"
+        ],
+        "answer": 1,
+        "explanation": "Hỏi người dùng 谁 (shuí / shéi)."
+      },
+      {
+        "id": "h1g2-5",
+        "type": "choice",
+        "question": "Hỏi 'Quyển sách này bao nhiêu tiền?':",
+        "options": [
+          "这本书多少钱？",
+          "这本书什么钱？",
+          "这本书谁钱？",
+          "这本书哪儿钱？"
+        ],
+        "answer": 0,
+        "explanation": "多少钱 (duōshao qián) dùng để hỏi giá tiền."
+      },
+      {
+        "id": "h1g2-6",
+        "type": "choice",
+        "question": "Điền từ: 你现在在___？",
+        "options": [
+          "谁",
+          "哪儿",
+          "吗",
+          "几"
+        ],
+        "answer": 1,
+        "explanation": "在 + 哪儿 hỏi vị trí 'đang ở đâu'."
+      }
+    ]
+  },
+  {
+    "slug": "luong-tu-co-ban",
+    "level": "HSK1",
+    "order": 3,
+    "title": "Lượng từ cơ bản (个, 本, 杯, 口, 件)",
+    "titleEn": "常用量词",
+    "summary": "Giữa số từ / đại từ chỉ thị (这/那) và danh từ bắt buộc phải có lượng từ tương ứng.",
+    "sections": [
+      {
+        "heading": "Công thức: Số từ / 这 / 那 + Lượng từ + Danh từ",
+        "body": "Giống như 'một quyển sách', 'hai cái cốc' trong tiếng Việt, tiếng Trung luôn yêu cầu lượng từ.",
+        "table": {
+          "headers": [
+            "Lượng từ",
+            "Pinyin",
+            "Dùng cho",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "个",
+              "gè",
+              "Người, vật chung",
+              "三个朋友 (3 người bạn)"
+            ],
+            [
+              "本",
+              "běn",
+              "Sách, vở, từ điển",
+              "两本书 (2 quyển sách)"
+            ],
+            [
+              "杯",
+              "bēi",
+              "Cốc, ly nước/trà",
+              "一杯茶 (1 cốc trà)"
+            ],
+            [
+              "口",
+              "kǒu",
+              "Thành viên gia đình",
+              "我家有四口人"
+            ],
+            [
+              "件",
+              "jiàn",
+              "Áo, sự việc",
+              "一件衣服 (1 chiếc áo)"
+            ]
+          ]
+        }
+      }
+    ],
+    "tips": [
+      "Trước lượng từ luôn dùng 两 (liǎng) chứ không dùng 二 (èr): 两个人, 两本书."
+    ],
+    "exercises": [
+      {
+        "id": "h1g3-1",
+        "type": "choice",
+        "question": "Chọn cách nói đúng cho 'hai quyển sách':",
+        "options": [
+          "二本书",
+          "两本书",
+          "两个书",
+          "二个书"
+        ],
+        "answer": 1,
+        "explanation": "Số 2 đứng trước lượng từ dùng 两; sách dùng lượng từ 本."
+      },
+      {
+        "id": "h1g3-2",
+        "type": "choice",
+        "question": "请给我一___绿茶。",
+        "options": [
+          "本",
+          "杯",
+          "件",
+          "口"
+        ],
+        "answer": 1,
+        "explanation": "Đồ uống đựng trong cốc dùng lượng từ 杯 (bēi)."
+      },
+      {
+        "id": "h1g3-3",
+        "type": "choice",
+        "question": "我家有五___人。",
+        "options": [
+          "本",
+          "杯",
+          "口",
+          "件"
+        ],
+        "answer": 2,
+        "explanation": "Đếm nhân khẩu trong gia đình dùng 口 (kǒu)."
+      },
+      {
+        "id": "h1g3-4",
+        "type": "choice",
+        "question": "我想买这___红色外套。",
+        "options": [
+          "件",
+          "本",
+          "口",
+          "杯"
+        ],
+        "answer": 0,
+        "explanation": "Quần áo (phần trên) dùng lượng từ 件 (jiàn)."
+      },
+      {
+        "id": "h1g3-5",
+        "type": "choice",
+        "question": "他有三___中国朋友。",
+        "options": [
+          "本",
+          "个",
+          "杯",
+          "件"
+        ],
+        "answer": 1,
+        "explanation": "Người nói chung dùng lượng từ 个 (gè)."
+      },
+      {
+        "id": "h1g3-6",
+        "type": "choice",
+        "question": "哪___词典是你的？",
+        "options": [
+          "本",
+          "杯",
+          "口",
+          "件"
+        ],
+        "answer": 0,
+        "explanation": "Từ điển là dạng sách đóng quyển nên dùng 本."
+      }
+    ]
+  },
+  {
+    "slug": "trat-tu-thoi-gian-dia-diem",
+    "level": "HSK1",
+    "order": 4,
+    "title": "Trật tự câu: Thời gian – Địa điểm – Hành động",
+    "titleEn": "语序：时间 + 地点 + 动作",
+    "summary": "Khác với tiếng Việt (làm gì + ở đâu + lúc nào), tiếng Trung luôn đặt Thời gian và 在 + Địa điểm TRƯỚC động từ!",
+    "sections": [
+      {
+        "heading": "Quy tắc vàng HSK",
+        "body": "Chủ ngữ + [Thời gian] + [在 + Địa điểm] + Động từ + Tân ngữ.",
+        "examples": [
+          {
+            "en": "我明天上午在图书馆学习汉语。",
+            "vi": "Sáng mai tôi học tiếng Hán ở thư viện."
+          },
+          {
+            "en": "妈妈现在在家里做饭。",
+            "vi": "Bây giờ mẹ đang nấu cơm ở nhà."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Không nói '我学习汉语在学校' mà phải nói '我在学校学习汉语'!"
+    ],
+    "exercises": [
+      {
+        "id": "h1g4-1",
+        "type": "choice",
+        "question": "Chọn trật tự đúng cho 'Tôi ăn cơm ở nhà hàng':",
+        "options": [
+          "我吃饭在饭馆。",
+          "我在饭馆吃饭。",
+          "在饭馆吃饭我。",
+          "我饭馆在吃饭。"
+        ],
+        "answer": 1,
+        "explanation": "在 + Địa điểm luôn đứng trước động từ 吃饭."
+      },
+      {
+        "id": "h1g4-2",
+        "type": "choice",
+        "question": "Chọn câu đúng 'Ngày mai tôi đi Bắc Kinh':",
+        "options": [
+          "我去北京明天。",
+          "我明天去北京。",
+          "去北京我明天。",
+          "我北京明天去。"
+        ],
+        "answer": 1,
+        "explanation": "Thời gian (明天) đứng trước động từ (去)."
+      },
+      {
+        "id": "h1g4-3",
+        "type": "choice",
+        "question": "Sắp xếp: (1)看书 (2)下午 (3)在图书馆 (4)我",
+        "options": [
+          "4-2-3-1",
+          "4-1-3-2",
+          "4-3-2-1",
+          "2-4-1-3"
+        ],
+        "answer": 0,
+        "explanation": "我 + 下午 + 在图书馆 + 看书."
+      },
+      {
+        "id": "h1g4-4",
+        "type": "choice",
+        "question": "Chọn câu đúng:",
+        "options": [
+          "爸爸工作在公司。",
+          "爸爸在公司工作。",
+          "爸爸在工作公司。",
+          "在公司爸爸工作吗？"
+        ],
+        "answer": 1,
+        "explanation": "在公司 đứng trước động từ 工作."
+      },
+      {
+        "id": "h1g4-5",
+        "type": "choice",
+        "question": "Thời gian trong tiếng Trung sắp xếp theo chiều:",
+        "options": [
+          "Nhỏ trước, lớn sau (giờ -> ngày -> năm)",
+          "Lớn trước, nhỏ sau (năm -> tháng -> ngày -> giờ)",
+          "Tùy ý",
+          "Luôn đứng cuối câu"
+        ],
+        "answer": 1,
+        "explanation": "Tiếng Trung luôn đi từ đơn vị lớn đến nhỏ: 2026年12月9日上午8点."
+      },
+      {
+        "id": "h1g4-6",
+        "type": "choice",
+        "question": "Điền vào chỗ trống: 我每天晚上___房间复习生词。",
+        "options": [
+          "在",
+          "是",
+          "有",
+          "去"
+        ],
+        "answer": 0,
+        "explanation": "在 + 房间 = ở trong phòng."
+      }
+    ]
+  },
+  {
+    "slug": "tro-tu-le",
+    "level": "HSK2",
+    "order": 5,
+    "title": "Trợ từ động thái 了 (le) — Hoàn thành & Biến đổi",
+    "titleEn": "动态助词“了”",
+    "summary": "Phân biệt 了 sau động từ (hành động đã hoàn thành) và 了 cuối câu (sự thay đổi trạng thái), kèm phủ định 没(有).",
+    "sections": [
+      {
+        "heading": "2 cách dùng cốt lõi của 了",
+        "body": "1) Động từ + 了 + Tân ngữ (có số lượng): nhấn mạnh hành động đã xong. 2) Cuối câu + 了: báo hiệu sự thay đổi so với trước.",
+        "examples": [
+          {
+            "en": "我买了一本汉语词典。",
+            "vi": "Tôi đã mua một cuốn từ điển tiếng Hán."
+          },
+          {
+            "en": "下雨了，快回家吧！",
+            "vi": "Trời mưa rồi, mau về nhà thôi!"
+          },
+          {
+            "en": "昨天我没去商店。(KHÔNG dùng 了)",
+            "vi": "Hôm qua tôi không đi cửa hàng."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Khi phủ định quá khứ bằng 没 / 没有, TUYỆT ĐỐI BỎ 了 sau động từ!"
+    ],
+    "exercises": [
+      {
+        "id": "h2g1-1",
+        "type": "choice",
+        "question": "Chọn câu phủ định đúng cho 'Tôi đã mua sách':",
+        "options": [
+          "我没买了书。",
+          "我没买书。",
+          "我不买了书。",
+          "我不了买书。"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định hành động đã xảy ra dùng 没 + V, bỏ 了."
+      },
+      {
+        "id": "h2g1-2",
+        "type": "choice",
+        "question": "昨天我吃___两碗米饭。",
+        "options": [
+          "着",
+          "了",
+          "吗",
+          "比"
+        ],
+        "answer": 1,
+        "explanation": "吃 + 了 + 两碗米饭 diễn tả hành động ăn đã hoàn thành."
+      },
+      {
+        "id": "h2g1-3",
+        "type": "choice",
+        "question": "Câu '天黑了' dùng 了 để diễn tả:",
+        "options": [
+          "Mệnh lệnh",
+          "Sự thay đổi trạng thái (trời đã tối rồi)",
+          "Kinh nghiệm",
+          "So sánh"
+        ],
+        "answer": 1,
+        "explanation": "了 cuối câu diễn tả trạng thái mới xuất hiện."
+      },
+      {
+        "id": "h2g1-4",
+        "type": "choice",
+        "question": "他昨天___来上课。",
+        "options": [
+          "不",
+          "没",
+          "了",
+          "别"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định sự việc trong quá khứ dùng 没."
+      },
+      {
+        "id": "h2g1-5",
+        "type": "choice",
+        "question": "我已经喝___三杯水了。",
+        "options": [
+          "了",
+          "在",
+          "被",
+          "把"
+        ],
+        "answer": 0,
+        "explanation": "喝了三杯水了 nhấn mạnh lượng đã hoàn thành tính đến hiện tại."
+      },
+      {
+        "id": "h2g1-6",
+        "type": "choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "我昨天没去公园。",
+          "他买了一件衣服。",
+          "我没看了那部电影。",
+          "现在天气变冷了。"
+        ],
+        "answer": 2,
+        "explanation": "Đã có 没 thì không dùng 了 sau 看."
+      }
+    ]
+  },
+  {
+    "slug": "cau-so-sanh-bi",
+    "level": "HSK2",
+    "order": 6,
+    "title": "Câu so sánh với 比 (bǐ)",
+    "titleEn": "“比”字比较句",
+    "summary": "So sánh A hơn B về tính chất hoặc mức độ: A 比 B + Tính từ + (一点儿 / 得多 / 数量).",
+    "sections": [
+      {
+        "heading": "Công thức & Lưu ý sống còn",
+        "body": "A + 比 + B + Tính từ. TUYỆT ĐỐI KHÔNG đặt 很 / 非常 trước tính từ trong câu chữ 比! Muốn nhấn mạnh dùng 多了 / 得多 ở SAU tính từ.",
+        "examples": [
+          {
+            "en": "今天比昨天冷多了。",
+            "vi": "Hôm nay lạnh hơn hôm qua nhiều."
+          },
+          {
+            "en": "哥哥比我高五厘米。",
+            "vi": "Anh trai cao hơn tôi 5 cm."
+          },
+          {
+            "en": "这件衣服没有那件贵。",
+            "vi": "Chiếc áo này không đắt bằng chiếc kia."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Nói '今天比昨天冷得多' (đúng), KHÔNG nói '今天比昨天很冷'!"
+    ],
+    "exercises": [
+      {
+        "id": "h2g2-1",
+        "type": "choice",
+        "question": "Chọn câu đúng 'Hôm nay nóng hơn hôm qua nhiều':",
+        "options": [
+          "今天比昨天很热。",
+          "今天比昨天热多了。",
+          "今天很比昨天热。",
+          "今天比昨天非常热。"
+        ],
+        "answer": 1,
+        "explanation": "Không dùng 很/非常 trước tính từ trong câu 比; dùng 多了 sau tính từ."
+      },
+      {
+        "id": "h2g2-2",
+        "type": "choice",
+        "question": "飞机___火车快。",
+        "options": [
+          "比",
+          "把",
+          "被",
+          "在"
+        ],
+        "answer": 0,
+        "explanation": "A 比 B + tính từ = A ... hơn B."
+      },
+      {
+        "id": "h2g2-3",
+        "type": "choice",
+        "question": "Phủ định của '我比他高' là:",
+        "options": [
+          "我不比他高 / 我没有他高",
+          "我比他不高",
+          "我没比他高",
+          "我比不他高"
+        ],
+        "answer": 0,
+        "explanation": "Phủ định đặt 不 trước 比 hoặc dùng 没有 (không bằng)."
+      },
+      {
+        "id": "h2g2-4",
+        "type": "choice",
+        "question": "苹果比西瓜便宜___。",
+        "options": [
+          "一点儿",
+          "很",
+          "非常",
+          "太"
+        ],
+        "answer": 0,
+        "explanation": "一点儿 đặt sau tính từ chỉ chênh lệch nhỏ."
+      },
+      {
+        "id": "h2g2-5",
+        "type": "choice",
+        "question": "我的房间___你的大五平方米。",
+        "options": [
+          "比",
+          "和",
+          "跟",
+          "从"
+        ],
+        "answer": 0,
+        "explanation": "A 比 B + tính từ + số lượng cụ thể."
+      },
+      {
+        "id": "h2g2-6",
+        "type": "choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "他跑得比我快。",
+          "这本书比那本贵十块。",
+          "妹妹比我非常高。",
+          "今天没有昨天冷。"
+        ],
+        "answer": 2,
+        "explanation": "Không dùng 非常 trong câu so sánh chữ 比."
+      }
+    ]
+  },
+  {
+    "slug": "bo-ngu-trang-thai-de",
+    "level": "HSK2",
+    "order": 7,
+    "title": "Bổ ngữ trạng thái với 得 (de)",
+    "titleEn": "状态补语“得”",
+    "summary": "Miêu tả mức độ hoặc trạng thái thực hiện hành động: Động từ + 得 + Phó từ + Tính từ.",
+    "sections": [
+      {
+        "heading": "Khi động từ có tân ngữ",
+        "body": "Nếu có tân ngữ, phải lặp lại động từ: Chủ ngữ + (V) + Tân ngữ + V + 得 + Tính từ.",
+        "examples": [
+          {
+            "en": "她说汉语说得很流利。",
+            "vi": "Cô ấy nói tiếng Hán rất trôi chảy."
+          },
+          {
+            "en": "他写汉字写得非常漂亮。",
+            "vi": "Anh ấy viết chữ Hán cực kỳ đẹp."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Phân biệt 3 chữ 'de': 的 (sở hữu/định ngữ), 地 (trạng ngữ trước V), 得 (bổ ngữ sau V)."
+    ],
+    "exercises": [
+      {
+        "id": "h2g3-1",
+        "type": "choice",
+        "question": "他跑___非常快。",
+        "options": [
+          "的",
+          "地",
+          "得",
+          "了"
+        ],
+        "answer": 2,
+        "explanation": "Sau động từ 跑 đánh giá mức độ nhanh dùng 得."
+      },
+      {
+        "id": "h2g3-2",
+        "type": "choice",
+        "question": "Chọn câu đúng 'Cô ấy hát rất hay':",
+        "options": [
+          "她唱歌得很好听。",
+          "她唱歌动听。",
+          "她唱歌唱得很好听。",
+          "她得唱歌很好听。"
+        ],
+        "answer": 2,
+        "explanation": "唱歌 là động từ ly hợp có tân ngữ 歌, cần lặp lại 唱 trước 得."
+      },
+      {
+        "id": "h2g3-3",
+        "type": "choice",
+        "question": "你今天起___真早！",
+        "options": [
+          "的",
+          "得",
+          "地",
+          "着"
+        ],
+        "answer": 1,
+        "explanation": "起 + 得 + 真早 = dậy thật sớm."
+      },
+      {
+        "id": "h2g3-4",
+        "type": "choice",
+        "question": "Phủ định của '他写得好' là:",
+        "options": [
+          "他不写得好。",
+          "他写得不好。",
+          "他没写得好。",
+          "他写不好得。"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định đặt 不 ngay sau 得 (写得不好)."
+      },
+      {
+        "id": "h2g3-5",
+        "type": "choice",
+        "question": "她汉语说___很标准。",
+        "options": [
+          "得",
+          "的",
+          "地",
+          "过"
+        ],
+        "answer": 0,
+        "explanation": "Đưa tân ngữ 汉语 lên trước rồi dùng 说 + 得 + 很标准."
+      },
+      {
+        "id": "h2g3-6",
+        "type": "choice",
+        "question": "昨天晚上我睡___很香。",
+        "options": [
+          "得",
+          "的",
+          "地",
+          "了"
+        ],
+        "answer": 0,
+        "explanation": "睡得很香 = ngủ rất ngon giấc."
+      }
+    ]
+  },
+  {
+    "slug": "dang-va-sap-xay-ra",
+    "level": "HSK2",
+    "order": 8,
+    "title": "Đang diễn ra (正在…呢) & Sắp xảy ra (快要…了)",
+    "titleEn": "正在……呢 / 快要……了",
+    "summary": "Diễn tả hành động đang xảy ra ngay lúc nói và hành động sắp diễn ra trong tương lai gần.",
+    "sections": [
+      {
+        "heading": "Cặp khung thời gian quen thuộc",
+        "body": "正在 / 在 + Động từ + 呢 (đang làm gì) | 快要 / 就要 / 要 + Động từ + 了 (sắp làm gì).",
+        "examples": [
+          {
+            "en": "我正在复习HSK二级生词呢。",
+            "vi": "Tôi đang ôn tập từ mới HSK 2 đây."
+          },
+          {
+            "en": "火车马上就要开了。",
+            "vi": "Tàu hỏa sắp chạy ngay rồi."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Nếu có mốc thời gian cụ thể (như 明天, 下周), dùng 就要…了 chứ KHÔNG dùng 快要…了!"
+    ],
+    "exercises": [
+      {
+        "id": "h2g4-1",
+        "type": "choice",
+        "question": "我___看电影呢，一会儿给你回电话。",
+        "options": [
+          "正在",
+          "已经",
+          "刚",
+          "曾"
+        ],
+        "answer": 0,
+        "explanation": "正在…呢 diễn tả hành động đang diễn ra."
+      },
+      {
+        "id": "h2g4-2",
+        "type": "choice",
+        "question": "快___下雨了，快收衣服吧！",
+        "options": [
+          "要",
+          "在",
+          "被",
+          "把"
+        ],
+        "answer": 0,
+        "explanation": "快要…了 = sắp sửa."
+      },
+      {
+        "id": "h2g4-3",
+        "type": "choice",
+        "question": "下个月我们___毕业了。(có mốc thời gian 下个月)",
+        "options": [
+          "快要",
+          "就要",
+          "正在",
+          "已经"
+        ],
+        "answer": 1,
+        "explanation": "Có thời gian cụ thể 下个月 phải dùng 就要…了."
+      },
+      {
+        "id": "h2g4-4",
+        "type": "choice",
+        "question": "你在做___呢？",
+        "options": [
+          "什么",
+          "吗",
+          "了",
+          "过"
+        ],
+        "answer": 0,
+        "explanation": "你在做什么呢？= Bạn đang làm gì đấy?"
+      },
+      {
+        "id": "h2g4-5",
+        "type": "choice",
+        "question": "Phủ định của '他在睡觉' là:",
+        "options": [
+          "他没在睡觉。",
+          "他不在睡觉了。",
+          "他没睡觉了。",
+          "他别睡觉。"
+        ],
+        "answer": 0,
+        "explanation": "Phủ định hành động đang diễn ra dùng 没(有)在 + V."
+      },
+      {
+        "id": "h2g4-6",
+        "type": "choice",
+        "question": "春天___到了，花都快开了。",
+        "options": [
+          "快要",
+          "正在",
+          "刚",
+          "被"
+        ],
+        "answer": 0,
+        "explanation": "快要到了 = sắp đến rồi."
+      }
+    ]
+  },
+  {
+    "slug": "cau-chu-ba",
+    "level": "HSK3",
+    "order": 9,
+    "title": "Câu chữ 把 (bǎ) — Xử lý & Thay đổi đối tượng",
+    "titleEn": "“把”字句",
+    "summary": "Nhấn mạnh chủ ngữ tác động làm thay đổi vị trí hoặc trạng thái của tân ngữ xác định: S + 把 + O + V + thành phần khác.",
+    "sections": [
+      {
+        "heading": "3 điều kiện bắt buộc của câu chữ 把",
+        "body": "1) Tân ngữ O phải xác định. 2) Động từ phải mang tính tác động (không dùng 是, 有, 喜欢, 知道). 3) Sau động từ BẮT BUỘC có thành phần khác (了, bổ ngữ kết quả, 在+nơi chốn...).",
+        "examples": [
+          {
+            "en": "请把书放在桌子上。",
+            "vi": "Làm ơn đặt quyển sách lên trên bàn."
+          },
+          {
+            "en": "我已经把作业做完了。",
+            "vi": "Tôi đã làm xong bài tập rồi."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Phủ định (没/不) và động từ năng nguyện (想/要/能) luôn đặt TRƯỚC chữ 把: 我没把书弄丢."
+    ],
+    "exercises": [
+      {
+        "id": "h3g1-1",
+        "type": "choice",
+        "question": "Chọn câu đúng 'Hãy đóng cửa lại':",
+        "options": [
+          "请把门关。",
+          "请把门关上。",
+          "请关把门上。",
+          "请把关上门。"
+        ],
+        "answer": 1,
+        "explanation": "Sau động từ 关 phải có bổ ngữ kết quả 上."
+      },
+      {
+        "id": "h3g1-2",
+        "type": "choice",
+        "question": "Vị trí đúng của '想' trong câu chữ 把:",
+        "options": [
+          "我把这本书想看完。",
+          "我想把这本书看完。",
+          "我把想这本书看完。",
+          "我把这本书看完想。"
+        ],
+        "answer": 1,
+        "explanation": "Động từ năng nguyện 想 đứng TRƯỚC 把."
+      },
+      {
+        "id": "h3g1-3",
+        "type": "choice",
+        "question": "Câu nào KHÔNG thể chuyển thành câu chữ 把?",
+        "options": [
+          "我喝完了那杯茶。",
+          "我喜欢这本书。",
+          "他放好了钥匙。",
+          "我打扫干净了房间。"
+        ],
+        "answer": 1,
+        "explanation": "Động từ cảm xúc 喜欢 không tạo tác động thay đổi nên không dùng 把."
+      },
+      {
+        "id": "h3g1-4",
+        "type": "choice",
+        "question": "我忘了___护照带出来。",
+        "options": [
+          "把",
+          "被",
+          "比",
+          "给"
+        ],
+        "answer": 0,
+        "explanation": "把 + 护照 + 带出来 = mang hộ chiếu ra ngoài."
+      },
+      {
+        "id": "h3g1-5",
+        "type": "choice",
+        "question": "Phủ định đúng: Hôm qua tôi không mang sách về nhà.",
+        "options": [
+          "我昨天把书没带回家。",
+          "我昨天没把书带回家。",
+          "我昨天把没书带回家。",
+          "我没昨天把书带回家。"
+        ],
+        "answer": 1,
+        "explanation": "没 đứng trước 把."
+      },
+      {
+        "id": "h3g1-6",
+        "type": "choice",
+        "question": "请把黑板上的汉字写___。",
+        "options": [
+          "清楚",
+          "很",
+          "吗",
+          "比"
+        ],
+        "answer": 0,
+        "explanation": "写清楚 (viết rõ ràng) là động từ + bổ ngữ kết quả."
+      }
+    ]
+  },
+  {
+    "slug": "tro-tu-guo-va-zhe",
+    "level": "HSK3",
+    "order": 10,
+    "title": "Trợ từ 过 (kinh nghiệm) & 着 (trạng thái tiếp diễn)",
+    "titleEn": "“过”与“着”",
+    "summary": "V + 过 nhấn mạnh từng có trải nghiệm trong quá khứ; V + 着 nhấn mạnh trạng thái đang duy trì.",
+    "sections": [
+      {
+        "heading": "So sánh nhanh 过 và 着",
+        "body": "我去过北京 (Tôi từng đi Bắc Kinh — hiện không còn ở đó). 门开着 (Cửa đang mở — trạng thái duy trì).",
+        "examples": [
+          {
+            "en": "你吃过北京烤鸭吗？",
+            "vi": "Bạn từng ăn vịt quay Bắc Kinh chưa?"
+          },
+          {
+            "en": "墙上挂着一幅中国画。",
+            "vi": "Trên tường đang treo một bức tranh Trung Quốc."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Phủ định của V + 过 là 没(有) + V + 过 (GIỮ nguyên chữ 过, khác với 了!)."
+    ],
+    "exercises": [
+      {
+        "id": "h3g2-1",
+        "type": "choice",
+        "question": "Tôi chưa từng đến Thượng Hải:",
+        "options": [
+          "我没去上海。",
+          "我没去过上海。",
+          "我不去过上海。",
+          "我没去了上海。"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định kinh nghiệm dùng 没 + V + 过 (vẫn giữ 过)."
+      },
+      {
+        "id": "h3g2-2",
+        "type": "choice",
+        "question": "桌子上面放___两杯热茶。",
+        "options": [
+          "着",
+          "过",
+          "把",
+          "比"
+        ],
+        "answer": 0,
+        "explanation": "Đặt sẵn và duy trì trạng thái trên bàn dùng 放着."
+      },
+      {
+        "id": "h3g2-3",
+        "type": "choice",
+        "question": "他笑___对我说谢谢。",
+        "options": [
+          "着",
+          "过",
+          "了",
+          "得"
+        ],
+        "answer": 0,
+        "explanation": "V1 + 着 + V2 diễn tả hai hành động đi kèm nhau (vừa cười vừa nói)."
+      },
+      {
+        "id": "h3g2-4",
+        "type": "choice",
+        "question": "我看___那部电影，非常精彩！",
+        "options": [
+          "过",
+          "着",
+          "在",
+          "比"
+        ],
+        "answer": 0,
+        "explanation": "Từng xem trong quá khứ dùng 看过."
+      },
+      {
+        "id": "h3g2-5",
+        "type": "choice",
+        "question": "外面下雨，窗户关___呢。",
+        "options": [
+          "着",
+          "过",
+          "把",
+          "被"
+        ],
+        "answer": 0,
+        "explanation": "关着 = đang đóng."
+      },
+      {
+        "id": "h3g2-6",
+        "type": "choice",
+        "question": "你以前学___汉语吗？",
+        "options": [
+          "过",
+          "着",
+          "得",
+          "把"
+        ],
+        "answer": 0,
+        "explanation": "以前 + V + 过 hỏi trải nghiệm trước đây."
+      }
+    ]
+  },
+  {
+    "slug": "bo-ngu-ket-qua",
+    "level": "HSK3",
+    "order": 11,
+    "title": "Bổ ngữ kết quả (完, 到, 见, 懂, 好, 错)",
+    "titleEn": "结果补语",
+    "summary": "Gắn trực tiếp động từ/tính từ kết quả ngay sau động từ chính để nói rõ kết quả hành động.",
+    "sections": [
+      {
+        "heading": "Các cặp bổ ngữ kết quả hay thi nhất HSK 3",
+        "body": "做完 (làm xong) · 找到 (tìm thấy) · 看见 (nhìn thấy) · 听懂 (nghe hiểu) · 准备好 (chuẩn bị xong) · 写错 (viết sai).",
+        "examples": [
+          {
+            "en": "我终于找到我的词典了！",
+            "vi": "Cuối cùng tôi cũng tìm thấy cuốn từ điển rồi!"
+          },
+          {
+            "en": "老师的话你听懂了吗？",
+            "vi": "Lời thầy nói bạn nghe hiểu chưa?"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Phủ định bổ ngữ kết quả dùng 没(有) + V + Kết quả (ví dụ: 没听懂 = chưa nghe hiểu)."
+    ],
+    "exercises": [
+      {
+        "id": "h3g3-1",
+        "type": "choice",
+        "question": "不好意思，刚才太吵，我没听___。",
+        "options": [
+          "懂",
+          "完",
+          "错",
+          "走"
+        ],
+        "answer": 0,
+        "explanation": "听懂 = nghe hiểu; 没听懂 = chưa nghe hiểu."
+      },
+      {
+        "id": "h3g3-2",
+        "type": "choice",
+        "question": "我已经买___回家的火车票了。",
+        "options": [
+          "到",
+          "见",
+          "懂",
+          "错"
+        ],
+        "answer": 0,
+        "explanation": "买到 = mua được (đạt mục đích)."
+      },
+      {
+        "id": "h3g3-3",
+        "type": "choice",
+        "question": "饭已经做___了，快来吃吧！",
+        "options": [
+          "好",
+          "懂",
+          "见",
+          "错"
+        ],
+        "answer": 0,
+        "explanation": "做好 = làm xong xuôi, sẵn sàng."
+      },
+      {
+        "id": "h3g3-4",
+        "type": "choice",
+        "question": "这个汉字我写___了，少了一笔。",
+        "options": [
+          "错",
+          "完",
+          "好",
+          "懂"
+        ],
+        "answer": 0,
+        "explanation": "写错 = viết sai."
+      },
+      {
+        "id": "h3g3-5",
+        "type": "choice",
+        "question": "你在街上看___小王了吗？",
+        "options": [
+          "见",
+          "完",
+          "懂",
+          "好"
+        ],
+        "answer": 0,
+        "explanation": "看见 = nhìn thấy."
+      },
+      {
+        "id": "h3g3-6",
+        "type": "choice",
+        "question": "今天的练习你做___了吗？",
+        "options": [
+          "完",
+          "见",
+          "懂",
+          "错"
+        ],
+        "answer": 0,
+        "explanation": "做完 = làm xong hết."
+      }
+    ]
+  },
+  {
+    "slug": "bo-ngu-xu-huong",
+    "level": "HSK3",
+    "order": 12,
+    "title": "Bổ ngữ xu hướng (来 / 去 · 出来 / 进去 / 上来)",
+    "titleEn": "趋向补语",
+    "summary": "Dùng 来 (hướng về phía người nói) và 去 (đi xa khỏi người nói) sau động từ chuyển động.",
+    "sections": [
+      {
+        "heading": "Phân biệt 来 và 去 cực trực quan",
+        "body": "Đứng trong phòng gọi bạn vào → 进来! Đứng ngoài cửa bảo bạn vào → 进去!",
+        "examples": [
+          {
+            "en": "请进来坐吧！(người nói ở trong phòng)",
+            "vi": "Mời vào đây ngồi nhé!"
+          },
+          {
+            "en": "他从书包里拿出一本书来。",
+            "vi": "Anh ấy lấy từ trong cặp ra một quyển sách."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Nếu tân ngữ là nơi chốn (như 房间, 教室), luôn đặt tân ngữ TRƯỚC 来/去: 走进教室来."
+    ],
+    "exercises": [
+      {
+        "id": "h3g4-1",
+        "type": "choice",
+        "question": "Bạn đang ở tầng 3 gọi người ở tầng 1 lên:",
+        "options": [
+          "你上来吧！",
+          "你上去吧！",
+          "你下来吧！",
+          "你下去吧！"
+        ],
+        "answer": 0,
+        "explanation": "Hướng về phía người nói ở trên cao dùng 上来."
+      },
+      {
+        "id": "h3g4-2",
+        "type": "choice",
+        "question": "Chọn vị trí đúng của tân ngữ nơi chốn 教室:",
+        "options": [
+          "老师走进来教室。",
+          "老师走进教室来。",
+          "老师来走进教室。",
+          "教室老师走进来。"
+        ],
+        "answer": 1,
+        "explanation": "Tân ngữ nơi chốn phải đứng trước 来/去."
+      },
+      {
+        "id": "h3g4-3",
+        "type": "choice",
+        "question": "请把手机从口袋里拿___。",
+        "options": [
+          "出来",
+          "上去",
+          "回来",
+          "进去"
+        ],
+        "answer": 0,
+        "explanation": "拿出…来 = lấy từ bên trong ra ngoài."
+      },
+      {
+        "id": "h3g4-4",
+        "type": "choice",
+        "question": "Bạn đang ở nhà gọi bố đang đi làm về:",
+        "options": [
+          "爸爸什么时候回来？",
+          "爸爸什么时候回去？",
+          "爸爸什么时候出来？",
+          "爸爸什么时候上去？"
+        ],
+        "answer": 0,
+        "explanation": "Hướng về nơi người nói đang ở dùng 回来."
+      },
+      {
+        "id": "h3g4-5",
+        "type": "choice",
+        "question": "外面下雨了，快回屋里___吧。(người nói đang ở ngoài sân)",
+        "options": [
+          "去",
+          "来",
+          "上",
+          "出"
+        ],
+        "answer": 0,
+        "explanation": "Người nói ở ngoài, bảo đi vào trong (xa người nói) dùng 去."
+      },
+      {
+        "id": "h3g4-6",
+        "type": "choice",
+        "question": "他跑___楼下去了。",
+        "options": [
+          "到",
+          "来",
+          "过",
+          "着"
+        ],
+        "answer": 0,
+        "explanation": "跑到楼下去 = chạy xuống dưới lầu."
+      }
+    ]
+  },
+  {
+    "slug": "cau-bi-dong-bei",
+    "level": "HSK4",
+    "order": 13,
+    "title": "Câu bị động chữ 被 (bèi)",
+    "titleEn": "“被”字被动句",
+    "summary": "Diễn tả chủ ngữ chịu tác động (thường không mong muốn hoặc bất ngờ): S + 被 + (Tác nhân) + V + thành phần khác.",
+    "sections": [
+      {
+        "heading": "Cấu trúc chuẩn HSK 4",
+        "body": "Giống câu chữ 把, động từ sau 被 cũng cần có thành phần phụ đi kèm (了, bổ ngữ kết quả...). Trong khẩu ngữ có thể thay 被 bằng 叫 hoặc 让 (khi có tác nhân).",
+        "examples": [
+          {
+            "en": "我的雨伞被风吹坏了。",
+            "vi": "Cái ô của tôi bị gió thổi hỏng mất rồi."
+          },
+          {
+            "en": "这个问题已经被解决了。",
+            "vi": "Vấn đề này đã được giải quyết rồi."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Với 被 có thể lược bỏ tác nhân (被解决了), nhưng với 叫/让 thì BẮT BUỘC có tác nhân!"
+    ],
+    "exercises": [
+      {
+        "id": "h4g1-1",
+        "type": "choice",
+        "question": "我的手机___弟弟拿走了。",
+        "options": [
+          "被",
+          "把",
+          "比",
+          "在"
+        ],
+        "answer": 0,
+        "explanation": "Chủ ngữ 手机 chịu tác động bị em trai cầm đi dùng 被."
+      },
+      {
+        "id": "h4g1-2",
+        "type": "choice",
+        "question": "Chọn câu bị động đúng:",
+        "options": [
+          "蛋糕被猫吃。",
+          "蛋糕被猫吃完了。",
+          "蛋糕吃被猫完了。",
+          "被猫蛋糕吃完了。"
+        ],
+        "answer": 1,
+        "explanation": "Động từ 吃 cần bổ ngữ kết quả 完 + 了."
+      },
+      {
+        "id": "h4g1-3",
+        "type": "choice",
+        "question": "Vị trí của '没' trong câu bị động:",
+        "options": [
+          "杯子被他没打碎。",
+          "杯子没被他打碎。",
+          "杯子被没他打碎。",
+          "没杯子被他打碎。"
+        ],
+        "answer": 1,
+        "explanation": "Phủ định 没 đặt TRƯỚC 被."
+      },
+      {
+        "id": "h4g1-4",
+        "type": "choice",
+        "question": "Khi KHÔNG nêu tác nhân, chỉ được dùng:",
+        "options": [
+          "叫",
+          "让",
+          "被",
+          "把"
+        ],
+        "answer": 2,
+        "explanation": "Chỉ có 被 cho phép lược bỏ tác nhân (S + 被 + V + ...)."
+      },
+      {
+        "id": "h4g1-5",
+        "type": "choice",
+        "question": "我的文章___杂志社发表了。",
+        "options": [
+          "被",
+          "比",
+          "向",
+          "离"
+        ],
+        "answer": 0,
+        "explanation": "被 cũng dùng cho sự việc tích cực mang sắc thái trang trọng (được đăng báo)."
+      },
+      {
+        "id": "h4g1-6",
+        "type": "choice",
+        "question": "自行车___小偷偷走了。",
+        "options": [
+          "被",
+          "把",
+          "对",
+          "跟"
+        ],
+        "answer": 0,
+        "explanation": "Bị trộm lấy mất dùng 被."
+      }
+    ]
+  },
+  {
+    "slug": "lien-tu-cap-hsk4",
+    "level": "HSK4",
+    "order": 14,
+    "title": "Liên từ cặp HSK 4 (不但…而且…, 只要…就…, 只有…才…)",
+    "titleEn": "常用关联词语",
+    "summary": "Nắm chắc các cặp liên từ kinh điển chiếm tỉ trọng lớn trong phần Đọc hiểu & Viết HSK 4.",
+    "sections": [
+      {
+        "heading": "Bảng đối chiếu 5 cặp liên từ vàng",
+        "body": "Chú ý phân biệt điều kiện đủ (只要…就…) và điều kiện cần duy nhất (只有…才…).",
+        "table": {
+          "headers": [
+            "Cặp liên từ",
+            "Nghĩa tiếng Việt",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "不但…而且…",
+              "Không những… mà còn…",
+              "她不但聪明，而且很努力。"
+            ],
+            [
+              "只要…就…",
+              "Chỉ cần… thì…",
+              "只要坚持，就能成功。"
+            ],
+            [
+              "只有…才…",
+              "Chỉ có… mới…",
+              "只有多练，才能流利。"
+            ],
+            [
+              "即使…也…",
+              "Cho dù… cũng…",
+              "即使下雨，我也要去。"
+            ],
+            [
+              "既然…就…",
+              "Đã… thì…",
+              "既然来了，就多玩几天。"
+            ]
+          ]
+        }
+      }
+    ],
+    "tips": [
+      "Nếu 2 vế cùng chủ ngữ, chủ ngữ đứng TRƯỚC 不但/虽然; nếu khác chủ ngữ, đặt SAU 不但/虽然!"
+    ],
+    "exercises": [
+      {
+        "id": "h4g2-1",
+        "type": "choice",
+        "question": "___每天坚持复习，___一定能考过HSK四级。",
+        "options": [
+          "只要…就…",
+          "只有…就…",
+          "既然…才…",
+          "即使…就…"
+        ],
+        "answer": 0,
+        "explanation": "只要 luôn đi cặp với 就 (điều kiện đủ)."
+      },
+      {
+        "id": "h4g2-2",
+        "type": "choice",
+        "question": "___通过努力，___能实现梦想。",
+        "options": [
+          "只要…才…",
+          "只有…才…",
+          "虽然…才…",
+          "不但…才…"
+        ],
+        "answer": 1,
+        "explanation": "只有 luôn đi cặp với 才 (điều kiện duy nhất)."
+      },
+      {
+        "id": "h4g2-3",
+        "type": "choice",
+        "question": "这家饭馆___环境好，___菜很地道。",
+        "options": [
+          "不但…而且…",
+          "虽然…而且…",
+          "因为…而且…",
+          "即使…而且…"
+        ],
+        "answer": 0,
+        "explanation": "Quan hệ tăng tiến dùng 不但…而且…."
+      },
+      {
+        "id": "h4g2-4",
+        "type": "choice",
+        "question": "___遇到困难，我们___绝不放弃。",
+        "options": [
+          "即使…也…",
+          "既然…也…",
+          "只要…也…",
+          "因为…也…"
+        ],
+        "answer": 0,
+        "explanation": "Giả thiết nhượng bộ dùng 即使…也…."
+      },
+      {
+        "id": "h4g2-5",
+        "type": "choice",
+        "question": "___你已经决定了，___勇敢去做吧！",
+        "options": [
+          "既然…就…",
+          "即使…就…",
+          "只有…就…",
+          "不但…就…"
+        ],
+        "answer": 0,
+        "explanation": "Dựa trên sự thật đã rồi suy ra kết luận dùng 既然…就…."
+      },
+      {
+        "id": "h4g2-6",
+        "type": "choice",
+        "question": "Chọn vị trí chủ ngữ đúng (cùng 1 chủ ngữ 我):",
+        "options": [
+          "不但我会说汉语，而且会写。",
+          "我不但会说汉语，而且会写。",
+          "我不但会说汉语，我而且会写。",
+          "不但会说我汉语，而且会写。"
+        ],
+        "answer": 1,
+        "explanation": "Cùng chủ ngữ thì đặt chủ ngữ 我 trước 不但."
+      }
+    ]
+  },
+  {
+    "slug": "bo-ngu-kha-nang",
+    "level": "HSK4",
+    "order": 15,
+    "title": "Bổ ngữ khả năng (V + 得/不 + Kết quả)",
+    "titleEn": "可能补语",
+    "summary": "Chèn 得 (có thể) hoặc 不 (không thể) vào giữa động từ và bổ ngữ kết quả/xu hướng để diễn tả năng lực hoặc điều kiện khách quan.",
+    "sections": [
+      {
+        "heading": "Các cụm cực phổ biến trong giao tiếp",
+        "body": "看得懂 / 看不懂 (đọc hiểu / không hiểu) · 买得起 / 买不起 (đủ tiền mua / không đủ) · 来得及 / 来不及 (kịp / không kịp) · 受得了 / 受不了 (chịu nổi / không chịu nổi).",
+        "examples": [
+          {
+            "en": "这篇文章不难，我完全看得懂。",
+            "vi": "Bài viết này không khó, tôi hoàn toàn đọc hiểu được."
+          },
+          {
+            "en": "快走吧，不然就来不及了！",
+            "vi": "Mau đi thôi, không thì không kịp mất!"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Bổ ngữ khả năng KHÔNG dùng chung với câu chữ 把!"
+    ],
+    "exercises": [
+      {
+        "id": "h4g3-1",
+        "type": "choice",
+        "question": "作业太多了，我今天晚上做___完。",
+        "options": [
+          "不",
+          "没",
+          "别",
+          "很"
+        ],
+        "answer": 0,
+        "explanation": "做不完 = không thể làm xong nổi."
+      },
+      {
+        "id": "h4g3-2",
+        "type": "choice",
+        "question": "现在出发还来___及吗？",
+        "options": [
+          "得",
+          "的",
+          "地",
+          "了"
+        ],
+        "answer": 0,
+        "explanation": "来得及 = vẫn còn kịp."
+      },
+      {
+        "id": "h4g3-3",
+        "type": "choice",
+        "question": "Cụm từ 'nghe không rõ' trong tiếng Trung là:",
+        "options": [
+          "听不清楚",
+          "没听清楚",
+          "听得清楚",
+          "不清楚听"
+        ],
+        "answer": 0,
+        "explanation": "听不清楚 (khả năng khách quan không nghe rõ được)."
+      },
+      {
+        "id": "h4g3-4",
+        "type": "choice",
+        "question": "这件外套太贵了，我买___起。",
+        "options": [
+          "不",
+          "没",
+          "得",
+          "了"
+        ],
+        "answer": 0,
+        "explanation": "买不起 = không đủ khả năng chi trả."
+      },
+      {
+        "id": "h4g3-5",
+        "type": "choice",
+        "question": "你的字写得太小，我___。",
+        "options": [
+          "看不见",
+          "没看见",
+          "看得见",
+          "不见看"
+        ],
+        "answer": 0,
+        "explanation": "看不见 = không nhìn thấy được."
+      },
+      {
+        "id": "h4g3-6",
+        "type": "choice",
+        "question": "教室里坐___下五十个人。",
+        "options": [
+          "得",
+          "的",
+          "地",
+          "着"
+        ],
+        "answer": 0,
+        "explanation": "坐得下 = đủ chỗ ngồi cho..."
+      }
+    ]
+  },
+  {
+    "slug": "cau-nhan-manh-shi-de",
+    "level": "HSK4",
+    "order": 16,
+    "title": "Cấu trúc nhấn mạnh 是……的 (shì... de)",
+    "titleEn": "“是……的”强调句",
+    "summary": "Dùng cho sự việc ĐÃ XẢY RA để nhấn mạnh thời gian, địa điểm, phương thức hoặc tác nhân thực hiện.",
+    "sections": [
+      {
+        "heading": "Đặt 是 ngay trước thông tin muốn nhấn mạnh",
+        "body": "Chủ ngữ + 是 + [Thời gian / Địa điểm / Cách thức / Tác nhân] + Động từ + 的.",
+        "examples": [
+          {
+            "en": "我是去年来中国的。(nhấn mạnh thời gian)",
+            "vi": "Tôi đến Trung Quốc vào năm ngoái."
+          },
+          {
+            "en": "我们是坐高铁去上海的。(nhấn mạnh phương tiện)",
+            "vi": "Chúng tôi đi Thượng Hải bằng tàu cao tốc."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Trong câu khẳng định có thể lược bỏ 是, nhưng câu phủ định BẮT BUỘC giữ 不是!"
+    ],
+    "exercises": [
+      {
+        "id": "h4g4-1",
+        "type": "choice",
+        "question": "你___什么时候开始学汉语的？",
+        "options": [
+          "是",
+          "在",
+          "有",
+          "被"
+        ],
+        "answer": 0,
+        "explanation": "Cấu trúc 是…的 nhấn mạnh thời điểm đã xảy ra."
+      },
+      {
+        "id": "h4g4-2",
+        "type": "choice",
+        "question": "这本书是我从网上买___。",
+        "options": [
+          "的",
+          "得",
+          "地",
+          "着"
+        ],
+        "answer": 0,
+        "explanation": "是…的 nhấn mạnh nguồn gốc mua từ trên mạng."
+      },
+      {
+        "id": "h4g4-3",
+        "type": "choice",
+        "question": "Phủ định của '他是坐飞机来的' là:",
+        "options": [
+          "他不是坐飞机来的。",
+          "他没是坐飞机来的。",
+          "他是没坐飞机来的。",
+          "他是不坐飞机来的。"
+        ],
+        "answer": 0,
+        "explanation": "Phủ định đặt 不 ngay trước 是."
+      },
+      {
+        "id": "h4g4-4",
+        "type": "choice",
+        "question": "Cấu trúc 是…的 dùng để nhấn mạnh sự việc:",
+        "options": [
+          "Chưa xảy ra",
+          "Đã xảy ra rồi",
+          "Đang xảy ra",
+          "Sắp xảy ra"
+        ],
+        "answer": 1,
+        "explanation": "是…的 chỉ dùng nhấn mạnh chi tiết của sự việc đã xảy ra."
+      },
+      {
+        "id": "h4g4-5",
+        "type": "choice",
+        "question": "我们是在大学___认识的。",
+        "options": [
+          "里",
+          "了",
+          "着",
+          "过"
+        ],
+        "answer": 0,
+        "explanation": "在大学里 nhấn mạnh địa điểm quen nhau."
+      },
+      {
+        "id": "h4g4-6",
+        "type": "choice",
+        "question": "这道菜___妈妈亲手做的。",
+        "options": [
+          "是",
+          "把",
+          "比",
+          "让"
+        ],
+        "answer": 0,
+        "explanation": "是 + 妈妈 + 亲手做的 nhấn mạnh người thực hiện."
+      }
+    ]
+  }
+]

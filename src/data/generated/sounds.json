@@ -1,0 +1,906 @@
+[
+  {
+    "symbol": "ā (Thanh 1)",
+    "type": "vowel",
+    "group": "Thanh điệu (4 thanh + thanh nhẹ)",
+    "voiced": true,
+    "tipVi": "Đọc cao, ngang và đều hơi (như nốt Sol cao), không lên xuống.",
+    "examples": [
+      {
+        "word": "妈",
+        "ipa": "mā (mẹ)"
+      },
+      {
+        "word": "他",
+        "ipa": "tā (anh ấy)"
+      },
+      {
+        "word": "书",
+        "ipa": "shū (sách)"
+      }
+    ]
+  },
+  {
+    "symbol": "á (Thanh 2)",
+    "type": "vowel",
+    "group": "Thanh điệu (4 thanh + thanh nhẹ)",
+    "voiced": true,
+    "tipVi": "Đọc đi lên dứt khoát từ trung lên cao, gần giống dấu sắc tiếng Việt.",
+    "examples": [
+      {
+        "word": "麻",
+        "ipa": "má (cây gai)"
+      },
+      {
+        "word": "茶",
+        "ipa": "chá (trà)"
+      },
+      {
+        "word": "来",
+        "ipa": "lái (đến)"
+      }
+    ]
+  },
+  {
+    "symbol": "ǎ (Thanh 3)",
+    "type": "vowel",
+    "group": "Thanh điệu (4 thanh + thanh nhẹ)",
+    "voiced": true,
+    "tipVi": "Hạ giọng xuống trầm rồi uốn nhẹ lên (giống dấu hỏi trầm). Hai thanh 3 liền nhau thì chữ đầu đọc thành thanh 2 (nǐ hǎo → ní hǎo)!",
+    "examples": [
+      {
+        "word": "马",
+        "ipa": "mǎ (ngựa)"
+      },
+      {
+        "word": "好",
+        "ipa": "hǎo (tốt)"
+      },
+      {
+        "word": "我",
+        "ipa": "wǒ (tôi)"
+      }
+    ]
+  },
+  {
+    "symbol": "à (Thanh 4)",
+    "type": "vowel",
+    "group": "Thanh điệu (4 thanh + thanh nhẹ)",
+    "voiced": true,
+    "tipVi": "Đọc dứt khoát, nhấn mạnh từ cao xuống thấp rất nhanh (mạnh hơn dấu huyền).",
+    "examples": [
+      {
+        "word": "骂",
+        "ipa": "mà (mắng)"
+      },
+      {
+        "word": "去",
+        "ipa": "qù (đi)"
+      },
+      {
+        "word": "看",
+        "ipa": "kàn (xem)"
+      }
+    ]
+  },
+  {
+    "symbol": "a (Thanh nhẹ)",
+    "type": "vowel",
+    "group": "Thanh điệu (4 thanh + thanh nhẹ)",
+    "voiced": true,
+    "tipVi": "Đọc thật ngắn, nhẹ và lướt nhanh (thường ở âm tiết lặp như 妈妈, 爸爸 hoặc trợ từ 吗, 呢).",
+    "examples": [
+      {
+        "word": "妈妈",
+        "ipa": "māma"
+      },
+      {
+        "word": "谢谢",
+        "ipa": "xièxie"
+      },
+      {
+        "word": "朋友",
+        "ipa": "péngyou"
+      }
+    ]
+  },
+  {
+    "symbol": "b",
+    "type": "consonant",
+    "group": "Thanh mẫu hai môi",
+    "voiced": false,
+    "tipVi": "Mím hai môi rồi bật nhẹ như chữ 'p' không bật hơi trong tiếng Việt (không đọc rung như 'b' Việt).",
+    "examples": [
+      {
+        "word": "爸爸",
+        "ipa": "bàba"
+      },
+      {
+        "word": "杯子",
+        "ipa": "bēizi"
+      }
+    ]
+  },
+  {
+    "symbol": "p",
+    "type": "consonant",
+    "group": "Thanh mẫu hai môi",
+    "voiced": false,
+    "tipVi": "Mím hai môi rồi BẬT MẠNH LUỒNG HƠI ra ngoài (như 'ph' bật hơi rõ).",
+    "examples": [
+      {
+        "word": "苹果",
+        "ipa": "píngguǒ"
+      },
+      {
+        "word": "朋友",
+        "ipa": "péngyou"
+      }
+    ]
+  },
+  {
+    "symbol": "m",
+    "type": "consonant",
+    "group": "Thanh mẫu hai môi",
+    "voiced": true,
+    "tipVi": "Đọc giống chữ 'm' trong tiếng Việt.",
+    "examples": [
+      {
+        "word": "妈妈",
+        "ipa": "māma"
+      },
+      {
+        "word": "米饭",
+        "ipa": "mǐfàn"
+      }
+    ]
+  },
+  {
+    "symbol": "f",
+    "type": "consonant",
+    "group": "Thanh mẫu môi-răng",
+    "voiced": false,
+    "tipVi": "Răng trên chạm nhẹ môi dưới, đọc giống 'ph' trong tiếng Việt.",
+    "examples": [
+      {
+        "word": "飞机",
+        "ipa": "fēijī"
+      },
+      {
+        "word": "饭馆",
+        "ipa": "fànguǎn"
+      }
+    ]
+  },
+  {
+    "symbol": "d",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi",
+    "voiced": false,
+    "tipVi": "Đầu lưỡi chạm lợi trên, đọc như chữ 't' không bật hơi tiếng Việt.",
+    "examples": [
+      {
+        "word": "大",
+        "ipa": "dà"
+      },
+      {
+        "word": "电脑",
+        "ipa": "diànnǎo"
+      }
+    ]
+  },
+  {
+    "symbol": "t",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi",
+    "voiced": false,
+    "tipVi": "Đọc như chữ 'th' tiếng Việt kèm bật hơi rõ ràng.",
+    "examples": [
+      {
+        "word": "他",
+        "ipa": "tā"
+      },
+      {
+        "word": "天气",
+        "ipa": "tiānqì"
+      }
+    ]
+  },
+  {
+    "symbol": "n",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi",
+    "voiced": true,
+    "tipVi": "Đọc giống chữ 'n' trong tiếng Việt.",
+    "examples": [
+      {
+        "word": "你好",
+        "ipa": "nǐ hǎo"
+      },
+      {
+        "word": "女儿",
+        "ipa": "nǚ'ér"
+      }
+    ]
+  },
+  {
+    "symbol": "l",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi",
+    "voiced": true,
+    "tipVi": "Đọc giống chữ 'l' trong tiếng Việt.",
+    "examples": [
+      {
+        "word": "老师",
+        "ipa": "lǎoshī"
+      },
+      {
+        "word": "来",
+        "ipa": "lái"
+      }
+    ]
+  },
+  {
+    "symbol": "g",
+    "type": "consonant",
+    "group": "Thanh mẫu gốc lưỡi",
+    "voiced": false,
+    "tipVi": "Gốc lưỡi chạm ngạc mềm, đọc như 'c/k' không bật hơi tiếng Việt.",
+    "examples": [
+      {
+        "word": "高兴",
+        "ipa": "gāoxìng"
+      },
+      {
+        "word": "公司",
+        "ipa": "gōngsī"
+      }
+    ]
+  },
+  {
+    "symbol": "k",
+    "type": "consonant",
+    "group": "Thanh mẫu gốc lưỡi",
+    "voiced": false,
+    "tipVi": "Giống 'kh' tiếng Việt nhưng bật luồng hơi mạnh từ cuống họng.",
+    "examples": [
+      {
+        "word": "看",
+        "ipa": "kàn"
+      },
+      {
+        "word": "咖啡",
+        "ipa": "kāfēi"
+      }
+    ]
+  },
+  {
+    "symbol": "h",
+    "type": "consonant",
+    "group": "Thanh mẫu gốc lưỡi",
+    "voiced": false,
+    "tipVi": "Giữa chữ 'h' và 'kh' nhẹ trong tiếng Việt, ma sát nhẹ ở cổ họng.",
+    "examples": [
+      {
+        "word": "汉语",
+        "ipa": "Hànyǔ"
+      },
+      {
+        "word": "喝",
+        "ipa": "hē"
+      }
+    ]
+  },
+  {
+    "symbol": "j",
+    "type": "consonant",
+    "group": "Thanh mẫu mặt lưỡi",
+    "voiced": false,
+    "tipVi": "Đầu lưỡi đặt sau răng dưới, mặt lưỡi nâng lên — gần giống 'ch' nhẹ không bật hơi.",
+    "examples": [
+      {
+        "word": "家",
+        "ipa": "jiā"
+      },
+      {
+        "word": "今天",
+        "ipa": "jīntiān"
+      }
+    ]
+  },
+  {
+    "symbol": "q",
+    "type": "consonant",
+    "group": "Thanh mẫu mặt lưỡi",
+    "voiced": false,
+    "tipVi": "Giống vị trí lưỡi âm j nhưng BẬT HƠI mạnh (như 'ch' bật hơi sắc).",
+    "examples": [
+      {
+        "word": "请",
+        "ipa": "qǐng"
+      },
+      {
+        "word": "去",
+        "ipa": "qù"
+      }
+    ]
+  },
+  {
+    "symbol": "x",
+    "type": "consonant",
+    "group": "Thanh mẫu mặt lưỡi",
+    "voiced": false,
+    "tipVi": "Mặt lưỡi sát ngạc cứng, đọc giống 'x' mềm tiếng Việt (mỉm cười nhẹ).",
+    "examples": [
+      {
+        "word": "谢谢",
+        "ipa": "xièxie"
+      },
+      {
+        "word": "学习",
+        "ipa": "xuéxí"
+      }
+    ]
+  },
+  {
+    "symbol": "zh",
+    "type": "consonant",
+    "group": "Thanh mẫu uốn lưỡi",
+    "voiced": false,
+    "tipVi": "Uốn đầu lưỡi cong lên ngạc cứng, đọc gần 'tr' không bật hơi.",
+    "examples": [
+      {
+        "word": "中国",
+        "ipa": "Zhōngguó"
+      },
+      {
+        "word": "知道",
+        "ipa": "zhīdào"
+      }
+    ]
+  },
+  {
+    "symbol": "ch",
+    "type": "consonant",
+    "group": "Thanh mẫu uốn lưỡi",
+    "voiced": false,
+    "tipVi": "Uốn đầu lưỡi như zh nhưng BẬT HƠI MẠNH ra ngoài.",
+    "examples": [
+      {
+        "word": "吃",
+        "ipa": "chī"
+      },
+      {
+        "word": "茶",
+        "ipa": "chá"
+      }
+    ]
+  },
+  {
+    "symbol": "sh",
+    "type": "consonant",
+    "group": "Thanh mẫu uốn lưỡi",
+    "voiced": false,
+    "tipVi": "Uốn đầu lưỡi cong lên, xì hơi giống 's' nặng tiếng Việt.",
+    "examples": [
+      {
+        "word": "是",
+        "ipa": "shì"
+      },
+      {
+        "word": "书",
+        "ipa": "shū"
+      }
+    ]
+  },
+  {
+    "symbol": "r",
+    "type": "consonant",
+    "group": "Thanh mẫu uốn lưỡi",
+    "voiced": true,
+    "tipVi": "Uốn đầu lưỡi như sh nhưng rung dây thanh (giữa 'r' nhẹ và 'gi' không rung đầu lưỡi).",
+    "examples": [
+      {
+        "word": "热",
+        "ipa": "rè"
+      },
+      {
+        "word": "认识",
+        "ipa": "rènshi"
+      }
+    ]
+  },
+  {
+    "symbol": "z",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi trước",
+    "voiced": false,
+    "tipVi": "Lưỡi thẳng sau răng trên, đọc gần 'ch/dz' không bật hơi (không uốn lưỡi).",
+    "examples": [
+      {
+        "word": "再见",
+        "ipa": "zàijiàn"
+      },
+      {
+        "word": "字",
+        "ipa": "zì"
+      }
+    ]
+  },
+  {
+    "symbol": "c",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi trước",
+    "voiced": false,
+    "tipVi": "Vị trí như z nhưng BẬT HƠI mạnh (nghe như 'ts' bật hơi).",
+    "examples": [
+      {
+        "word": "菜",
+        "ipa": "cài"
+      },
+      {
+        "word": "次",
+        "ipa": "cì"
+      }
+    ]
+  },
+  {
+    "symbol": "s",
+    "type": "consonant",
+    "group": "Thanh mẫu đầu lưỡi trước",
+    "voiced": false,
+    "tipVi": "Lưỡi thẳng, xì hơi nhẹ như chữ 'x' tiếng Việt.",
+    "examples": [
+      {
+        "word": "三",
+        "ipa": "sān"
+      },
+      {
+        "word": "送",
+        "ipa": "sòng"
+      }
+    ]
+  },
+  {
+    "symbol": "y",
+    "type": "consonant",
+    "group": "Bán nguyên âm đầu",
+    "voiced": true,
+    "tipVi": "Bán nguyên âm đứng đầu thay cho i/ü, đọc nhẹ như 'd/i' (ví dụ: 一 yī, 月 yuè).",
+    "examples": [
+      {
+        "word": "一",
+        "ipa": "yī"
+      },
+      {
+        "word": "音乐",
+        "ipa": "yīnyuè"
+      }
+    ]
+  },
+  {
+    "symbol": "w",
+    "type": "consonant",
+    "group": "Bán nguyên âm đầu",
+    "voiced": true,
+    "tipVi": "Bán nguyên âm tròn môi đứng đầu thay cho u (ví dụ: 我 wǒ, 五 wǔ).",
+    "examples": [
+      {
+        "word": "我",
+        "ipa": "wǒ"
+      },
+      {
+        "word": "文化",
+        "ipa": "wénhuà"
+      }
+    ]
+  },
+  {
+    "symbol": "a",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Mở rộng miệng, đọc giống 'a' tiếng Việt.",
+    "examples": [
+      {
+        "word": "爸爸",
+        "ipa": "bàba"
+      },
+      {
+        "word": "大",
+        "ipa": "dà"
+      }
+    ]
+  },
+  {
+    "symbol": "o",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Tròn môi nhẹ, đọc hơi lướt 'uô' khi đi sau b, p, m, f (wǒ, bō).",
+    "examples": [
+      {
+        "word": "我",
+        "ipa": "wǒ"
+      },
+      {
+        "word": "多",
+        "ipa": "duō"
+      }
+    ]
+  },
+  {
+    "symbol": "e",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Đọc giống âm 'ơ' pha nhẹ 'ưa' trong tiếng Việt (hē, lèi).",
+    "examples": [
+      {
+        "word": "喝",
+        "ipa": "hē"
+      },
+      {
+        "word": "热",
+        "ipa": "rè"
+      }
+    ]
+  },
+  {
+    "symbol": "i",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Đọc như 'i' Việt; riêng sau z/c/s/zh/ch/sh/r đọc thành âm 'ư' (shì, chī, zì)!",
+    "examples": [
+      {
+        "word": "米饭",
+        "ipa": "mǐfàn"
+      },
+      {
+        "word": "是",
+        "ipa": "shì"
+      }
+    ]
+  },
+  {
+    "symbol": "u",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Tròn môi chụm lại, đọc giống 'u' tiếng Việt.",
+    "examples": [
+      {
+        "word": "书",
+        "ipa": "shū"
+      },
+      {
+        "word": "读",
+        "ipa": "dú"
+      }
+    ]
+  },
+  {
+    "symbol": "ü",
+    "type": "diphthong",
+    "group": "Vận mẫu đơn",
+    "voiced": true,
+    "tipVi": "Môi tròn hình chữ 'u' nhưng phát âm chữ 'i' (như 'uy' khép chặt). Sau j, q, x, y bỏ hai chấm nhưng vẫn đọc ü!",
+    "examples": [
+      {
+        "word": "女儿",
+        "ipa": "nǚ'ér"
+      },
+      {
+        "word": "去",
+        "ipa": "qù"
+      }
+    ]
+  },
+  {
+    "symbol": "ai",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Đọc lướt giống 'ai' tiếng Việt.",
+    "examples": [
+      {
+        "word": "买",
+        "ipa": "mǎi"
+      },
+      {
+        "word": "来",
+        "ipa": "lái"
+      }
+    ]
+  },
+  {
+    "symbol": "ei",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Đọc như 'ây' tiếng Việt.",
+    "examples": [
+      {
+        "word": "杯子",
+        "ipa": "bēizi"
+      },
+      {
+        "word": "飞机",
+        "ipa": "fēijī"
+      }
+    ]
+  },
+  {
+    "symbol": "ui",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Viết tắt của uei, đọc giống 'uây' tiếng Việt.",
+    "examples": [
+      {
+        "word": "水",
+        "ipa": "shuǐ"
+      },
+      {
+        "word": "对不起",
+        "ipa": "duìbuqǐ"
+      }
+    ]
+  },
+  {
+    "symbol": "ao",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Đọc tròn môi giống 'ao' tiếng Việt.",
+    "examples": [
+      {
+        "word": "好",
+        "ipa": "hǎo"
+      },
+      {
+        "word": "老师",
+        "ipa": "lǎoshī"
+      }
+    ]
+  },
+  {
+    "symbol": "ou",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Đọc như 'âu' tiếng Việt.",
+    "examples": [
+      {
+        "word": "狗",
+        "ipa": "gǒu"
+      },
+      {
+        "word": "朋友",
+        "ipa": "péngyou"
+      }
+    ]
+  },
+  {
+    "symbol": "iu",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Viết tắt của iou, đọc như 'iêu' tiếng Việt.",
+    "examples": [
+      {
+        "word": "六",
+        "ipa": "liù"
+      },
+      {
+        "word": "休息",
+        "ipa": "xiūxi"
+      }
+    ]
+  },
+  {
+    "symbol": "ie",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Đọc như 'ia/iê' tiếng Việt.",
+    "examples": [
+      {
+        "word": "谢谢",
+        "ipa": "xièxie"
+      },
+      {
+        "word": "写",
+        "ipa": "xiě"
+      }
+    ]
+  },
+  {
+    "symbol": "üe",
+    "type": "diphthong",
+    "group": "Vận mẫu kép",
+    "voiced": true,
+    "tipVi": "Lướt nhanh từ âm ü sang ê (xué, yuè).",
+    "examples": [
+      {
+        "word": "学习",
+        "ipa": "xuéxí"
+      },
+      {
+        "word": "月亮",
+        "ipa": "yuèliang"
+      }
+    ]
+  },
+  {
+    "symbol": "er",
+    "type": "diphthong",
+    "group": "Vận mẫu uốn lưỡi",
+    "voiced": true,
+    "tipVi": "Đọc 'ơ' đồng thời uốn cong đầu lưỡi lên (như âm 'r' tiếng Anh).",
+    "examples": [
+      {
+        "word": "二",
+        "ipa": "èr"
+      },
+      {
+        "word": "儿子",
+        "ipa": "érzi"
+      }
+    ]
+  },
+  {
+    "symbol": "an",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi trước",
+    "voiced": true,
+    "tipVi": "Đọc giống 'an' tiếng Việt; sau y/j/q/x (ian) đọc gần 'iên'.",
+    "examples": [
+      {
+        "word": "看",
+        "ipa": "kàn"
+      },
+      {
+        "word": "今天",
+        "ipa": "jīntiān"
+      }
+    ]
+  },
+  {
+    "symbol": "en",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi trước",
+    "voiced": true,
+    "tipVi": "Đọc giống 'ân' tiếng Việt.",
+    "examples": [
+      {
+        "word": "人",
+        "ipa": "rén"
+      },
+      {
+        "word": "认真",
+        "ipa": "rènzhēn"
+      }
+    ]
+  },
+  {
+    "symbol": "in",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi trước",
+    "voiced": true,
+    "tipVi": "Đọc giống 'in' tiếng Việt.",
+    "examples": [
+      {
+        "word": "今天",
+        "ipa": "jīntiān"
+      },
+      {
+        "word": "信心",
+        "ipa": "xìnxīn"
+      }
+    ]
+  },
+  {
+    "symbol": "un",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi trước",
+    "voiced": true,
+    "tipVi": "Viết tắt của uen, đọc gần 'uân' tiếng Việt.",
+    "examples": [
+      {
+        "word": "春天",
+        "ipa": "chūntiān"
+      },
+      {
+        "word": "准备",
+        "ipa": "zhǔnbèi"
+      }
+    ]
+  },
+  {
+    "symbol": "ün",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi trước",
+    "voiced": true,
+    "tipVi": "Lướt từ ü sang n (yùn, jūn).",
+    "examples": [
+      {
+        "word": "运动",
+        "ipa": "yùndòng"
+      },
+      {
+        "word": "云",
+        "ipa": "yún"
+      }
+    ]
+  },
+  {
+    "symbol": "ang",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi sau",
+    "voiced": true,
+    "tipVi": "Mở miệng vang mũi sau giống 'ang' tiếng Việt.",
+    "examples": [
+      {
+        "word": "帮忙",
+        "ipa": "bāngmáng"
+      },
+      {
+        "word": "商店",
+        "ipa": "shāngdiàn"
+      }
+    ]
+  },
+  {
+    "symbol": "eng",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi sau",
+    "voiced": true,
+    "tipVi": "Đọc vang mũi sau giống 'âng' tiếng Việt.",
+    "examples": [
+      {
+        "word": "朋友",
+        "ipa": "péngyou"
+      },
+      {
+        "word": "风",
+        "ipa": "fēng"
+      }
+    ]
+  },
+  {
+    "symbol": "ing",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi sau",
+    "voiced": true,
+    "tipVi": "Đọc như 'ing' vang mũi.",
+    "examples": [
+      {
+        "word": "苹果",
+        "ipa": "píngguǒ"
+      },
+      {
+        "word": "明天",
+        "ipa": "míngtiān"
+      }
+    ]
+  },
+  {
+    "symbol": "ong",
+    "type": "diphthong",
+    "group": "Vận mẫu mũi sau",
+    "voiced": true,
+    "tipVi": "Tròn môi vang mũi sau giống 'ung' tiếng Việt.",
+    "examples": [
+      {
+        "word": "中国",
+        "ipa": "Zhōngguó"
+      },
+      {
+        "word": "同学",
+        "ipa": "tóngxué"
+      }
+    ]
+  }
+]

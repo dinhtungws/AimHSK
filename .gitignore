@@ -1,0 +1,45 @@
+# local agent skills cache
+.agents/
+
+# dependencies
+node_modules/
+.tools/
+
+# next
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets
+.env
+.env.local
+.env.*.local
+
+# dữ liệu người dùng (JSON DB cục bộ ở thư mục gốc)
+/storage/
+
+# dữ liệu thô tải về (có thể tải lại bằng scripts/download_sources.py)
+data-sources/nltk_data/
+data-sources/raw/cmudict.dict
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
+Thumbs.db
+
+# android & ios build artifacts
+*.apk
+*.aab
+android/local.properties
+android/keystore/
+android/.gradle/
+android/build/
+android/app/build/
+ios/build/
+ios/dist/
+ios/*.xcodeproj/
+ios/*.ipa

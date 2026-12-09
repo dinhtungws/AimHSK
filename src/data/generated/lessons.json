@@ -1,0 +1,2858 @@
+[
+  {
+    "id": "hsk1-01",
+    "level": "HSK1",
+    "title": "Chào hỏi & Giao tiếp cơ bản",
+    "titleEn": "问候与日常交流",
+    "icon": "👋",
+    "words": [
+      {
+        "id": "hsk1-01-01",
+        "word": "你好",
+        "pos": "câu chào",
+        "ipa": "nǐ hǎo",
+        "cefr": "HSK1",
+        "vi": "xin chào",
+        "definition": "Hán–Việt: nhĩ hảo",
+        "example": "你好！很高兴认识你。",
+        "exampleVi": "Xin chào! Rất vui được quen bạn."
+      },
+      {
+        "id": "hsk1-01-02",
+        "word": "谢谢",
+        "pos": "động từ",
+        "ipa": "xiè xie",
+        "cefr": "HSK1",
+        "vi": "cảm ơn",
+        "definition": "Hán–Việt: tạ tạ",
+        "example": "谢谢你的帮助！",
+        "exampleVi": "Cảm ơn sự giúp đỡ của bạn!"
+      },
+      {
+        "id": "hsk1-01-03",
+        "word": "不客气",
+        "pos": "câu đáp",
+        "ipa": "bú kè qi",
+        "cefr": "HSK1",
+        "vi": "đừng khách sáo, không có gì",
+        "definition": "Hán–Việt: bất khách khí",
+        "example": "不客气，这是我应该做的。",
+        "exampleVi": "Không có gì, đây là việc tôi nên làm."
+      },
+      {
+        "id": "hsk1-01-04",
+        "word": "对不起",
+        "pos": "câu xin lỗi",
+        "ipa": "duì bu qǐ",
+        "cefr": "HSK1",
+        "vi": "xin lỗi",
+        "definition": "Hán–Việt: đối bất khởi",
+        "example": "对不起，我来晚了。",
+        "exampleVi": "Xin lỗi, tôi đến muộn rồi."
+      },
+      {
+        "id": "hsk1-01-05",
+        "word": "没关系",
+        "pos": "câu đáp",
+        "ipa": "méi guān xi",
+        "cefr": "HSK1",
+        "vi": "không sao đâu",
+        "definition": "Hán–Việt: một quan hệ",
+        "example": "没关系，别在意。",
+        "exampleVi": "Không sao đâu, đừng để tâm."
+      },
+      {
+        "id": "hsk1-01-06",
+        "word": "再见",
+        "pos": "động từ",
+        "ipa": "zài jiàn",
+        "cefr": "HSK1",
+        "vi": "tạm biệt",
+        "definition": "Hán–Việt: tái kiến",
+        "example": "明天见，再见！",
+        "exampleVi": "Hẹn gặp ngày mai, tạm biệt!"
+      },
+      {
+        "id": "hsk1-01-07",
+        "word": "请",
+        "pos": "động từ",
+        "ipa": "qǐng",
+        "cefr": "HSK1",
+        "vi": "mời, xin vui lòng",
+        "definition": "Hán–Việt: thỉnh",
+        "example": "请进，请坐！",
+        "exampleVi": "Mời vào, mời ngồi!"
+      },
+      {
+        "id": "hsk1-01-08",
+        "word": "是",
+        "pos": "động từ",
+        "ipa": "shì",
+        "cefr": "HSK1",
+        "vi": "là",
+        "definition": "Hán–Việt: thị",
+        "example": "我是越南学生。",
+        "exampleVi": "Tôi là học sinh Việt Nam."
+      },
+      {
+        "id": "hsk1-01-09",
+        "word": "不是",
+        "pos": "động từ",
+        "ipa": "bú shì",
+        "cefr": "HSK1",
+        "vi": "không phải",
+        "definition": "Hán–Việt: bất thị",
+        "example": "他不是老师，他是医生。",
+        "exampleVi": "Anh ấy không phải giáo viên, anh ấy là bác sĩ."
+      },
+      {
+        "id": "hsk1-01-10",
+        "word": "叫",
+        "pos": "động từ",
+        "ipa": "jiào",
+        "cefr": "HSK1",
+        "vi": "tên là, gọi là",
+        "definition": "Hán–Việt: khiếu",
+        "example": "你叫什么名字？",
+        "exampleVi": "Bạn tên là gì?"
+      }
+    ]
+  },
+  {
+    "id": "hsk1-02",
+    "level": "HSK1",
+    "title": "Gia đình & Xưng hô",
+    "titleEn": "家庭与称呼",
+    "icon": "👨‍👩‍👧",
+    "words": [
+      {
+        "id": "hsk1-02-01",
+        "word": "家",
+        "pos": "danh từ",
+        "ipa": "jiā",
+        "cefr": "HSK1",
+        "vi": "nhà, gia đình",
+        "definition": "Hán–Việt: gia",
+        "example": "我家有四口人。",
+        "exampleVi": "Nhà tôi có bốn người."
+      },
+      {
+        "id": "hsk1-02-02",
+        "word": "爸爸",
+        "pos": "danh từ",
+        "ipa": "bà ba",
+        "cefr": "HSK1",
+        "vi": "bố, cha",
+        "definition": "Hán–Việt: ba ba",
+        "example": "我爸爸是工程师。",
+        "exampleVi": "Bố tôi là kỹ sư."
+      },
+      {
+        "id": "hsk1-02-03",
+        "word": "妈妈",
+        "pos": "danh từ",
+        "ipa": "mā ma",
+        "cefr": "HSK1",
+        "vi": "mẹ, má",
+        "definition": "Hán–Việt: ma ma",
+        "example": "妈妈做的菜很好吃。",
+        "exampleVi": "Món mẹ nấu rất ngon."
+      },
+      {
+        "id": "hsk1-02-04",
+        "word": "儿子",
+        "pos": "danh từ",
+        "ipa": "ér zi",
+        "cefr": "HSK1",
+        "vi": "con trai",
+        "definition": "Hán–Việt: nhi tử",
+        "example": "她的儿子今年八岁。",
+        "exampleVi": "Con trai cô ấy năm nay 8 tuổi."
+      },
+      {
+        "id": "hsk1-02-05",
+        "word": "女儿",
+        "pos": "danh từ",
+        "ipa": "nǚ ér",
+        "cefr": "HSK1",
+        "vi": "con gái",
+        "definition": "Hán–Việt: nữ nhi",
+        "example": "我女儿很喜欢画画。",
+        "exampleVi": "Con gái tôi rất thích vẽ tranh."
+      },
+      {
+        "id": "hsk1-02-06",
+        "word": "朋友",
+        "pos": "danh từ",
+        "ipa": "péng you",
+        "cefr": "HSK1",
+        "vi": "bạn bè",
+        "definition": "Hán–Việt: bằng hữu",
+        "example": "他是我的好朋友。",
+        "exampleVi": "Anh ấy là bạn thân của tôi."
+      },
+      {
+        "id": "hsk1-02-07",
+        "word": "老师",
+        "pos": "danh từ",
+        "ipa": "lǎo shī",
+        "cefr": "HSK1",
+        "vi": "giáo viên, thầy/cô",
+        "definition": "Hán–Việt: lão sư",
+        "example": "王老师教我们汉语。",
+        "exampleVi": "Thầy Vương dạy chúng tôi tiếng Hán."
+      },
+      {
+        "id": "hsk1-02-08",
+        "word": "学生",
+        "pos": "danh từ",
+        "ipa": "xué sheng",
+        "cefr": "HSK1",
+        "vi": "học sinh, sinh viên",
+        "definition": "Hán–Việt: học sinh",
+        "example": "我们都是大学生。",
+        "exampleVi": "Chúng tôi đều là sinh viên đại học."
+      },
+      {
+        "id": "hsk1-02-09",
+        "word": "先生",
+        "pos": "danh từ",
+        "ipa": "xiān sheng",
+        "cefr": "HSK1",
+        "vi": "ông, ngài, chồng",
+        "definition": "Hán–Việt: tiên sinh",
+        "example": "请问，您是李先生吗？",
+        "exampleVi": "Xin hỏi, ngài có phải là ông Lý không?"
+      },
+      {
+        "id": "hsk1-02-10",
+        "word": "小姐",
+        "pos": "danh từ",
+        "ipa": "xiǎo jiě",
+        "cefr": "HSK1",
+        "vi": "cô, tiểu thư",
+        "definition": "Hán–Việt: tiểu thư",
+        "example": "张小姐在办公室等你。",
+        "exampleVi": "Cô Trương đang đợi bạn ở văn phòng."
+      }
+    ]
+  },
+  {
+    "id": "hsk1-03",
+    "level": "HSK1",
+    "title": "Số đếm, Ngày tháng & Thời gian",
+    "titleEn": "数字与时间",
+    "icon": "⏰",
+    "words": [
+      {
+        "id": "hsk1-03-01",
+        "word": "今天",
+        "pos": "danh từ",
+        "ipa": "jīn tiān",
+        "cefr": "HSK1",
+        "vi": "hôm nay",
+        "definition": "Hán–Việt: kim thiên",
+        "example": "今天天气非常好。",
+        "exampleVi": "Thời tiết hôm nay rất đẹp."
+      },
+      {
+        "id": "hsk1-03-02",
+        "word": "明天",
+        "pos": "danh từ",
+        "ipa": "míng tiān",
+        "cefr": "HSK1",
+        "vi": "ngày mai",
+        "definition": "Hán–Việt: minh thiên",
+        "example": "明天上午我有课。",
+        "exampleVi": "Sáng mai tôi có tiết học."
+      },
+      {
+        "id": "hsk1-03-03",
+        "word": "昨天",
+        "pos": "danh từ",
+        "ipa": "zuó tiān",
+        "cefr": "HSK1",
+        "vi": "hôm qua",
+        "definition": "Hán–Việt: tạc thiên",
+        "example": "昨天我去书店买书了。",
+        "exampleVi": "Hôm qua tôi đến hiệu sách mua sách."
+      },
+      {
+        "id": "hsk1-03-04",
+        "word": "现在",
+        "pos": "danh từ",
+        "ipa": "xiàn zài",
+        "cefr": "HSK1",
+        "vi": "bây giờ",
+        "definition": "Hán–Việt: hiện tại",
+        "example": "现在是下午三点。",
+        "exampleVi": "Bây giờ là 3 giờ chiều."
+      },
+      {
+        "id": "hsk1-03-05",
+        "word": "星期",
+        "pos": "danh từ",
+        "ipa": "xīng qī",
+        "cefr": "HSK1",
+        "vi": "tuần, thứ",
+        "definition": "Hán–Việt: tinh kỳ",
+        "example": "今天星期几？",
+        "exampleVi": "Hôm nay là thứ mấy?"
+      },
+      {
+        "id": "hsk1-03-06",
+        "word": "上午",
+        "pos": "danh từ",
+        "ipa": "shàng wǔ",
+        "cefr": "HSK1",
+        "vi": "buổi sáng",
+        "definition": "Hán–Việt: thượng ngọ",
+        "example": "我每天上午八点上班。",
+        "exampleVi": "Mỗi ngày tôi đi làm lúc 8 giờ sáng."
+      },
+      {
+        "id": "hsk1-03-07",
+        "word": "中午",
+        "pos": "danh từ",
+        "ipa": "zhōng wǔ",
+        "cefr": "HSK1",
+        "vi": "buổi trưa",
+        "definition": "Hán–Việt: trung ngọ",
+        "example": "中午我们一起吃饭吧。",
+        "exampleVi": "Buổi trưa chúng ta cùng ăn cơm nhé."
+      },
+      {
+        "id": "hsk1-03-08",
+        "word": "下午",
+        "pos": "danh từ",
+        "ipa": "xià wǔ",
+        "cefr": "HSK1",
+        "vi": "buổi chiều",
+        "definition": "Hán–Việt: hạ ngọ",
+        "example": "下午我要去图书馆。",
+        "exampleVi": "Buổi chiều tôi phải đến thư viện."
+      },
+      {
+        "id": "hsk1-03-09",
+        "word": "点",
+        "pos": "lượng từ",
+        "ipa": "diǎn",
+        "cefr": "HSK1",
+        "vi": "giờ (đồng hồ)",
+        "definition": "Hán–Việt: điểm",
+        "example": "你几点起床？",
+        "exampleVi": "Mấy giờ bạn thức dậy?"
+      },
+      {
+        "id": "hsk1-03-10",
+        "word": "分钟",
+        "pos": "danh từ",
+        "ipa": "fēn zhōng",
+        "cefr": "HSK1",
+        "vi": "phút",
+        "definition": "Hán–Việt: phân chung",
+        "example": "请等我十分钟。",
+        "exampleVi": "Xin đợi tôi mười phút."
+      }
+    ]
+  },
+  {
+    "id": "hsk1-04",
+    "level": "HSK1",
+    "title": "Ẩm thực & Đồ uống",
+    "titleEn": "饮食与饮料",
+    "icon": "🍜",
+    "words": [
+      {
+        "id": "hsk1-04-01",
+        "word": "吃",
+        "pos": "động từ",
+        "ipa": "chī",
+        "cefr": "HSK1",
+        "vi": "ăn",
+        "definition": "Hán–Việt: ngật",
+        "example": "你想吃什么？",
+        "exampleVi": "Bạn muốn ăn gì?"
+      },
+      {
+        "id": "hsk1-04-02",
+        "word": "喝",
+        "pos": "động từ",
+        "ipa": "hē",
+        "cefr": "HSK1",
+        "vi": "uống",
+        "definition": "Hán–Việt: hát",
+        "example": "我喜欢喝绿茶。",
+        "exampleVi": "Tôi thích uống trà xanh."
+      },
+      {
+        "id": "hsk1-04-03",
+        "word": "米饭",
+        "pos": "danh từ",
+        "ipa": "mǐ fàn",
+        "cefr": "HSK1",
+        "vi": "cơm trắng",
+        "definition": "Hán–Việt: mễ phạn",
+        "example": "请给我一碗米饭。",
+        "exampleVi": "Cho tôi một bát cơm."
+      },
+      {
+        "id": "hsk1-04-04",
+        "word": "茶",
+        "pos": "danh từ",
+        "ipa": "chá",
+        "cefr": "HSK1",
+        "vi": "trà, chè",
+        "definition": "Hán–Việt: trà",
+        "example": "中国茶非常有名。",
+        "exampleVi": "Trà Trung Quốc rất nổi tiếng."
+      },
+      {
+        "id": "hsk1-04-05",
+        "word": "水",
+        "pos": "danh từ",
+        "ipa": "shuǐ",
+        "cefr": "HSK1",
+        "vi": "nước",
+        "definition": "Hán–Việt: thủy",
+        "example": "每天要多喝水。",
+        "exampleVi": "Mỗi ngày cần uống nhiều nước."
+      },
+      {
+        "id": "hsk1-04-06",
+        "word": "水果",
+        "pos": "danh từ",
+        "ipa": "shuǐ guǒ",
+        "cefr": "HSK1",
+        "vi": "hoa quả, trái cây",
+        "definition": "Hán–Việt: thủy quả",
+        "example": "这些水果很新鲜。",
+        "exampleVi": "Những trái cây này rất tươi."
+      },
+      {
+        "id": "hsk1-04-07",
+        "word": "苹果",
+        "pos": "danh từ",
+        "ipa": "píng guǒ",
+        "cefr": "HSK1",
+        "vi": "quả táo",
+        "definition": "Hán–Việt: bình quả",
+        "example": "我想买两斤苹果。",
+        "exampleVi": "Tôi muốn mua hai cân táo."
+      },
+      {
+        "id": "hsk1-04-08",
+        "word": "菜",
+        "pos": "danh từ",
+        "ipa": "cài",
+        "cefr": "HSK1",
+        "vi": "món ăn, rau",
+        "definition": "Hán–Việt: thái",
+        "example": "这家饭馆的菜很香。",
+        "exampleVi": "Món ăn ở quán này rất thơm."
+      },
+      {
+        "id": "hsk1-04-09",
+        "word": "杯子",
+        "pos": "danh từ",
+        "ipa": "bēi zi",
+        "cefr": "HSK1",
+        "vi": "cái cốc, ly",
+        "definition": "Hán–Việt: bôi tử",
+        "example": "桌子上有两个杯子。",
+        "exampleVi": "Trên bàn có hai cái cốc."
+      },
+      {
+        "id": "hsk1-04-10",
+        "word": "饭馆",
+        "pos": "danh từ",
+        "ipa": "fàn guǎn",
+        "cefr": "HSK1",
+        "vi": "nhà hàng, quán ăn",
+        "definition": "Hán–Việt: phạn quán",
+        "example": "前面有一家中国饭馆。",
+        "exampleVi": "Phía trước có một nhà hàng Trung Quốc."
+      }
+    ]
+  },
+  {
+    "id": "hsk1-05",
+    "level": "HSK1",
+    "title": "Học tập & Lớp học",
+    "titleEn": "学习与课堂",
+    "icon": "📖",
+    "words": [
+      {
+        "id": "hsk1-05-01",
+        "word": "学习",
+        "pos": "động từ",
+        "ipa": "xué xí",
+        "cefr": "HSK1",
+        "vi": "học, học tập",
+        "definition": "Hán–Việt: học tập",
+        "example": "我每天学习一个小时汉语。",
+        "exampleVi": "Tôi học tiếng Hán một tiếng mỗi ngày."
+      },
+      {
+        "id": "hsk1-05-02",
+        "word": "汉语",
+        "pos": "danh từ",
+        "ipa": "Hàn yǔ",
+        "cefr": "HSK1",
+        "vi": "tiếng Trung, tiếng Hán",
+        "definition": "Hán–Việt: Hán ngữ",
+        "example": "汉语的声调很有趣。",
+        "exampleVi": "Thanh điệu tiếng Hán rất thú vị."
+      },
+      {
+        "id": "hsk1-05-03",
+        "word": "字",
+        "pos": "danh từ",
+        "ipa": "zì",
+        "cefr": "HSK1",
+        "vi": "chữ, chữ Hán",
+        "definition": "Hán–Việt: tự",
+        "example": "这个汉字怎么写？",
+        "exampleVi": "Chữ Hán này viết như thế nào?"
+      },
+      {
+        "id": "hsk1-05-04",
+        "word": "书",
+        "pos": "danh từ",
+        "ipa": "shū",
+        "cefr": "HSK1",
+        "vi": "sách",
+        "definition": "Hán–Việt: thư",
+        "example": "这本书非常实用。",
+        "exampleVi": "Quyển sách này rất thực tế."
+      },
+      {
+        "id": "hsk1-05-05",
+        "word": "听",
+        "pos": "động từ",
+        "ipa": "tīng",
+        "cefr": "HSK1",
+        "vi": "nghe",
+        "definition": "Hán–Việt: thính",
+        "example": "我喜欢听中文歌。",
+        "exampleVi": "Tôi thích nghe nhạc tiếng Trung."
+      },
+      {
+        "id": "hsk1-05-06",
+        "word": "说",
+        "pos": "động từ",
+        "ipa": "shuō",
+        "cefr": "HSK1",
+        "vi": "nói",
+        "definition": "Hán–Việt: thuyết",
+        "example": "你会说汉语吗？",
+        "exampleVi": "Bạn biết nói tiếng Hán không?"
+      },
+      {
+        "id": "hsk1-05-07",
+        "word": "读",
+        "pos": "động từ",
+        "ipa": "dú",
+        "cefr": "HSK1",
+        "vi": "đọc (thành tiếng)",
+        "definition": "Hán–Việt: độc",
+        "example": "请跟我一起读课文。",
+        "exampleVi": "Hãy đọc bài khóa cùng tôi."
+      },
+      {
+        "id": "hsk1-05-08",
+        "word": "写",
+        "pos": "động từ",
+        "ipa": "xiě",
+        "cefr": "HSK1",
+        "vi": "viết",
+        "definition": "Hán–Việt: tả",
+        "example": "我在练习写汉字。",
+        "exampleVi": "Tôi đang luyện viết chữ Hán."
+      },
+      {
+        "id": "hsk1-05-09",
+        "word": "同学",
+        "pos": "danh từ",
+        "ipa": "tóng xué",
+        "cefr": "HSK1",
+        "vi": "bạn học cùng lớp",
+        "definition": "Hán–Việt: đồng học",
+        "example": "我的同学都很友好。",
+        "exampleVi": "Các bạn học của tôi đều rất thân thiện."
+      },
+      {
+        "id": "hsk1-05-10",
+        "word": "电脑",
+        "pos": "danh từ",
+        "ipa": "diàn nǎo",
+        "cefr": "HSK1",
+        "vi": "máy vi tính",
+        "definition": "Hán–Việt: điện não",
+        "example": "我用电脑查词典。",
+        "exampleVi": "Tôi dùng máy tính để tra từ điển."
+      }
+    ]
+  },
+  {
+    "id": "hsk1-06",
+    "level": "HSK1",
+    "title": "Địa điểm, Đi lại & Mua sắm",
+    "titleEn": "地点与出行",
+    "icon": "🏮",
+    "words": [
+      {
+        "id": "hsk1-06-01",
+        "word": "去",
+        "pos": "động từ",
+        "ipa": "qù",
+        "cefr": "HSK1",
+        "vi": "đi",
+        "definition": "Hán–Việt: khứ",
+        "example": "周末我们去公园吧。",
+        "exampleVi": "Cuối tuần chúng ta đi công viên nhé."
+      },
+      {
+        "id": "hsk1-06-02",
+        "word": "来",
+        "pos": "động từ",
+        "ipa": "lái",
+        "cefr": "HSK1",
+        "vi": "đến, tới",
+        "definition": "Hán–Việt: lai",
+        "example": "欢迎你来北京玩！",
+        "exampleVi": "Chào mừng bạn đến Bắc Kinh chơi!"
+      },
+      {
+        "id": "hsk1-06-03",
+        "word": "学校",
+        "pos": "danh từ",
+        "ipa": "xué xiào",
+        "cefr": "HSK1",
+        "vi": "trường học",
+        "definition": "Hán–Việt: học hiệu",
+        "example": "我们的学校很大。",
+        "exampleVi": "Trường học của chúng tôi rất lớn."
+      },
+      {
+        "id": "hsk1-06-04",
+        "word": "医院",
+        "pos": "danh từ",
+        "ipa": "yī yuàn",
+        "cefr": "HSK1",
+        "vi": "bệnh viện",
+        "definition": "Hán–Việt: y viện",
+        "example": "医院离这里不远。",
+        "exampleVi": "Bệnh viện cách đây không xa."
+      },
+      {
+        "id": "hsk1-06-05",
+        "word": "商店",
+        "pos": "danh từ",
+        "ipa": "shāng diàn",
+        "cefr": "HSK1",
+        "vi": "cửa hàng",
+        "definition": "Hán–Việt: thương điếm",
+        "example": "这家商店卖很多东西。",
+        "exampleVi": "Cửa hàng này bán rất nhiều đồ."
+      },
+      {
+        "id": "hsk1-06-06",
+        "word": "钱",
+        "pos": "danh từ",
+        "ipa": "qián",
+        "cefr": "HSK1",
+        "vi": "tiền",
+        "definition": "Hán–Việt: tiền",
+        "example": "这本书多少钱？",
+        "exampleVi": "Quyển sách này bao nhiêu tiền?"
+      },
+      {
+        "id": "hsk1-06-07",
+        "word": "买",
+        "pos": "động từ",
+        "ipa": "mǎi",
+        "cefr": "HSK1",
+        "vi": "mua",
+        "definition": "Hán–Việt: mãi",
+        "example": "我想买一件新衣服。",
+        "exampleVi": "Tôi muốn mua một chiếc áo mới."
+      },
+      {
+        "id": "hsk1-06-08",
+        "word": "飞机",
+        "pos": "danh từ",
+        "ipa": "fēi jī",
+        "cefr": "HSK1",
+        "vi": "máy bay",
+        "definition": "Hán–Việt: phi cơ",
+        "example": "我们坐飞机去上海。",
+        "exampleVi": "Chúng tôi đi máy bay đến Thượng Hải."
+      },
+      {
+        "id": "hsk1-06-09",
+        "word": "出租车",
+        "pos": "danh từ",
+        "ipa": "chū zū chē",
+        "cefr": "HSK1",
+        "vi": "xe taxi",
+        "definition": "Hán–Việt: xuất tô xa",
+        "example": "下雨了，我们坐出租车吧。",
+        "exampleVi": "Trời mưa rồi, chúng ta đi taxi nhé."
+      },
+      {
+        "id": "hsk1-06-10",
+        "word": "火车站",
+        "pos": "danh từ",
+        "ipa": "huǒ chē zhàn",
+        "cefr": "HSK1",
+        "vi": "ga tàu hỏa",
+        "definition": "Hán–Việt: hỏa xa trạm",
+        "example": "火车站在市中心。",
+        "exampleVi": "Ga tàu hỏa nằm ở trung tâm thành phố."
+      }
+    ]
+  },
+  {
+    "id": "hsk2-01",
+    "level": "HSK2",
+    "title": "Du lịch & Khám phá",
+    "titleEn": "旅游与风景",
+    "icon": "✈️",
+    "words": [
+      {
+        "id": "hsk2-01-01",
+        "word": "旅游",
+        "pos": "động từ",
+        "ipa": "lǚ yóu",
+        "cefr": "HSK2",
+        "vi": "du lịch",
+        "definition": "Hán–Việt: lữ du",
+        "example": "我今年夏天想去云南旅游。",
+        "exampleVi": "Mùa hè năm nay tôi muốn đi Vân Nam du lịch."
+      },
+      {
+        "id": "hsk2-01-02",
+        "word": "准备",
+        "pos": "động từ",
+        "ipa": "zhǔn bèi",
+        "cefr": "HSK2",
+        "vi": "chuẩn bị",
+        "definition": "Hán–Việt: chuẩn bị",
+        "example": "你准备好出发了吗？",
+        "exampleVi": "Bạn chuẩn bị xuất phát xong chưa?"
+      },
+      {
+        "id": "hsk2-01-03",
+        "word": "机场",
+        "pos": "danh từ",
+        "ipa": "jī chǎng",
+        "cefr": "HSK2",
+        "vi": "sân bay",
+        "definition": "Hán–Việt: cơ trường",
+        "example": "我们提前两个小时到机场。",
+        "exampleVi": "Chúng tôi đến sân bay sớm hai tiếng."
+      },
+      {
+        "id": "hsk2-01-04",
+        "word": "票",
+        "pos": "danh từ",
+        "ipa": "piào",
+        "cefr": "HSK2",
+        "vi": "vé (tàu, máy bay, phim)",
+        "definition": "Hán–Việt: phiếu",
+        "example": "我已经买好火车票了。",
+        "exampleVi": "Tôi đã mua xong vé tàu hỏa rồi."
+      },
+      {
+        "id": "hsk2-01-05",
+        "word": "宾馆",
+        "pos": "danh từ",
+        "ipa": "bīn guǎn",
+        "cefr": "HSK2",
+        "vi": "khách sạn",
+        "definition": "Hán–Việt: tân quán",
+        "example": "这家宾馆的房间很干净。",
+        "exampleVi": "Phòng ở khách sạn này rất sạch sẽ."
+      },
+      {
+        "id": "hsk2-01-06",
+        "word": "房间",
+        "pos": "danh từ",
+        "ipa": "fáng jiān",
+        "cefr": "HSK2",
+        "vi": "căn phòng",
+        "definition": "Hán–Việt: phòng gian",
+        "example": "我的房间在三楼。",
+        "exampleVi": "Phòng của tôi ở tầng ba."
+      },
+      {
+        "id": "hsk2-01-07",
+        "word": "公共汽车",
+        "pos": "danh từ",
+        "ipa": "gōng gòng qì chē",
+        "cefr": "HSK2",
+        "vi": "xe buýt",
+        "definition": "Hán–Việt: công cộng khí xa",
+        "example": "坐公共汽车只要两块钱。",
+        "exampleVi": "Đi xe buýt chỉ tốn hai tệ."
+      },
+      {
+        "id": "hsk2-01-08",
+        "word": "离",
+        "pos": "giới từ",
+        "ipa": "lí",
+        "cefr": "HSK2",
+        "vi": "cách (khoảng cách)",
+        "definition": "Hán–Việt: ly",
+        "example": "我家离公司很近。",
+        "exampleVi": "Nhà tôi cách công ty rất gần."
+      },
+      {
+        "id": "hsk2-01-09",
+        "word": "远",
+        "pos": "tính từ",
+        "ipa": "yuǎn",
+        "cefr": "HSK2",
+        "vi": "xa",
+        "definition": "Hán–Việt: viễn",
+        "example": "那个景点不太远。",
+        "exampleVi": "Điểm tham quan đó không xa lắm."
+      },
+      {
+        "id": "hsk2-01-10",
+        "word": "近",
+        "pos": "tính từ",
+        "ipa": "jìn",
+        "cefr": "HSK2",
+        "vi": "gần",
+        "definition": "Hán–Việt: cận",
+        "example": "地铁站就在附近，很近。",
+        "exampleVi": "Ga tàu điện ngầm ngay gần đây."
+      }
+    ]
+  },
+  {
+    "id": "hsk2-02",
+    "level": "HSK2",
+    "title": "Sức khỏe & Thể thao",
+    "titleEn": "健康与运动",
+    "icon": "🏃",
+    "words": [
+      {
+        "id": "hsk2-02-01",
+        "word": "身体",
+        "pos": "danh từ",
+        "ipa": "shēn tǐ",
+        "cefr": "HSK2",
+        "vi": "cơ thể, sức khỏe",
+        "definition": "Hán–Việt: thân thể",
+        "example": "祝您身体健康！",
+        "exampleVi": "Chúc bạn dồi dào sức khỏe!"
+      },
+      {
+        "id": "hsk2-02-02",
+        "word": "生病",
+        "pos": "động từ",
+        "ipa": "shēng bìng",
+        "cefr": "HSK2",
+        "vi": "bị ốm, đổ bệnh",
+        "definition": "Hán–Việt: sinh bệnh",
+        "example": "天气变冷，别生病了。",
+        "exampleVi": "Trời trở lạnh rồi, đừng để bị ốm nhé."
+      },
+      {
+        "id": "hsk2-02-03",
+        "word": "药",
+        "pos": "danh từ",
+        "ipa": "yào",
+        "cefr": "HSK2",
+        "vi": "thuốc",
+        "definition": "Hán–Việt: dược",
+        "example": "医生让我按时吃药。",
+        "exampleVi": "Bác sĩ dặn tôi uống thuốc đúng giờ."
+      },
+      {
+        "id": "hsk2-02-04",
+        "word": "休息",
+        "pos": "động từ",
+        "ipa": "xiū xi",
+        "cefr": "HSK2",
+        "vi": "nghỉ ngơi",
+        "definition": "Hán–Việt: hưu tức",
+        "example": "你太累了，快休息一下吧。",
+        "exampleVi": "Bạn mệt quá rồi, nghỉ ngơi chút đi."
+      },
+      {
+        "id": "hsk2-02-05",
+        "word": "运动",
+        "pos": "động từ",
+        "ipa": "yùn dòng",
+        "cefr": "HSK2",
+        "vi": "tập thể dục, thể thao",
+        "definition": "Hán–Việt: vận động",
+        "example": "每天运动半小时对身体好。",
+        "exampleVi": "Tập thể dục nửa tiếng mỗi ngày tốt cho sức khỏe."
+      },
+      {
+        "id": "hsk2-02-06",
+        "word": "跑步",
+        "pos": "động từ",
+        "ipa": "pǎo bù",
+        "cefr": "HSK2",
+        "vi": "chạy bộ",
+        "definition": "Hán–Việt: bào bộ",
+        "example": "他每天早上在公园跑步。",
+        "exampleVi": "Anh ấy chạy bộ ở công viên mỗi sáng."
+      },
+      {
+        "id": "hsk2-02-07",
+        "word": "游泳",
+        "pos": "động từ",
+        "ipa": "yóu yǒng",
+        "cefr": "HSK2",
+        "vi": "bơi lội",
+        "definition": "Hán–Việt: du vịnh",
+        "example": "夏天我最喜欢去游泳。",
+        "exampleVi": "Mùa hè tôi thích nhất là đi bơi."
+      },
+      {
+        "id": "hsk2-02-08",
+        "word": "踢足球",
+        "pos": "động từ",
+        "ipa": "tī zú qiú",
+        "cefr": "HSK2",
+        "vi": "đá bóng",
+        "definition": "Hán–Việt: thích túc cầu",
+        "example": "周末他们常常一起踢足球。",
+        "exampleVi": "Cuối tuần họ thường đá bóng cùng nhau."
+      },
+      {
+        "id": "hsk2-02-09",
+        "word": "打篮球",
+        "pos": "động từ",
+        "ipa": "dǎ lán qiú",
+        "cefr": "HSK2",
+        "vi": "chơi bóng rổ",
+        "definition": "Hán–Việt: đả lam cầu",
+        "example": "我弟弟很会打篮球。",
+        "exampleVi": "Em trai tôi chơi bóng rổ rất giỏi."
+      },
+      {
+        "id": "hsk2-02-10",
+        "word": "累",
+        "pos": "tính từ",
+        "ipa": "lèi",
+        "cefr": "HSK2",
+        "vi": "mệt mỏi",
+        "definition": "Hán–Việt: lụy",
+        "example": "忙了一整天，真累啊！",
+        "exampleVi": "Bận cả một ngày trời, mệt thật đấy!"
+      }
+    ]
+  },
+  {
+    "id": "hsk2-03",
+    "level": "HSK2",
+    "title": "Công việc & Cuộc sống thường ngày",
+    "titleEn": "工作与日常",
+    "icon": "💼",
+    "words": [
+      {
+        "id": "hsk2-03-01",
+        "word": "上班",
+        "pos": "động từ",
+        "ipa": "shàng bān",
+        "cefr": "HSK2",
+        "vi": "đi làm",
+        "definition": "Hán–Việt: thượng ban",
+        "example": "我每天早上八点半上班。",
+        "exampleVi": "Mỗi sáng tôi đi làm lúc 8 giờ rưỡi."
+      },
+      {
+        "id": "hsk2-03-02",
+        "word": "公司",
+        "pos": "danh từ",
+        "ipa": "gōng sī",
+        "cefr": "HSK2",
+        "vi": "công ty",
+        "definition": "Hán–Việt: công ty",
+        "example": "他在一家科技公司工作。",
+        "exampleVi": "Anh ấy làm việc ở một công ty công nghệ."
+      },
+      {
+        "id": "hsk2-03-03",
+        "word": "忙",
+        "pos": "tính từ",
+        "ipa": "máng",
+        "cefr": "HSK2",
+        "vi": "bận rộn",
+        "definition": "Hán–Việt: mang",
+        "example": "最近工作特别忙。",
+        "exampleVi": "Gần đây công việc cực kỳ bận."
+      },
+      {
+        "id": "hsk2-03-04",
+        "word": "问题",
+        "pos": "danh từ",
+        "ipa": "wèn tí",
+        "cefr": "HSK2",
+        "vi": "câu hỏi, vấn đề",
+        "definition": "Hán–Việt: vấn đề",
+        "example": "这个问题不难解决。",
+        "exampleVi": "Vấn đề này không khó giải quyết."
+      },
+      {
+        "id": "hsk2-03-05",
+        "word": "帮助",
+        "pos": "động từ",
+        "ipa": "bāng zhù",
+        "cefr": "HSK2",
+        "vi": "giúp đỡ",
+        "definition": "Hán–Việt: bang trợ",
+        "example": "朋友之间应该互相帮助。",
+        "exampleVi": "Giữa bạn bè nên giúp đỡ lẫn nhau."
+      },
+      {
+        "id": "hsk2-03-06",
+        "word": "介绍",
+        "pos": "động từ",
+        "ipa": "jiè shào",
+        "cefr": "HSK2",
+        "vi": "giới thiệu",
+        "definition": "Hán–Việt: giới thiệu",
+        "example": "请介绍一下你自己。",
+        "exampleVi": "Xin hãy giới thiệu bản thân một chút."
+      },
+      {
+        "id": "hsk2-03-07",
+        "word": "希望",
+        "pos": "động từ",
+        "ipa": "xī wàng",
+        "cefr": "HSK2",
+        "vi": "hy vọng, mong muốn",
+        "definition": "Hán–Việt: hi vọng",
+        "example": "我希望今年通过HSK四级。",
+        "exampleVi": "Tôi hy vọng năm nay đỗ HSK 4."
+      },
+      {
+        "id": "hsk2-03-08",
+        "word": "觉得",
+        "pos": "động từ",
+        "ipa": "jué de",
+        "cefr": "HSK2",
+        "vi": "cảm thấy, cho rằng",
+        "definition": "Hán–Việt: giác đắc",
+        "example": "我觉得学中文很有意思。",
+        "exampleVi": "Tôi thấy học tiếng Trung rất thú vị."
+      },
+      {
+        "id": "hsk2-03-09",
+        "word": "知道",
+        "pos": "động từ",
+        "ipa": "zhī dào",
+        "cefr": "HSK2",
+        "vi": "biết",
+        "definition": "Hán–Việt: tri đạo",
+        "example": "你知道图书馆怎么走吗？",
+        "exampleVi": "Bạn có biết đường đến thư viện không?"
+      },
+      {
+        "id": "hsk2-03-10",
+        "word": "意思",
+        "pos": "danh từ",
+        "ipa": "yì si",
+        "cefr": "HSK2",
+        "vi": "ý nghĩa, thú vị",
+        "definition": "Hán–Việt: ý tứ",
+        "example": "这个词是什么意思？",
+        "exampleVi": "Từ này có nghĩa là gì?"
+      }
+    ]
+  },
+  {
+    "id": "hsk2-04",
+    "level": "HSK2",
+    "title": "Thời tiết & Bốn mùa",
+    "titleEn": "天气与四季",
+    "icon": "🌸",
+    "words": [
+      {
+        "id": "hsk2-04-01",
+        "word": "晴",
+        "pos": "tính từ",
+        "ipa": "qíng",
+        "cefr": "HSK2",
+        "vi": "nắng đẹp, quang đãng",
+        "definition": "Hán–Việt: tình",
+        "example": "明天是个晴天。",
+        "exampleVi": "Ngày mai là một ngày nắng đẹp."
+      },
+      {
+        "id": "hsk2-04-02",
+        "word": "阴",
+        "pos": "tính từ",
+        "ipa": "yīn",
+        "cefr": "HSK2",
+        "vi": "âm u, nhiều mây",
+        "definition": "Hán–Việt: âm",
+        "example": "今天阴天，可能会下雨。",
+        "exampleVi": "Hôm nay trời âm u, có thể sẽ mưa."
+      },
+      {
+        "id": "hsk2-04-03",
+        "word": "雪",
+        "pos": "danh từ",
+        "ipa": "xuě",
+        "cefr": "HSK2",
+        "vi": "tuyết",
+        "definition": "Hán–Việt: tuyết",
+        "example": "北京的冬天常常下雪。",
+        "exampleVi": "Mùa đông ở Bắc Kinh thường có tuyết rơi."
+      },
+      {
+        "id": "hsk2-04-04",
+        "word": "冷",
+        "pos": "tính từ",
+        "ipa": "lěng",
+        "cefr": "HSK2",
+        "vi": "lạnh",
+        "definition": "Hán–Việt: lãnh",
+        "example": "外面很冷，多穿点衣服。",
+        "exampleVi": "Ngoài trời rất lạnh, mặc thêm áo nhé."
+      },
+      {
+        "id": "hsk2-04-05",
+        "word": "热",
+        "pos": "tính từ",
+        "ipa": "rè",
+        "cefr": "HSK2",
+        "vi": "nóng",
+        "definition": "Hán–Việt: nhiệt",
+        "example": "七月是一年中最热的时候。",
+        "exampleVi": "Tháng 7 là lúc nóng nhất trong năm."
+      },
+      {
+        "id": "hsk2-04-06",
+        "word": "穿",
+        "pos": "động từ",
+        "ipa": "chuān",
+        "cefr": "HSK2",
+        "vi": "mặc, đi (giày)",
+        "definition": "Hán–Việt: xuyên",
+        "example": "她今天穿了一件红色外套。",
+        "exampleVi": "Hôm nay cô ấy mặc một chiếc áo khoác đỏ."
+      },
+      {
+        "id": "hsk2-04-07",
+        "word": "颜色",
+        "pos": "danh từ",
+        "ipa": "yán sè",
+        "cefr": "HSK2",
+        "vi": "màu sắc",
+        "definition": "Hán–Việt: nhan sắc",
+        "example": "你最喜欢什么颜色？",
+        "exampleVi": "Bạn thích màu sắc nào nhất?"
+      },
+      {
+        "id": "hsk2-04-08",
+        "word": "红",
+        "pos": "tính từ",
+        "ipa": "hóng",
+        "cefr": "HSK2",
+        "vi": "màu đỏ",
+        "definition": "Hán–Việt: hồng",
+        "example": "过年时大家喜欢挂红灯笼。",
+        "exampleVi": "Dịp Tết mọi người thích treo đèn lồng đỏ."
+      },
+      {
+        "id": "hsk2-04-09",
+        "word": "白",
+        "pos": "tính từ",
+        "ipa": "bái",
+        "cefr": "HSK2",
+        "vi": "màu trắng",
+        "definition": "Hán–Việt: bạch",
+        "example": "天上的白云真好看。",
+        "exampleVi": "Mây trắng trên trời đẹp quá."
+      },
+      {
+        "id": "hsk2-04-10",
+        "word": "黑",
+        "pos": "tính từ",
+        "ipa": "hēi",
+        "cefr": "HSK2",
+        "vi": "màu đen, tối",
+        "definition": "Hán–Việt: hắc",
+        "example": "天黑了，早点回家吧。",
+        "exampleVi": "Trời tối rồi, về nhà sớm thôi."
+      }
+    ]
+  },
+  {
+    "id": "hsk2-05",
+    "level": "HSK2",
+    "title": "Mua sắm & Giao dịch",
+    "titleEn": "购物与价格",
+    "icon": "🛍️",
+    "words": [
+      {
+        "id": "hsk2-05-01",
+        "word": "便宜",
+        "pos": "tính từ",
+        "ipa": "pián yi",
+        "cefr": "HSK2",
+        "vi": "rẻ, giá hời",
+        "definition": "Hán–Việt: tiện nghi",
+        "example": "这件衣服既好看又便宜。",
+        "exampleVi": "Chiếc áo này vừa đẹp vừa rẻ."
+      },
+      {
+        "id": "hsk2-05-02",
+        "word": "贵",
+        "pos": "tính từ",
+        "ipa": "guì",
+        "cefr": "HSK2",
+        "vi": "đắt, mắc",
+        "definition": "Hán–Việt: quý",
+        "example": "这双鞋有点贵。",
+        "exampleVi": "Đôi giày này hơi đắt."
+      },
+      {
+        "id": "hsk2-05-03",
+        "word": "卖",
+        "pos": "động từ",
+        "ipa": "mài",
+        "cefr": "HSK2",
+        "vi": "bán",
+        "definition": "Hán–Việt: mại",
+        "example": "那个市场卖新鲜蔬菜。",
+        "exampleVi": "Khu chợ kia bán rau củ tươi."
+      },
+      {
+        "id": "hsk2-05-04",
+        "word": "送",
+        "pos": "động từ",
+        "ipa": "sòng",
+        "cefr": "HSK2",
+        "vi": "tặng, tiễn, giao hàng",
+        "definition": "Hán–Việt: tống",
+        "example": "我想送她一本中文词典。",
+        "exampleVi": "Tôi muốn tặng cô ấy một cuốn từ điển tiếng Trung."
+      },
+      {
+        "id": "hsk2-05-05",
+        "word": "找",
+        "pos": "động từ",
+        "ipa": "zhǎo",
+        "cefr": "HSK2",
+        "vi": "tìm, thối tiền lại",
+        "definition": "Hán–Việt: trảo",
+        "example": "我在找我的手机。",
+        "exampleVi": "Tôi đang tìm điện thoại của mình."
+      },
+      {
+        "id": "hsk2-05-06",
+        "word": "手机",
+        "pos": "danh từ",
+        "ipa": "shǒu jī",
+        "cefr": "HSK2",
+        "vi": "điện thoại di động",
+        "definition": "Hán–Việt: thủ cơ",
+        "example": "现在大家用手机学汉语。",
+        "exampleVi": "Bây giờ mọi người dùng điện thoại học tiếng Hán."
+      },
+      {
+        "id": "hsk2-05-07",
+        "word": "手表",
+        "pos": "danh từ",
+        "ipa": "shǒu biǎo",
+        "cefr": "HSK2",
+        "vi": "đồng hồ đeo tay",
+        "definition": "Hán–Việt: thủ biểu",
+        "example": "这块手表很精致。",
+        "exampleVi": "Chiếc đồng hồ đeo tay này rất tinh xảo."
+      },
+      {
+        "id": "hsk2-05-08",
+        "word": "件",
+        "pos": "lượng từ",
+        "ipa": "jiàn",
+        "cefr": "HSK2",
+        "vi": "chiếc (áo), việc",
+        "definition": "Hán–Việt: kiện",
+        "example": "我有一件重要的事告诉你。",
+        "exampleVi": "Tôi có một việc quan trọng muốn nói với bạn."
+      },
+      {
+        "id": "hsk2-05-09",
+        "word": "次",
+        "pos": "lượng từ",
+        "ipa": "cì",
+        "cefr": "HSK2",
+        "vi": "lần",
+        "definition": "Hán–Việt: thứ",
+        "example": "这是我第一次来西安。",
+        "exampleVi": "Đây là lần đầu tiên tôi đến Tây An."
+      },
+      {
+        "id": "hsk2-05-10",
+        "word": "已经",
+        "pos": "phó từ",
+        "ipa": "yǐ jīng",
+        "cefr": "HSK2",
+        "vi": "đã, rồi",
+        "definition": "Hán–Việt: dĩ kinh",
+        "example": "我已经学完HSK二级了。",
+        "exampleVi": "Tôi đã học xong HSK 2 rồi."
+      }
+    ]
+  },
+  {
+    "id": "hsk2-06",
+    "level": "HSK2",
+    "title": "So sánh & Biểu đạt cảm xúc",
+    "titleEn": "比较与情感",
+    "icon": "😊",
+    "words": [
+      {
+        "id": "hsk2-06-01",
+        "word": "比",
+        "pos": "giới từ",
+        "ipa": "bǐ",
+        "cefr": "HSK2",
+        "vi": "so với",
+        "definition": "Hán–Việt: tỉ",
+        "example": "今天比昨天暖和多了。",
+        "exampleVi": "Hôm nay ấm áp hơn hôm qua nhiều."
+      },
+      {
+        "id": "hsk2-06-02",
+        "word": "快乐",
+        "pos": "tính từ",
+        "ipa": "kuài lè",
+        "cefr": "HSK2",
+        "vi": "vui vẻ, hạnh phúc",
+        "definition": "Hán–Việt: khoái lạc",
+        "example": "祝你生日快乐！",
+        "exampleVi": "Chúc bạn sinh nhật vui vẻ!"
+      },
+      {
+        "id": "hsk2-06-03",
+        "word": "笑",
+        "pos": "động từ",
+        "ipa": "xiào",
+        "cefr": "HSK2",
+        "vi": "cười",
+        "definition": "Hán–Việt: tiếu",
+        "example": "听到这个消息大家都笑了。",
+        "exampleVi": "Nghe tin này mọi người đều cười."
+      },
+      {
+        "id": "hsk2-06-04",
+        "word": "可能",
+        "pos": "phó từ",
+        "ipa": "kě néng",
+        "cefr": "HSK2",
+        "vi": "có lẽ, có thể",
+        "definition": "Hán–Việt: khả năng",
+        "example": "明天可能会下大雨。",
+        "exampleVi": "Ngày mai có thể sẽ mưa to."
+      },
+      {
+        "id": "hsk2-06-05",
+        "word": "可以",
+        "pos": "động từ",
+        "ipa": "kě yǐ",
+        "cefr": "HSK2",
+        "vi": "có thể, được phép",
+        "definition": "Hán–Việt: khả dĩ",
+        "example": "我可以坐在这里吗？",
+        "exampleVi": "Tôi có thể ngồi ở đây không?"
+      },
+      {
+        "id": "hsk2-06-06",
+        "word": "因为",
+        "pos": "liên từ",
+        "ipa": "yīn wèi",
+        "cefr": "HSK2",
+        "vi": "bởi vì",
+        "definition": "Hán–Việt: nhân vi",
+        "example": "因为热爱，所以我坚持学习。",
+        "exampleVi": "Bởi vì yêu thích nên tôi kiên trì học."
+      },
+      {
+        "id": "hsk2-06-07",
+        "word": "所以",
+        "pos": "liên từ",
+        "ipa": "suǒ yǐ",
+        "cefr": "HSK2",
+        "vi": "cho nên, vì vậy",
+        "definition": "Hán–Việt: sở dĩ",
+        "example": "下雨了，所以我们没去爬山。",
+        "exampleVi": "Trời mưa nên chúng tôi không đi leo núi."
+      },
+      {
+        "id": "hsk2-06-08",
+        "word": "但是",
+        "pos": "liên từ",
+        "ipa": "dàn shì",
+        "cefr": "HSK2",
+        "vi": "nhưng mà",
+        "definition": "Hán–Việt: đãn thị",
+        "example": "汉字有点难，但是很有趣。",
+        "exampleVi": "Chữ Hán hơi khó nhưng rất thú vị."
+      },
+      {
+        "id": "hsk2-06-09",
+        "word": "非常",
+        "pos": "phó từ",
+        "ipa": "fēi cháng",
+        "cefr": "HSK2",
+        "vi": "vô cùng, rất",
+        "definition": "Hán–Việt: phi thường",
+        "example": "这里的风景非常迷人。",
+        "exampleVi": "Phong cảnh ở đây vô cùng quyến rũ."
+      },
+      {
+        "id": "hsk2-06-10",
+        "word": "一起",
+        "pos": "phó từ",
+        "ipa": "yì qǐ",
+        "cefr": "HSK2",
+        "vi": "cùng nhau",
+        "definition": "Hán–Việt: nhất khởi",
+        "example": "我们一起复习生词吧！",
+        "exampleVi": "Chúng ta cùng nhau ôn từ mới nhé!"
+      }
+    ]
+  },
+  {
+    "id": "hsk3-01",
+    "level": "HSK3",
+    "title": "Học tập & Phương pháp hiệu quả",
+    "titleEn": "学习与方法",
+    "icon": "🎓",
+    "words": [
+      {
+        "id": "hsk3-01-01",
+        "word": "复习",
+        "pos": "động từ",
+        "ipa": "fù xí",
+        "cefr": "HSK3",
+        "vi": "ôn tập",
+        "definition": "Hán–Việt: phục tập",
+        "example": "考前一定要认真复习。",
+        "exampleVi": "Trước kỳ thi nhất định phải ôn tập nghiêm túc."
+      },
+      {
+        "id": "hsk3-01-02",
+        "word": "练习",
+        "pos": "động từ",
+        "ipa": "liàn xí",
+        "cefr": "HSK3",
+        "vi": "luyện tập, bài tập",
+        "definition": "Hán–Việt: luyện tập",
+        "example": "每天坚持练习口语很有用。",
+        "exampleVi": "Kiên trì luyện khẩu ngữ mỗi ngày rất hiệu quả."
+      },
+      {
+        "id": "hsk3-01-03",
+        "word": "提高",
+        "pos": "động từ",
+        "ipa": "tí gāo",
+        "cefr": "HSK3",
+        "vi": "nâng cao, cải thiện",
+        "definition": "Hán–Việt: đề cao",
+        "example": "多听多说能很快提高水平。",
+        "exampleVi": "Nghe nói nhiều sẽ nhanh chóng nâng cao trình độ."
+      },
+      {
+        "id": "hsk3-01-04",
+        "word": "明白",
+        "pos": "động từ",
+        "ipa": "míng bai",
+        "cefr": "HSK3",
+        "vi": "hiểu rõ",
+        "definition": "Hán–Việt: minh bạch",
+        "example": "老师讲得很清楚，我都明白了。",
+        "exampleVi": "Thầy giảng rất rõ, tôi hiểu hết rồi."
+      },
+      {
+        "id": "hsk3-01-05",
+        "word": "记得",
+        "pos": "động từ",
+        "ipa": "jì de",
+        "cefr": "HSK3",
+        "vi": "nhớ",
+        "definition": "Hán–Việt: ký đắc",
+        "example": "你还记得这个词怎么读吗？",
+        "exampleVi": "Bạn còn nhớ từ này đọc thế nào không?"
+      },
+      {
+        "id": "hsk3-01-06",
+        "word": "忘记",
+        "pos": "động từ",
+        "ipa": "wàng jì",
+        "cefr": "HSK3",
+        "vi": "quên",
+        "definition": "Hán–Việt: vong ký",
+        "example": "别忘记带准考证。",
+        "exampleVi": "Đừng quên mang theo thẻ dự thi."
+      },
+      {
+        "id": "hsk3-01-07",
+        "word": "认真",
+        "pos": "tính từ",
+        "ipa": "rèn zhēn",
+        "cefr": "HSK3",
+        "vi": "nghiêm túc, chăm chỉ",
+        "definition": "Hán–Việt: nhận chân",
+        "example": "她学习一直非常认真。",
+        "exampleVi": "Cô ấy học hành lúc nào cũng rất nghiêm túc."
+      },
+      {
+        "id": "hsk3-01-08",
+        "word": "成绩",
+        "pos": "danh từ",
+        "ipa": "chéng jì",
+        "cefr": "HSK3",
+        "vi": "thành tích, điểm số",
+        "definition": "Hán–Việt: thành tích",
+        "example": "这次考试他取得了好成绩。",
+        "exampleVi": "Kỳ thi lần này anh ấy đạt thành tích tốt."
+      },
+      {
+        "id": "hsk3-01-09",
+        "word": "水平",
+        "pos": "danh từ",
+        "ipa": "shuǐ píng",
+        "cefr": "HSK3",
+        "vi": "trình độ, mức độ",
+        "definition": "Hán–Việt: thủy bình",
+        "example": "她的汉语水平越来越高。",
+        "exampleVi": "Trình độ tiếng Hán của cô ấy ngày càng cao."
+      },
+      {
+        "id": "hsk3-01-10",
+        "word": "词典",
+        "pos": "danh từ",
+        "ipa": "cí diǎn",
+        "cefr": "HSK3",
+        "vi": "từ điển",
+        "definition": "Hán–Việt: từ điển",
+        "example": "遇到生词可以查词典。",
+        "exampleVi": "Gặp từ mới có thể tra từ điển."
+      }
+    ]
+  },
+  {
+    "id": "hsk3-02",
+    "level": "HSK3",
+    "title": "Văn hóa & Đời sống Trung Hoa",
+    "titleEn": "文化与生活",
+    "icon": "🏮",
+    "words": [
+      {
+        "id": "hsk3-02-01",
+        "word": "文化",
+        "pos": "danh từ",
+        "ipa": "wén huà",
+        "cefr": "HSK3",
+        "vi": "văn hóa",
+        "definition": "Hán–Việt: văn hóa",
+        "example": "我对中国传统文化很感兴趣。",
+        "exampleVi": "Tôi rất có hứng thú với văn hóa truyền thống Trung Quốc."
+      },
+      {
+        "id": "hsk3-02-02",
+        "word": "历史",
+        "pos": "danh từ",
+        "ipa": "lì shǐ",
+        "cefr": "HSK3",
+        "vi": "lịch sử",
+        "definition": "Hán–Việt: lịch sử",
+        "example": "西安是一座历史名城。",
+        "exampleVi": "Tây An là một cố đô lịch sử nổi tiếng."
+      },
+      {
+        "id": "hsk3-02-03",
+        "word": "城市",
+        "pos": "danh từ",
+        "ipa": "chéng shì",
+        "cefr": "HSK3",
+        "vi": "thành phố",
+        "definition": "Hán–Việt: thành thị",
+        "example": "杭州是一座美丽的城市。",
+        "exampleVi": "Hàng Châu là một thành phố xinh đẹp."
+      },
+      {
+        "id": "hsk3-02-04",
+        "word": "环境",
+        "pos": "danh từ",
+        "ipa": "huán jìng",
+        "cefr": "HSK3",
+        "vi": "môi trường",
+        "definition": "Hán–Việt: hoàn cảnh",
+        "example": "我们要保护自然环境。",
+        "exampleVi": "Chúng ta cần bảo vệ môi trường tự nhiên."
+      },
+      {
+        "id": "hsk3-02-05",
+        "word": "习惯",
+        "pos": "danh từ",
+        "ipa": "xí guàn",
+        "cefr": "HSK3",
+        "vi": "thói quen, quen với",
+        "definition": "Hán–Việt: tập quán",
+        "example": "我已经习惯早睡早起了。",
+        "exampleVi": "Tôi đã quen đi ngủ sớm dậy sớm rồi."
+      },
+      {
+        "id": "hsk3-02-06",
+        "word": "故事",
+        "pos": "danh từ",
+        "ipa": "gù shi",
+        "cefr": "HSK3",
+        "vi": "câu chuyện",
+        "definition": "Hán–Việt: cố sự",
+        "example": "爷爷常给我们讲古代故事。",
+        "exampleVi": "Ông nội hay kể cho chúng tôi nghe chuyện cổ."
+      },
+      {
+        "id": "hsk3-02-07",
+        "word": "音乐",
+        "pos": "danh từ",
+        "ipa": "yīn yuè",
+        "cefr": "HSK3",
+        "vi": "âm nhạc",
+        "definition": "Hán–Việt: âm nhạc",
+        "example": "听古筝音乐让我很放松。",
+        "exampleVi": "Nghe nhạc đàn tranh cổ khiến tôi rất thư giãn."
+      },
+      {
+        "id": "hsk3-02-08",
+        "word": "热情",
+        "pos": "tính từ",
+        "ipa": "rè qíng",
+        "cefr": "HSK3",
+        "vi": "nhiệt tình, nồng hậu",
+        "definition": "Hán–Việt: nhiệt tình",
+        "example": "当地人非常热情好客。",
+        "exampleVi": "Người dân địa phương vô cùng nhiệt tình hiếu khách."
+      },
+      {
+        "id": "hsk3-02-09",
+        "word": "世界",
+        "pos": "danh từ",
+        "ipa": "shì jiè",
+        "cefr": "HSK3",
+        "vi": "thế giới",
+        "definition": "Hán–Việt: thế giới",
+        "example": "我想去看看外面的世界。",
+        "exampleVi": "Tôi muốn đi khám phá thế giới bên ngoài."
+      },
+      {
+        "id": "hsk3-02-10",
+        "word": "变化",
+        "pos": "danh từ",
+        "ipa": "biàn huà",
+        "cefr": "HSK3",
+        "vi": "thay đổi, biến chuyển",
+        "definition": "Hán–Việt: biến hóa",
+        "example": "这几年家乡的变化很大。",
+        "exampleVi": "Mấy năm nay quê hương thay đổi rất nhiều."
+      }
+    ]
+  },
+  {
+    "id": "hsk3-03",
+    "level": "HSK3",
+    "title": "Giao tiếp & Bày tỏ quan điểm",
+    "titleEn": "沟通与表达",
+    "icon": "💬",
+    "words": [
+      {
+        "id": "hsk3-03-01",
+        "word": "决定",
+        "pos": "động từ",
+        "ipa": "jué dìng",
+        "cefr": "HSK3",
+        "vi": "quyết định",
+        "definition": "Hán–Việt: quyết định",
+        "example": "我决定明年去中国留学。",
+        "exampleVi": "Tôi quyết định năm sau sang Trung Quốc du học."
+      },
+      {
+        "id": "hsk3-03-02",
+        "word": "选择",
+        "pos": "động từ",
+        "ipa": "xuǎn zé",
+        "cefr": "HSK3",
+        "vi": "lựa chọn",
+        "definition": "Hán–Việt: tuyển trạch",
+        "example": "这是我自己的选择。",
+        "exampleVi": "Đây là sự lựa chọn của riêng tôi."
+      },
+      {
+        "id": "hsk3-03-03",
+        "word": "同意",
+        "pos": "động từ",
+        "ipa": "tóng yì",
+        "cefr": "HSK3",
+        "vi": "đồng ý, tán thành",
+        "definition": "Hán–Việt: đồng ý",
+        "example": "大家都同意这个计划。",
+        "exampleVi": "Mọi người đều đồng ý với kế hoạch này."
+      },
+      {
+        "id": "hsk3-03-04",
+        "word": "相信",
+        "pos": "động từ",
+        "ipa": "xiāng xìn",
+        "cefr": "HSK3",
+        "vi": "tin tưởng",
+        "definition": "Hán–Việt: tương tín",
+        "example": "我相信你一定能成功！",
+        "exampleVi": "Tôi tin chắc bạn sẽ thành công!"
+      },
+      {
+        "id": "hsk3-03-05",
+        "word": "担心",
+        "pos": "động từ",
+        "ipa": "dān xīn",
+        "cefr": "HSK3",
+        "vi": "lo lắng",
+        "definition": "Hán–Việt: đam tâm",
+        "example": "别担心，一切都会顺利的。",
+        "exampleVi": "Đừng lo lắng, mọi chuyện sẽ suôn sẻ thôi."
+      },
+      {
+        "id": "hsk3-03-06",
+        "word": "关心",
+        "pos": "động từ",
+        "ipa": "guān xīn",
+        "cefr": "HSK3",
+        "vi": "quan tâm, chăm sóc",
+        "definition": "Hán–Việt: quan tâm",
+        "example": "父母总是很关心我们。",
+        "exampleVi": "Bố mẹ luôn rất quan tâm đến chúng tôi."
+      },
+      {
+        "id": "hsk3-03-07",
+        "word": "影响",
+        "pos": "động từ",
+        "ipa": "yǐng xiǎng",
+        "cefr": "HSK3",
+        "vi": "ảnh hưởng, tác động",
+        "definition": "Hán–Việt: ảnh hưởng",
+        "example": "好习惯对人生影响很大。",
+        "exampleVi": "Thói quen tốt ảnh hưởng rất lớn đến cuộc đời."
+      },
+      {
+        "id": "hsk3-03-08",
+        "word": "注意",
+        "pos": "động từ",
+        "ipa": "zhù yì",
+        "cefr": "HSK3",
+        "vi": "chú ý, cẩn thận",
+        "definition": "Hán–Việt: chú ý",
+        "example": "过马路时要注意安全。",
+        "exampleVi": "Khi sang đường cần chú ý an toàn."
+      },
+      {
+        "id": "hsk3-03-09",
+        "word": "解决",
+        "pos": "động từ",
+        "ipa": "jiě jué",
+        "cefr": "HSK3",
+        "vi": "giải quyết",
+        "definition": "Hán–Việt: giải quyết",
+        "example": "我们一起想办法解决这个问题。",
+        "exampleVi": "Chúng ta cùng tìm cách giải quyết vấn đề này."
+      },
+      {
+        "id": "hsk3-03-10",
+        "word": "要求",
+        "pos": "động từ",
+        "ipa": "yāo qiú",
+        "cefr": "HSK3",
+        "vi": "yêu cầu, đòi hỏi",
+        "definition": "Hán–Việt: yêu cầu",
+        "example": "这项工作对语言要求较高。",
+        "exampleVi": "Công việc này đòi hỏi trình độ ngoại ngữ khá cao."
+      }
+    ]
+  },
+  {
+    "id": "hsk3-04",
+    "level": "HSK3",
+    "title": "Thời gian & Hành động hàng ngày",
+    "titleEn": "时间与行动",
+    "icon": "⏳",
+    "words": [
+      {
+        "id": "hsk3-04-01",
+        "word": "刚才",
+        "pos": "danh từ",
+        "ipa": "gāng cái",
+        "cefr": "HSK3",
+        "vi": "vừa mới, lúc nãy",
+        "definition": "Hán–Việt: cương tài",
+        "example": "刚才谁给你打电话了？",
+        "exampleVi": "Lúc nãy ai gọi điện cho bạn thế?"
+      },
+      {
+        "id": "hsk3-04-02",
+        "word": "以后",
+        "pos": "danh từ",
+        "ipa": "yǐ hòu",
+        "cefr": "HSK3",
+        "vi": "sau này, sau khi",
+        "definition": "Hán–Việt: dĩ hậu",
+        "example": "毕业以后我想当翻译。",
+        "exampleVi": "Sau khi tốt nghiệp tôi muốn làm phiên dịch."
+      },
+      {
+        "id": "hsk3-04-03",
+        "word": "以前",
+        "pos": "danh từ",
+        "ipa": "yǐ qián",
+        "cefr": "HSK3",
+        "vi": "trước đây, trước khi",
+        "definition": "Hán–Việt: dĩ tiền",
+        "example": "我以前从来没学过汉语。",
+        "exampleVi": "Trước đây tôi chưa từng học tiếng Hán."
+      },
+      {
+        "id": "hsk3-04-04",
+        "word": "突然",
+        "pos": "phó từ",
+        "ipa": "tū rán",
+        "cefr": "HSK3",
+        "vi": "đột nhiên, bỗng nhiên",
+        "definition": "Hán–Việt: đột nhiên",
+        "example": "天空突然下起了大雨。",
+        "exampleVi": "Bầu trời bỗng nhiên đổ mưa to."
+      },
+      {
+        "id": "hsk3-04-05",
+        "word": "终于",
+        "pos": "phó từ",
+        "ipa": "zhōng yú",
+        "cefr": "HSK3",
+        "vi": "cuối cùng thì",
+        "definition": "Hán–Việt: chung ư",
+        "example": "经过努力，他终于成功了。",
+        "exampleVi": "Sau bao nỗ lực, cuối cùng anh ấy đã thành công."
+      },
+      {
+        "id": "hsk3-04-06",
+        "word": "马上",
+        "pos": "phó từ",
+        "ipa": "mǎ shàng",
+        "cefr": "HSK3",
+        "vi": "lập tức, ngay bây giờ",
+        "definition": "Hán–Việt: mã thượng",
+        "example": "火车马上就要开了。",
+        "exampleVi": "Tàu hỏa sắp chạy ngay bây giờ rồi."
+      },
+      {
+        "id": "hsk3-04-07",
+        "word": "经常",
+        "pos": "phó từ",
+        "ipa": "jīng cháng",
+        "cefr": "HSK3",
+        "vi": "thường xuyên",
+        "definition": "Hán–Việt: kinh thường",
+        "example": "我经常用闪卡背单词。",
+        "exampleVi": "Tôi thường xuyên dùng flashcard học từ vựng."
+      },
+      {
+        "id": "hsk3-04-08",
+        "word": "一直",
+        "pos": "phó từ",
+        "ipa": "yì zhí",
+        "cefr": "HSK3",
+        "vi": "luôn luôn, đi thẳng",
+        "definition": "Hán–Việt: nhất trực",
+        "example": "沿着这条路一直往前走。",
+        "exampleVi": "Cứ đi thẳng theo con đường này."
+      },
+      {
+        "id": "hsk3-04-09",
+        "word": "完成",
+        "pos": "động từ",
+        "ipa": "wán chéng",
+        "cefr": "HSK3",
+        "vi": "hoàn thành",
+        "definition": "Hán–Việt: hoàn thành",
+        "example": "我按时完成了所有作业。",
+        "exampleVi": "Tôi đã hoàn thành tất cả bài tập đúng hạn."
+      },
+      {
+        "id": "hsk3-04-10",
+        "word": "参加",
+        "pos": "động từ",
+        "ipa": "cān jiā",
+        "cefr": "HSK3",
+        "vi": "tham gia",
+        "definition": "Hán–Việt: tham gia",
+        "example": "下周我要参加汉语比赛。",
+        "exampleVi": "Tuần sau tôi sẽ tham gia cuộc thi tiếng Hán."
+      }
+    ]
+  },
+  {
+    "id": "hsk3-05",
+    "level": "HSK3",
+    "title": "Thiên nhiên & Thời tiết nâng cao",
+    "titleEn": "自然与风景",
+    "icon": "🌿",
+    "words": [
+      {
+        "id": "hsk3-05-01",
+        "word": "季节",
+        "pos": "danh từ",
+        "ipa": "jì jié",
+        "cefr": "HSK3",
+        "vi": "mùa",
+        "definition": "Hán–Việt: quý tiết",
+        "example": "春天是我最喜欢的季节。",
+        "exampleVi": "Mùa xuân là mùa tôi thích nhất."
+      },
+      {
+        "id": "hsk3-05-02",
+        "word": "春天",
+        "pos": "danh từ",
+        "ipa": "chūn tiān",
+        "cefr": "HSK3",
+        "vi": "mùa xuân",
+        "definition": "Hán–Việt: xuân thiên",
+        "example": "春天来了，花都开了。",
+        "exampleVi": "Mùa xuân đến rồi, hoa đều nở rộ."
+      },
+      {
+        "id": "hsk3-05-03",
+        "word": "秋天",
+        "pos": "danh từ",
+        "ipa": "qiū tiān",
+        "cefr": "HSK3",
+        "vi": "mùa thu",
+        "definition": "Hán–Việt: thu thiên",
+        "example": "秋天的枫叶像火一样红。",
+        "exampleVi": "Lá phong mùa thu đỏ rực như lửa."
+      },
+      {
+        "id": "hsk3-05-04",
+        "word": "太阳",
+        "pos": "danh từ",
+        "ipa": "tài yáng",
+        "cefr": "HSK3",
+        "vi": "mặt trời",
+        "definition": "Hán–Việt: thái dương",
+        "example": "太阳从东方升起。",
+        "exampleVi": "Mặt trời mọc từ phương Đông."
+      },
+      {
+        "id": "hsk3-05-05",
+        "word": "月亮",
+        "pos": "danh từ",
+        "ipa": "yuè liang",
+        "cefr": "HSK3",
+        "vi": "mặt trăng",
+        "definition": "Hán–Việt: nguyệt lượng",
+        "example": "中秋节的月亮又大又圆。",
+        "exampleVi": "Trăng rằm Trung thu vừa to vừa tròn."
+      },
+      {
+        "id": "hsk3-05-06",
+        "word": "河",
+        "pos": "danh từ",
+        "ipa": "hé",
+        "cefr": "HSK3",
+        "vi": "dòng sông",
+        "definition": "Hán–Việt: hà",
+        "example": "古镇旁边有一条清澈的小河。",
+        "exampleVi": "Bên cạnh cổ trấn có một dòng sông nhỏ trong vắt."
+      },
+      {
+        "id": "hsk3-05-07",
+        "word": "树",
+        "pos": "danh từ",
+        "ipa": "shù",
+        "cefr": "HSK3",
+        "vi": "cây cối",
+        "definition": "Hán–Việt: thụ",
+        "example": "湖边种着很多柳树。",
+        "exampleVi": "Ven hồ trồng rất nhiều cây liễu."
+      },
+      {
+        "id": "hsk3-05-08",
+        "word": "花园",
+        "pos": "danh từ",
+        "ipa": "huā yuán",
+        "cefr": "HSK3",
+        "vi": "vườn hoa",
+        "definition": "Hán–Việt: hoa viên",
+        "example": "这个古典花园非常幽静。",
+        "exampleVi": "Khu vườn cổ điển này rất thanh tịnh."
+      },
+      {
+        "id": "hsk3-05-09",
+        "word": "空气",
+        "pos": "danh từ",
+        "ipa": "kōng qì",
+        "cefr": "HSK3",
+        "vi": "không khí",
+        "definition": "Hán–Việt: không khí",
+        "example": "山里的空气特别清新。",
+        "exampleVi": "Không khí trên núi vô cùng trong lành."
+      },
+      {
+        "id": "hsk3-05-10",
+        "word": "干净",
+        "pos": "tính từ",
+        "ipa": "gān jìng",
+        "cefr": "HSK3",
+        "vi": "sạch sẽ",
+        "definition": "Hán–Việt: can tịnh",
+        "example": "街道打扫得干干净净。",
+        "exampleVi": "Đường phố được quét dọn sạch bóng."
+      }
+    ]
+  },
+  {
+    "id": "hsk3-06",
+    "level": "HSK3",
+    "title": "Câu chữ 把 & Kết quả hành động",
+    "titleEn": "动作与结果",
+    "icon": "⚡",
+    "words": [
+      {
+        "id": "hsk3-06-01",
+        "word": "把",
+        "pos": "giới từ",
+        "ipa": "bǎ",
+        "cefr": "HSK3",
+        "vi": "đem, lấy (câu chữ 把)",
+        "definition": "Hán–Việt: bả",
+        "example": "请把窗户打开一下。",
+        "exampleVi": "Làm ơn mở cửa sổ ra một chút."
+      },
+      {
+        "id": "hsk3-06-02",
+        "word": "发现",
+        "pos": "động từ",
+        "ipa": "fā xiàn",
+        "cefr": "HSK3",
+        "vi": "phát hiện, nhận ra",
+        "definition": "Hán–Việt: phát hiện",
+        "example": "我发现学汉语其实很有规律。",
+        "exampleVi": "Tôi phát hiện học tiếng Hán thực ra rất có quy luật."
+      },
+      {
+        "id": "hsk3-06-03",
+        "word": "检查",
+        "pos": "động từ",
+        "ipa": "jiǎn chá",
+        "cefr": "HSK3",
+        "vi": "kiểm tra",
+        "definition": "Hán–Việt: kiểm tra",
+        "example": "交卷前别忘了仔细检查。",
+        "exampleVi": "Trước khi nộp bài đừng quên kiểm tra kỹ."
+      },
+      {
+        "id": "hsk3-06-04",
+        "word": "放",
+        "pos": "động từ",
+        "ipa": "fàng",
+        "cefr": "HSK3",
+        "vi": "đặt, để",
+        "definition": "Hán–Việt: phóng",
+        "example": "我把钥匙放在桌子上了。",
+        "exampleVi": "Tôi đã để chìa khóa lên bàn rồi."
+      },
+      {
+        "id": "hsk3-06-05",
+        "word": "拿",
+        "pos": "động từ",
+        "ipa": "ná",
+        "cefr": "HSK3",
+        "vi": "cầm, lấy",
+        "definition": "Hán–Việt: nã",
+        "example": "请你帮我拿一下书包。",
+        "exampleVi": "Nhờ bạn cầm hộ tôi chiếc cặp sách."
+      },
+      {
+        "id": "hsk3-06-06",
+        "word": "带",
+        "pos": "động từ",
+        "ipa": "dài",
+        "cefr": "HSK3",
+        "vi": "mang theo, dẫn theo",
+        "definition": "Hán–Việt: đái",
+        "example": "出门记得带雨伞。",
+        "exampleVi": "Ra ngoài nhớ mang theo ô."
+      },
+      {
+        "id": "hsk3-06-07",
+        "word": "借",
+        "pos": "động từ",
+        "ipa": "jiè",
+        "cefr": "HSK3",
+        "vi": "mượn, cho mượn",
+        "definition": "Hán–Việt: tá",
+        "example": "我在图书馆借了三本书。",
+        "exampleVi": "Tôi đã mượn ba quyển sách ở thư viện."
+      },
+      {
+        "id": "hsk3-06-08",
+        "word": "还",
+        "pos": "động từ",
+        "ipa": "huán",
+        "cefr": "HSK3",
+        "vi": "trả lại",
+        "definition": "Hán–Việt: hoàn",
+        "example": "下星期我要把书还给图书馆。",
+        "exampleVi": "Tuần sau tôi phải trả sách cho thư viện."
+      },
+      {
+        "id": "hsk3-06-09",
+        "word": "记得",
+        "pos": "động từ",
+        "ipa": "jì zhu",
+        "cefr": "HSK3",
+        "vi": "ghi nhớ chắc",
+        "definition": "Hán–Việt: ký trụ",
+        "example": "请记住这个重要句型。",
+        "exampleVi": "Hãy ghi nhớ chắc mẫu câu quan trọng này."
+      },
+      {
+        "id": "hsk3-06-10",
+        "word": "清楚",
+        "pos": "tính từ",
+        "ipa": "qīng chu",
+        "cefr": "HSK3",
+        "vi": "rõ ràng",
+        "definition": "Hán–Việt: thanh sở",
+        "example": "你听清楚我说的话了吗？",
+        "exampleVi": "Bạn nghe rõ lời tôi nói chưa?"
+      }
+    ]
+  },
+  {
+    "id": "hsk4-01",
+    "level": "HSK4",
+    "title": "Sự nghiệp & Kinh nghiệm",
+    "titleEn": "职业与经验",
+    "icon": "🏆",
+    "words": [
+      {
+        "id": "hsk4-01-01",
+        "word": "经验",
+        "pos": "danh từ",
+        "ipa": "jīng yàn",
+        "cefr": "HSK4",
+        "vi": "kinh nghiệm",
+        "definition": "Hán–Việt: kinh nghiệm",
+        "example": "他有丰富的工作经验。",
+        "exampleVi": "Anh ấy có kinh nghiệm làm việc phong phú."
+      },
+      {
+        "id": "hsk4-01-02",
+        "word": "能力",
+        "pos": "danh từ",
+        "ipa": "néng lì",
+        "cefr": "HSK4",
+        "vi": "năng lực, khả năng",
+        "definition": "Hán–Việt: năng lực",
+        "example": "沟通能力在职场非常重要。",
+        "exampleVi": "Năng lực giao tiếp rất quan trọng nơi công sở."
+      },
+      {
+        "id": "hsk4-01-03",
+        "word": "成功",
+        "pos": "động từ",
+        "ipa": "chéng gōng",
+        "cefr": "HSK4",
+        "vi": "thành công",
+        "definition": "Hán–Việt: thành công",
+        "example": "坚持不懈是成功的关键。",
+        "exampleVi": "Kiên trì không bỏ cuộc là chìa khóa thành công."
+      },
+      {
+        "id": "hsk4-01-04",
+        "word": "失败",
+        "pos": "động từ",
+        "ipa": "shī bài",
+        "cefr": "HSK4",
+        "vi": "thất bại",
+        "definition": "Hán–Việt: thất bại",
+        "example": "不要害怕失败，要从中学习。",
+        "exampleVi": "Đừng sợ thất bại, hãy học hỏi từ đó."
+      },
+      {
+        "id": "hsk4-01-05",
+        "word": "计划",
+        "pos": "danh từ",
+        "ipa": "jì huà",
+        "cefr": "HSK4",
+        "vi": "kế hoạch, dự định",
+        "definition": "Hán–Việt: kế hoạch",
+        "example": "我们制定了详细的学习计划。",
+        "exampleVi": "Chúng tôi đã lập kế hoạch học tập chi tiết."
+      },
+      {
+        "id": "hsk4-01-06",
+        "word": "目标",
+        "pos": "danh từ",
+        "ipa": "mù biāo",
+        "cefr": "HSK4",
+        "vi": "mục tiêu",
+        "definition": "Hán–Việt: mục tiêu",
+        "example": "我的目标是考过HSK四级。",
+        "exampleVi": "Mục tiêu của tôi là thi đỗ HSK 4."
+      },
+      {
+        "id": "hsk4-01-07",
+        "word": "责任",
+        "pos": "danh từ",
+        "ipa": "zé rèn",
+        "cefr": "HSK4",
+        "vi": "trách nhiệm",
+        "definition": "Hán–Việt: trách nhiệm",
+        "example": "每个人都要对自己的选择负责任。",
+        "exampleVi": "Mỗi người đều phải chịu trách nhiệm với lựa chọn của mình."
+      },
+      {
+        "id": "hsk4-01-08",
+        "word": "机会",
+        "pos": "danh từ",
+        "ipa": "jī huì",
+        "cefr": "HSK4",
+        "vi": "cơ hội",
+        "definition": "Hán–Việt: cơ hội",
+        "example": "机会总是留给有准备的人。",
+        "exampleVi": "Cơ hội luôn dành cho người có sự chuẩn bị."
+      },
+      {
+        "id": "hsk4-01-09",
+        "word": "压力",
+        "pos": "danh từ",
+        "ipa": "yā lì",
+        "cefr": "HSK4",
+        "vi": "áp lực",
+        "definition": "Hán–Việt: áp lực",
+        "example": "适当放松可以减轻学习压力。",
+        "exampleVi": "Thư giãn hợp lý giúp giảm áp lực học tập."
+      },
+      {
+        "id": "hsk4-01-10",
+        "word": "鼓励",
+        "pos": "động từ",
+        "ipa": "gǔ lì",
+        "cefr": "HSK4",
+        "vi": "khích lệ, động viên",
+        "definition": "Hán–Việt: cổ lệ",
+        "example": "老师的鼓励让我更有信心。",
+        "exampleVi": "Lời động viên của thầy giúp tôi tự tin hơn."
+      }
+    ]
+  },
+  {
+    "id": "hsk4-02",
+    "level": "HSK4",
+    "title": "Xã hội, Công nghệ & Truyền thông",
+    "titleEn": "社会与科技",
+    "icon": "🌐",
+    "words": [
+      {
+        "id": "hsk4-02-01",
+        "word": "科技",
+        "pos": "danh từ",
+        "ipa": "kē jì",
+        "cefr": "HSK4",
+        "vi": "khoa học công nghệ",
+        "definition": "Hán–Việt: khoa kỹ",
+        "example": "现代科技改变了人们的生活方式。",
+        "exampleVi": "Công nghệ hiện đại đã thay đổi lối sống con người."
+      },
+      {
+        "id": "hsk4-02-02",
+        "word": "发展",
+        "pos": "động từ",
+        "ipa": "fā zhǎn",
+        "cefr": "HSK4",
+        "vi": "phát triển",
+        "definition": "Hán–Việt: phát triển",
+        "example": "人工智能发展得非常迅速。",
+        "exampleVi": "Trí tuệ nhân tạo phát triển cực kỳ nhanh chóng."
+      },
+      {
+        "id": "hsk4-02-03",
+        "word": "信息",
+        "pos": "danh từ",
+        "ipa": "xìn xī",
+        "cefr": "HSK4",
+        "vi": "thông tin",
+        "definition": "Hán–Việt: tín tức",
+        "example": "互联网让获取信息变得很容易。",
+        "exampleVi": "Internet giúp tiếp cận thông tin trở nên rất dễ."
+      },
+      {
+        "id": "hsk4-02-04",
+        "word": "交流",
+        "pos": "động từ",
+        "ipa": "jiāo liú",
+        "cefr": "HSK4",
+        "vi": "giao lưu, trao đổi",
+        "definition": "Hán–Việt: giao lưu",
+        "example": "学习外语有助于跨文化交流。",
+        "exampleVi": "Học ngoại ngữ giúp ích cho giao lưu đa văn hóa."
+      },
+      {
+        "id": "hsk4-02-05",
+        "word": "社会",
+        "pos": "danh từ",
+        "ipa": "shè huì",
+        "cefr": "HSK4",
+        "vi": "xã hội",
+        "definition": "Hán–Việt: xã hội",
+        "example": "我们要积极为社会做贡献。",
+        "exampleVi": "Chúng ta cần tích cực đóng góp cho xã hội."
+      },
+      {
+        "id": "hsk4-02-06",
+        "word": "经济",
+        "pos": "danh từ",
+        "ipa": "jīng jì",
+        "cefr": "HSK4",
+        "vi": "kinh tế",
+        "definition": "Hán–Việt: kinh tế",
+        "example": "中越两国经济合作日益密切。",
+        "exampleVi": "Hợp tác kinh tế hai nước Trung–Việt ngày càng gắn kết."
+      },
+      {
+        "id": "hsk4-02-07",
+        "word": "保护",
+        "pos": "động từ",
+        "ipa": "bǎo hù",
+        "cefr": "HSK4",
+        "vi": "bảo vệ",
+        "definition": "Hán–Việt: bảo hộ",
+        "example": "保护古建筑就是保护历史。",
+        "exampleVi": "Bảo vệ công trình cổ chính là bảo vệ lịch sử."
+      },
+      {
+        "id": "hsk4-02-08",
+        "word": "安全",
+        "pos": "tính từ",
+        "ipa": "ān quán",
+        "cefr": "HSK4",
+        "vi": "an toàn",
+        "definition": "Hán–Việt: an toàn",
+        "example": "网络安全关系到每一个人。",
+        "exampleVi": "An toàn mạng liên quan đến tất cả mọi người."
+      },
+      {
+        "id": "hsk4-02-09",
+        "word": "普遍",
+        "pos": "tính từ",
+        "ipa": "pǔ biàn",
+        "cefr": "HSK4",
+        "vi": "phổ biến, rộng khắp",
+        "definition": "Hán–Việt: phổ biến",
+        "example": "移动支付在中国非常普遍。",
+        "exampleVi": "Thanh toán di động rất phổ biến ở Trung Quốc."
+      },
+      {
+        "id": "hsk4-02-10",
+        "word": "效率",
+        "pos": "danh từ",
+        "ipa": "xiào lǜ",
+        "cefr": "HSK4",
+        "vi": "hiệu suất, hiệu quả",
+        "definition": "Hán–Việt: hiệu suất",
+        "example": "用间隔重复法能大大提高效率。",
+        "exampleVi": "Dùng phương pháp lặp lại ngắt quãng nâng cao hiệu suất rõ rệt."
+      }
+    ]
+  },
+  {
+    "id": "hsk4-03",
+    "level": "HSK4",
+    "title": "Tư duy, Lập luận & Tranh luận",
+    "titleEn": "思维与观点",
+    "icon": "🧠",
+    "words": [
+      {
+        "id": "hsk4-03-01",
+        "word": "看法",
+        "pos": "danh từ",
+        "ipa": "kàn fǎ",
+        "cefr": "HSK4",
+        "vi": "quan điểm, cách nhìn",
+        "definition": "Hán–Việt: khán pháp",
+        "example": "关于这件事，你有什么看法？",
+        "exampleVi": "Về chuyện này, bạn có quan điểm gì?"
+      },
+      {
+        "id": "hsk4-03-02",
+        "word": "观点",
+        "pos": "danh từ",
+        "ipa": "guān diǎn",
+        "cefr": "HSK4",
+        "vi": "quan điểm, lập trường",
+        "definition": "Hán–Việt: quan điểm",
+        "example": "我非常赞同你的观点。",
+        "exampleVi": "Tôi rất tán đồng quan điểm của bạn."
+      },
+      {
+        "id": "hsk4-03-03",
+        "word": "原因",
+        "pos": "danh từ",
+        "ipa": "yuán yīn",
+        "cefr": "HSK4",
+        "vi": "nguyên nhân",
+        "definition": "Hán–Việt: nguyên nhân",
+        "example": "我们要先找到问题的根本原因。",
+        "exampleVi": "Chúng ta phải tìm nguyên nhân gốc rễ của vấn đề trước."
+      },
+      {
+        "id": "hsk4-03-04",
+        "word": "结果",
+        "pos": "danh từ",
+        "ipa": "jié guǒ",
+        "cefr": "HSK4",
+        "vi": "kết quả",
+        "definition": "Hán–Việt: kết quả",
+        "example": "不管结果如何，努力就不会后悔。",
+        "exampleVi": "Bất kể kết quả ra sao, nỗ lực rồi sẽ không hối hận."
+      },
+      {
+        "id": "hsk4-03-05",
+        "word": "证明",
+        "pos": "động từ",
+        "ipa": "zhèng míng",
+        "cefr": "HSK4",
+        "vi": "chứng minh",
+        "definition": "Hán–Việt: chứng minh",
+        "example": "事实证明这个方法是正确的。",
+        "exampleVi": "Thực tế chứng minh phương pháp này là đúng."
+      },
+      {
+        "id": "hsk4-03-06",
+        "word": "解释",
+        "pos": "động từ",
+        "ipa": "jiě shì",
+        "cefr": "HSK4",
+        "vi": "giải thích",
+        "definition": "Hán–Việt: giải thích",
+        "example": "请你详细解释一下这个语法。",
+        "exampleVi": "Bạn hãy giải thích chi tiết ngữ pháp này giúp tôi."
+      },
+      {
+        "id": "hsk4-03-07",
+        "word": "讨论",
+        "pos": "động từ",
+        "ipa": "tǎo lùn",
+        "cefr": "HSK4",
+        "vi": "thảo luận",
+        "definition": "Hán–Việt: thảo luận",
+        "example": "大家正在热烈讨论新方案。",
+        "exampleVi": "Mọi người đang sôi nổi thảo luận phương án mới."
+      },
+      {
+        "id": "hsk4-03-08",
+        "word": "总结",
+        "pos": "động từ",
+        "ipa": "zǒng jié",
+        "cefr": "HSK4",
+        "vi": "tổng kết, đúc kết",
+        "definition": "Hán–Việt: tổng kết",
+        "example": "每学完一课都要及时总结。",
+        "exampleVi": "Mỗi khi học xong một bài đều cần tổng kết kịp thời."
+      },
+      {
+        "id": "hsk4-03-09",
+        "word": "判断",
+        "pos": "động từ",
+        "ipa": "pàn duàn",
+        "cefr": "HSK4",
+        "vi": "phán đoán, đánh giá",
+        "definition": "Hán–Việt: phán đoán",
+        "example": "根据语境就能判断词义。",
+        "exampleVi": "Dựa vào ngữ cảnh là có thể phán đoán nghĩa của từ."
+      },
+      {
+        "id": "hsk4-03-10",
+        "word": "关键",
+        "pos": "danh từ",
+        "ipa": "guān jiàn",
+        "cefr": "HSK4",
+        "vi": "then chốt, mấu chốt",
+        "definition": "Hán–Việt: quan kiện",
+        "example": "多听多读是突破阅读的关键。",
+        "exampleVi": "Nghe nhiều đọc nhiều là chìa khóa bứt phá kỹ năng đọc."
+      }
+    ]
+  },
+  {
+    "id": "hsk4-04",
+    "level": "HSK4",
+    "title": "Liên từ học thuật & Cấu trúc ghép",
+    "titleEn": "连词与复句",
+    "icon": "🔗",
+    "words": [
+      {
+        "id": "hsk4-04-01",
+        "word": "虽然",
+        "pos": "liên từ",
+        "ipa": "suī rán",
+        "cefr": "HSK4",
+        "vi": "mặc dù",
+        "definition": "Hán–Việt: tuy nhiên",
+        "example": "虽然路很远，但是风景很美。",
+        "exampleVi": "Mặc dù đường rất xa nhưng phong cảnh rất đẹp."
+      },
+      {
+        "id": "hsk4-04-02",
+        "word": "不但",
+        "pos": "liên từ",
+        "ipa": "bú dàn",
+        "cefr": "HSK4",
+        "vi": "không những",
+        "definition": "Hán–Việt: bất đãn",
+        "example": "她不但会说汉语，而且写得很漂亮。",
+        "exampleVi": "Cô ấy không những biết nói tiếng Hán mà viết còn rất đẹp."
+      },
+      {
+        "id": "hsk4-04-03",
+        "word": "而且",
+        "pos": "liên từ",
+        "ipa": "ér qiě",
+        "cefr": "HSK4",
+        "vi": "mà còn",
+        "definition": "Hán–Việt: nhi thả",
+        "example": "这个软件免费而且非常好用。",
+        "exampleVi": "Ứng dụng này miễn phí mà lại cực kỳ dễ dùng."
+      },
+      {
+        "id": "hsk4-04-04",
+        "word": "只要",
+        "pos": "liên từ",
+        "ipa": "zhǐ yào",
+        "cefr": "HSK4",
+        "vi": "chỉ cần",
+        "definition": "Hán–Việt: chỉ yếu",
+        "example": "只要每天坚持，就一定能进步。",
+        "exampleVi": "Chỉ cần kiên trì mỗi ngày thì chắc chắn tiến bộ."
+      },
+      {
+        "id": "hsk4-04-05",
+        "word": "只有",
+        "pos": "liên từ",
+        "ipa": "zhǐ yǒu",
+        "cefr": "HSK4",
+        "vi": "chỉ có… mới…",
+        "definition": "Hán–Việt: chỉ hữu",
+        "example": "只有多练习，才能说得流利。",
+        "exampleVi": "Chỉ có luyện tập nhiều mới nói trôi chảy được."
+      },
+      {
+        "id": "hsk4-04-06",
+        "word": "即使",
+        "pos": "liên từ",
+        "ipa": "jí shǐ",
+        "cefr": "HSK4",
+        "vi": "cho dù, ngay cả khi",
+        "definition": "Hán–Việt: tức sử",
+        "example": "即使遇到困难，我们也不要放弃。",
+        "exampleVi": "Cho dù gặp khó khăn, chúng ta cũng đừng bỏ cuộc."
+      },
+      {
+        "id": "hsk4-04-07",
+        "word": "既然",
+        "pos": "liên từ",
+        "ipa": "jì rán",
+        "cefr": "HSK4",
+        "vi": "đã… thì…",
+        "definition": "Hán–Việt: ký nhiên",
+        "example": "既然开始了，就要坚持到底。",
+        "exampleVi": "Đã bắt đầu rồi thì phải kiên trì đến cùng."
+      },
+      {
+        "id": "hsk4-04-08",
+        "word": "无论",
+        "pos": "liên từ",
+        "ipa": "wú lùn",
+        "cefr": "HSK4",
+        "vi": "bất kể, dù cho",
+        "definition": "Hán–Việt: vô luận",
+        "example": "无论多忙，我每天都背十个词。",
+        "exampleVi": "Bất kể bận đến đâu, mỗi ngày tôi đều học 10 từ."
+      },
+      {
+        "id": "hsk4-04-09",
+        "word": "因此",
+        "pos": "liên từ",
+        "ipa": "yīn cǐ",
+        "cefr": "HSK4",
+        "vi": "do đó, vì thế",
+        "definition": "Hán–Việt: nhân thử",
+        "example": "他非常努力，因此获得了奖学金。",
+        "exampleVi": "Anh ấy rất nỗ lực, do đó nhận được học bổng."
+      },
+      {
+        "id": "hsk4-04-10",
+        "word": "然而",
+        "pos": "liên từ",
+        "ipa": "rán ér",
+        "cefr": "HSK4",
+        "vi": "tuy nhiên",
+        "definition": "Hán–Việt: nhiên nhi",
+        "example": "计划很完美，然而执行起来并不容易。",
+        "exampleVi": "Kế hoạch rất hoàn hảo, tuy nhiên thực hiện không hề dễ."
+      }
+    ]
+  },
+  {
+    "id": "hsk4-05",
+    "level": "HSK4",
+    "title": "Tâm lý, Phẩm chất & Giao tiếp tinh tế",
+    "titleEn": "性格与修养",
+    "icon": "✨",
+    "words": [
+      {
+        "id": "hsk4-05-01",
+        "word": "耐心",
+        "pos": "tính từ",
+        "ipa": "nài xīn",
+        "cefr": "HSK4",
+        "vi": "kiên nhẫn",
+        "definition": "Hán–Việt: nại tâm",
+        "example": "学语言最重要的是保持耐心。",
+        "exampleVi": "Học ngôn ngữ quan trọng nhất là giữ sự kiên nhẫn."
+      },
+      {
+        "id": "hsk4-05-02",
+        "word": "勇敢",
+        "pos": "tính từ",
+        "ipa": "yǒng gǎn",
+        "cefr": "HSK4",
+        "vi": "dũng cảm",
+        "definition": "Hán–Việt: dũng cảm",
+        "example": "要勇敢地开口说中文。",
+        "exampleVi": "Hãy dũng cảm mở miệng nói tiếng Trung."
+      },
+      {
+        "id": "hsk4-05-03",
+        "word": "诚实",
+        "pos": "tính từ",
+        "ipa": "chéng shí",
+        "cefr": "HSK4",
+        "vi": "trung thực, thật thà",
+        "definition": "Hán–Việt: thành thực",
+        "example": "诚实是最宝贵的品质。",
+        "exampleVi": "Trung thực là phẩm chất quý giá nhất."
+      },
+      {
+        "id": "hsk4-05-04",
+        "word": "谦虚",
+        "pos": "tính từ",
+        "ipa": "qiān xū",
+        "cefr": "HSK4",
+        "vi": "khiêm tốn",
+        "definition": "Hán–Việt: khiêm hư",
+        "example": "他虽然很优秀，却一直很谦虚。",
+        "exampleVi": "Dù rất xuất sắc nhưng anh ấy luôn khiêm tốn."
+      },
+      {
+        "id": "hsk4-05-05",
+        "word": "自信",
+        "pos": "tính từ",
+        "ipa": "zì xìn",
+        "cefr": "HSK4",
+        "vi": "tự tin",
+        "definition": "Hán–Việt: tự tín",
+        "example": "多练习能让你在面试时更自信。",
+        "exampleVi": "Luyện tập nhiều giúp bạn tự tin hơn khi phỏng vấn."
+      },
+      {
+        "id": "hsk4-05-06",
+        "word": "感动",
+        "pos": "động từ",
+        "ipa": "gǎn dòng",
+        "cefr": "HSK4",
+        "vi": "cảm động",
+        "definition": "Hán–Việt: cảm động",
+        "example": "这部电影的故事让人非常感动。",
+        "exampleVi": "Câu chuyện của bộ phim này khiến người xem vô cùng cảm động."
+      },
+      {
+        "id": "hsk4-05-07",
+        "word": "尊重",
+        "pos": "động từ",
+        "ipa": "zūn zhòng",
+        "cefr": "HSK4",
+        "vi": "tôn trọng",
+        "definition": "Hán–Việt: tôn trọng",
+        "example": "我们要尊重不同的文化习俗。",
+        "exampleVi": "Chúng ta cần tôn trọng các phong tục văn hóa khác nhau."
+      },
+      {
+        "id": "hsk4-05-08",
+        "word": "适应",
+        "pos": "động từ",
+        "ipa": "shì yìng",
+        "cefr": "HSK4",
+        "vi": "thích nghi",
+        "definition": "Hán–Việt: thích ứng",
+        "example": "他很快就适应了新环境。",
+        "exampleVi": "Anh ấy rất nhanh đã thích nghi với môi trường mới."
+      },
+      {
+        "id": "hsk4-05-09",
+        "word": "积极",
+        "pos": "tính từ",
+        "ipa": "jī jí",
+        "cefr": "HSK4",
+        "vi": "tích cực, chủ động",
+        "definition": "Hán–Việt: tích cực",
+        "example": "保持积极的心态面对每一天。",
+        "exampleVi": "Giữ tâm thế tích cực đón nhận mỗi ngày."
+      },
+      {
+        "id": "hsk4-05-10",
+        "word": "坚持",
+        "pos": "động từ",
+        "ipa": "jiān chí",
+        "cefr": "HSK4",
+        "vi": "kiên trì",
+        "definition": "Hán–Việt: kiên trì",
+        "example": "坚持每天打卡，三个月见效！",
+        "exampleVi": "Kiên trì điểm danh mỗi ngày, ba tháng sẽ thấy hiệu quả!"
+      }
+    ]
+  },
+  {
+    "id": "hsk4-06",
+    "level": "HSK4",
+    "title": "Cố đô, Kiến trúc & Di sản Trung Hoa",
+    "titleEn": "古迹与名胜",
+    "icon": "🏯",
+    "words": [
+      {
+        "id": "hsk4-06-01",
+        "word": "长城",
+        "pos": "danh từ",
+        "ipa": "Cháng chéng",
+        "cefr": "HSK4",
+        "vi": "Vạn Lý Trường Thành",
+        "definition": "Hán–Việt: Trường Thành",
+        "example": "不到长城非好汉。",
+        "exampleVi": "Bất đáo Trường Thành phi hảo hán (Chưa đến Trường Thành chưa phải hảo hán)."
+      },
+      {
+        "id": "hsk4-06-02",
+        "word": "故宫",
+        "pos": "danh từ",
+        "ipa": "Gù gōng",
+        "cefr": "HSK4",
+        "vi": "Tử Cấm Thành (Cố Cung)",
+        "definition": "Hán–Việt: Cố Cung",
+        "example": "北京故宫的建筑非常宏伟。",
+        "exampleVi": "Kiến trúc Cố Cung Bắc Kinh vô cùng tráng lệ."
+      },
+      {
+        "id": "hsk4-06-03",
+        "word": "风景",
+        "pos": "danh từ",
+        "ipa": "fēng jǐng",
+        "cefr": "HSK4",
+        "vi": "phong cảnh",
+        "definition": "Hán–Việt: phong cảnh",
+        "example": "西湖的风景如诗如画。",
+        "exampleVi": "Phong cảnh Tây Hồ đẹp như tranh vẽ."
+      },
+      {
+        "id": "hsk4-06-04",
+        "word": "传统",
+        "pos": "danh từ",
+        "ipa": "chuán tǒng",
+        "cefr": "HSK4",
+        "vi": "truyền thống",
+        "definition": "Hán–Việt: truyền thống",
+        "example": "春节是中国最重要的传统节日。",
+        "exampleVi": "Tết Nguyên Đán là lễ hội truyền thống quan trọng nhất Trung Quốc."
+      },
+      {
+        "id": "hsk4-06-05",
+        "word": "艺术",
+        "pos": "danh từ",
+        "ipa": "yì shù",
+        "cefr": "HSK4",
+        "vi": "nghệ thuật",
+        "definition": "Hán–Việt: nghệ thuật",
+        "example": "中国书法是一门古老的艺术。",
+        "exampleVi": "Thư pháp Trung Quốc là một môn nghệ thuật lâu đời."
+      },
+      {
+        "id": "hsk4-06-06",
+        "word": "著名",
+        "pos": "tính từ",
+        "ipa": "zhù míng",
+        "cefr": "HSK4",
+        "vi": "nổi tiếng",
+        "definition": "Hán–Việt: trứ danh",
+        "example": "苏州以古典园林而著名。",
+        "exampleVi": "Tô Châu nổi tiếng với các khu vườn cổ điển."
+      },
+      {
+        "id": "hsk4-06-07",
+        "word": "丰富",
+        "pos": "tính từ",
+        "ipa": "fēng fù",
+        "cefr": "HSK4",
+        "vi": "phong phú",
+        "definition": "Hán–Việt: phong phú",
+        "example": "中华美食种类非常丰富。",
+        "exampleVi": "Ẩm thực Trung Hoa vô cùng phong phú đa dạng."
+      },
+      {
+        "id": "hsk4-06-08",
+        "word": "印象",
+        "pos": "danh từ",
+        "ipa": "yìn xiàng",
+        "cefr": "HSK4",
+        "vi": "ấn tượng",
+        "definition": "Hán–Việt: ấn tượng",
+        "example": "江南古镇给我留下了深刻印象。",
+        "exampleVi": "Cổ trấn Giang Nam để lại cho tôi ấn tượng sâu sắc."
+      },
+      {
+        "id": "hsk4-06-09",
+        "word": "体验",
+        "pos": "động từ",
+        "ipa": "tǐ yàn",
+        "cefr": "HSK4",
+        "vi": "trải nghiệm",
+        "definition": "Hán–Việt: thể nghiệm",
+        "example": "我想亲自体验一次中国茶道。",
+        "exampleVi": "Tôi muốn tự mình trải nghiệm trà đạo Trung Hoa một lần."
+      },
+      {
+        "id": "hsk4-06-10",
+        "word": "值得",
+        "pos": "động từ",
+        "ipa": "zhí dé",
+        "cefr": "HSK4",
+        "vi": "đáng, xứng đáng",
+        "definition": "Hán–Việt: trị đắc",
+        "example": "这个地方非常值得一看。",
+        "exampleVi": "Nơi này rất đáng để ghé thăm một lần."
+      }
+    ]
+  }
+]
