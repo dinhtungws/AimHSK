@@ -1,13 +1,17 @@
 /** Xử lý chuỗi cho các bài tập (chuẩn hoá đáp án, tạo câu điền khuyết). */
 
-/** Chuẩn hoá để so sánh đáp án người dùng gõ: bỏ hoa/thường, dấu câu thừa, khoảng trắng. */
+const HAS_CJK = /[\u4e00-\u9fff]/;
+
+/** Chuẩn hoá để so sánh đáp án người dùng gõ: bỏ hoa/thường, dấu câu thừa, khoảng trắng (giữ nguyên chữ Hán). */
 export function normalizeAnswer(value: string): string {
-  return value
+  const cleaned = value
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
-    .replace(/[^a-z0-9' ]+/g, " ")
+    .replace(/[^a-z0-9'\u4e00-\u9fff ]+/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+  // Tiếng Trung không có khoảng trắng giữa các từ → bỏ hết khoảng trắng để so khớp
+  return HAS_CJK.test(cleaned) ? cleaned.replace(/\s+/g, "") : cleaned;
 }
 
 export function isSameAnswer(input: string, expected: string): boolean {
@@ -51,9 +55,27 @@ export function makeCloze(sentence: string, word: string): Cloze | null {
   };
 }
 
-/** Tách câu thành các từ (giữ nguyên dấu câu dính vào từ) để làm bài ghép câu. */
+/**
+ * Tách câu thành các từ để làm bài ghép câu.
+ * - Tiếng Trung (không có khoảng trắng): tách theo từ bằng Intl.Segmenter (zh-CN), bỏ dấu câu;
+ *   nếu trình duyệt không hỗ trợ thì tách từng chữ Hán.
+ * - Ngôn ngữ khác: tách theo khoảng trắng.
+ */
 export function splitWords(sentence: string): string[] {
-  return sentence.trim().split(/\s+/).filter(Boolean);
+  const text = sentence.trim();
+  if (HAS_CJK.test(text)) {
+    const SegmenterCtor = (Intl as unknown as { Segmenter?: new (l: string, o: { granularity: string }) => { segment(s: string): Iterable<{ segment: string; isWordLike?: boolean }> } }).Segmenter;
+    if (SegmenterCtor) {
+      const parts: string[] = [];
+      for (const seg of new SegmenterCtor("zh-CN", { granularity: "word" }).segment(text)) {
+        const piece = seg.segment.trim();
+        if (piece && HAS_CJK.test(piece)) parts.push(piece);
+      }
+      if (parts.length >= 2) return parts;
+    }
+    return Array.from(text).filter((ch) => HAS_CJK.test(ch));
+  }
+  return text.split(/\s+/).filter(Boolean);
 }
 
 /** Gợi ý: hiển thị n chữ cái đầu, còn lại là dấu gạch. */
