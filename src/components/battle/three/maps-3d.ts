@@ -254,7 +254,7 @@ function addVictorianLamp3D(parent: THREE.Group, tc: ToonContext, x: number, z: 
 function addOakBarrel3D(parent: THREE.Group, tc: ToonContext, x: number, z: number): void {
   const g = new THREE.Group();
   g.position.set(x, 0, z);
-  addToonMesh(g, new THREE.CylinderGeometry(0.27, 0.27, 0.64, 12), tc.toon(0x8b5a2b), tc, {
+  addToonMesh(g, new THREE.CylinderGeometry(0.27, 0.27, 0.64, 12), tc.toon(0xb91c1c), tc, {
     position: [0, 0.32, 0],
     outline: 1.08,
   });
@@ -394,7 +394,7 @@ function buildCotswolds3D(tc: ToonContext): BuiltMap3D {
   abbey.position.set(0, 0, -4.5);
   const honeyStone = tc.toon(0xc8b594);
   const stoneShadow = tc.toon(0x9e8c6e);
-  const roofSlate = tc.toon(0x475569);
+  const roofSlate = tc.toon(0xd99a26);
 
   addToonMesh(abbey, new THREE.BoxGeometry(5.6, 0.24, 1.7), stoneShadow, tc, { position: [0, 0.12, 0.1], outline: 1.03 });
   addToonMesh(abbey, new THREE.BoxGeometry(1.1, 3.6, 0.9), honeyStone, tc, { position: [-1.55, 1.92, 0], outline: 1.04 });
@@ -616,7 +616,7 @@ function buildLondonThames3D(tc: ToonContext): BuiltMap3D {
   bigBen.position.set(0, 0, -6.2);
   const sandstone = tc.toon(0xd6be8f);
   const sandDark = tc.toon(0xb49866);
-  const spireMat = tc.toon(0x334155);
+  const spireMat = tc.toon(0xb45309);
   const goldMat = tc.toon(0xf59e0b);
 
   addToonMesh(bigBen, new THREE.BoxGeometry(2.05, 4.4, 1.95), sandstone, tc, { position: [0, 2.2, 0], outline: 1.035 });

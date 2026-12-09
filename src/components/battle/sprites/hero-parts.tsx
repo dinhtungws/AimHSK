@@ -415,7 +415,7 @@ export function HeroHead({ heroId, isKo, uid }: { heroId: HeroId; isKo: boolean;
           />
           <path
             d="M42 30 L45 14 Q60 11 75 14 L78 30 Q60 33 42 30 Z"
-            fill="#1D4ED8"
+            fill="#115E59"
             stroke={INK}
             strokeWidth="2.1"
             strokeLinejoin="round"
@@ -435,7 +435,7 @@ export function HeroHead({ heroId, isKo, uid }: { heroId: HeroId; isKo: boolean;
           />
           <path
             d="M42 39 C43 30 51 26 62 27 C72 27 78 32 79 38 C74 35 70 35 67 39 L63 34 L55 40 L51 35 L46 42 Z"
-            fill="#312E81"
+            fill="#BE123C"
             stroke={INK}
             strokeWidth="1.4"
             strokeLinejoin="round"
@@ -451,7 +451,7 @@ export function HeroHead({ heroId, isKo, uid }: { heroId: HeroId; isKo: boolean;
           />
           <path
             d="M42 30 C44 19 52 9 59 4 C66 11 72 20 78 29 C67 32 53 32 42 30 Z"
-            fill="#312E81"
+            fill="#BE123C"
             stroke={INK}
             strokeWidth="2.1"
             strokeLinejoin="round"

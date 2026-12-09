@@ -94,8 +94,8 @@ function buildCape(parent: THREE.Group, heroId: HeroId, tc: ToonContext): void {
   const colorMap: Record<HeroId, number> = {
     knight: 0xb91c1c,   // Áo choàng nhung đỏ Hoàng Gia Anh
     axe: 0x1e4d3b,      // Choàng xanh cao nguyên Scotland
-    assassin: 0x1d4ed8, // Choàng xanh hoàng gia Ngự Lâm Quân
-    mage: 0x312e81,     // Choàng học viện xanh indigo Oxford
+    assassin: 0x115e59, // Choàng xanh hoàng gia Ngự Lâm Quân
+    mage: 0xbe123c,     // Choàng học viện xanh indigo Oxford
   };
   const capeGeo = makeExtruded(
     [
@@ -209,7 +209,7 @@ function buildTorso(bodyPivot: THREE.Group, heroId: HeroId, tc: ToonContext): vo
 
   if (heroId === "assassin") {
     // Kiếm sĩ Ngự Lâm Quân: áo choàng xanh hoàng gia + cổ áo ren trắng + dây lưng đỏ thẫm
-    addToonMesh(bodyPivot, new THREE.CylinderGeometry(0.27, 0.33, 0.52, 16), tc.toon(0x1d4ed8), tc, {
+    addToonMesh(bodyPivot, new THREE.CylinderGeometry(0.27, 0.33, 0.52, 16), tc.toon(0x115e59), tc, {
       position: [0, 0.63, 0],
       outline: 1.06,
     });
@@ -229,7 +229,7 @@ function buildTorso(bodyPivot: THREE.Group, heroId: HeroId, tc: ToonContext): vo
       outline: false,
     });
     // Dải lụa đỏ quấn eo
-    addToonMesh(bodyPivot, new THREE.CylinderGeometry(0.326, 0.336, 0.09, 16), tc.toon(0xdc2626), tc, {
+    addToonMesh(bodyPivot, new THREE.CylinderGeometry(0.326, 0.336, 0.09, 16), tc.toon(0xc4241e), tc, {
       position: [0, 0.44, 0],
       outline: 1.04,
     });
@@ -294,7 +294,7 @@ function buildHead(
       [-0.54, 0.82, 0.11],
     ];
     for (const [px, py, pr] of plumePts) {
-      addToonMesh(headPivot, new THREE.SphereGeometry(pr, 12, 10), tc.toon(0xdc2626), tc, {
+      addToonMesh(headPivot, new THREE.SphereGeometry(pr, 12, 10), tc.toon(0xc4241e), tc, {
         position: [px, py, 0],
         scale: [1.15, 0.92, 0.78],
         outline: 1.09,
@@ -381,12 +381,12 @@ function buildHead(
       outline: [1.035, 1.32, 1.035],
     });
     // Thân mũ trụ tròn + dải băng đỏ-vàng
-    addToonMesh(headPivot, new THREE.CylinderGeometry(0.43, 0.47, 0.36, 20), tc.toon(0x1d4ed8), tc, {
+    addToonMesh(headPivot, new THREE.CylinderGeometry(0.43, 0.47, 0.36, 20), tc.toon(0x115e59), tc, {
       position: [-0.02, 0.86, 0],
       rotation: [0.1, 0, 0.06],
       outline: 1.055,
     });
-    addToonMesh(headPivot, new THREE.CylinderGeometry(0.468, 0.478, 0.1, 20), tc.toon(0xdc2626), tc, {
+    addToonMesh(headPivot, new THREE.CylinderGeometry(0.468, 0.478, 0.1, 20), tc.toon(0xc4241e), tc, {
       position: [-0.02, 0.72, 0],
       rotation: [0.1, 0, 0.06],
       outline: false,
@@ -416,7 +416,7 @@ function buildHead(
   addToonMesh(
     headPivot,
     new THREE.SphereGeometry(0.465, 18, 14, Math.PI * 0.3, Math.PI * 1.4, 0, Math.PI * 0.72),
-    tc.toon(0x312e81),
+    tc.toon(0xbe123c),
     tc,
     { position: [-0.03, 0.4, 0], outline: 1.04 },
   );
@@ -431,12 +431,12 @@ function buildHead(
     position: [-0.02, 0.76, 0],
     outline: 1.04,
   });
-  addToonMesh(headPivot, new THREE.BoxGeometry(0.08, 0.13, 0.15), tc.toon(0xdc2626), tc, {
+  addToonMesh(headPivot, new THREE.BoxGeometry(0.08, 0.13, 0.15), tc.toon(0xc4241e), tc, {
     position: [0.46, 0.76, 0],
     outline: 1.1,
   });
   // Chóp nón phù thủy nhọn cong nhẹ + ngôi sao vàng nhỏ
-  addToonMesh(headPivot, new THREE.ConeGeometry(0.45, 0.74, 18), tc.toon(0x312e81), tc, {
+  addToonMesh(headPivot, new THREE.ConeGeometry(0.45, 0.74, 18), tc.toon(0xbe123c), tc, {
     position: [-0.07, 1.15, 0],
     rotation: [0, 0, 0.18],
     outline: 1.06,

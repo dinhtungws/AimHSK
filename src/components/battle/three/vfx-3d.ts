@@ -30,10 +30,10 @@ interface SlashEffect3D {
 }
 
 const AMBIENT_HEX: Record<CefrLevel, number[]> = {
-  HSK1: [0xfde68a, 0xfbbf24, 0xfca5a5, 0xffffff, 0x86efac], // Lá sồi thu vàng & hạt bồ công anh Cotswolds
-  HSK2: [0xfef08a, 0xffffff, 0x93c5fd],                     // Tia nắng hoàng hôn sông Thames
-  HSK3: [0xfef08a, 0xf59e0b, 0xfdba74],                     // Bụi nến vàng ấm thư viện Oxford
-  HSK4: [0xfef9c3, 0x93c5fd, 0xfde047, 0xffffff],           // Ánh sao & bông tuyết đỉnh Alps
+  HSK1: [0x86efac, 0x34d399, 0xffffff, 0xfef08a, 0x6ee7b7], // Lá trúc xanh ngọc & mây Cổ Trấn Giang Nam
+  HSK2: [0xfb923c, 0xfacc15, 0xf87171, 0xfef08a],           // Đốm lửa đèn lồng Phố Đêm Trường An
+  HSK3: [0xf9a8d4, 0xfbcfe8, 0xfde68a, 0xffffff],           // Cánh hoa đào & sương Hồ Tây
+  HSK4: [0xfacc15, 0xef4444, 0xfde047, 0xfef3c7],           // Ánh kim lưu ly & lá phong Tử Cấm Thành
 };
 
 const CONFETTI_HEX = [0xfacc15, 0xfb7185, 0x34d399, 0x60a5fa, 0xf97316, 0xfaf6ee];
