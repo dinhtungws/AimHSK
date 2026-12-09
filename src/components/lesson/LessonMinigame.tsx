@@ -1,6 +1,6 @@
 "use client";
 
-import { Minigame3DStage } from "./Minigame3DStage";
+import { Minigame25DStage } from "./Minigame25DStage";
 
 export type MinigameMode = "quiz" | "typing" | "cloze" | "listen";
 
@@ -56,7 +56,7 @@ export function LessonMinigame({ mode, score, total, outcome, stepKey }: LessonM
         </span>
       </div>
 
-      <Minigame3DStage mode={mode} score={score} total={total} outcome={outcome} stepKey={stepKey} />
+      <Minigame25DStage mode={mode} score={score} total={total} outcome={outcome} stepKey={stepKey} />
 
       <p className="mt-1.5 text-center text-[11px] font-medium text-muted">
         {outcome === "correct" ? "✨ Tuyệt vời! +1 " + info.unit : outcome === "wrong" ? "Thử lại ở câu tiếp theo nhé!" : info.hint}
