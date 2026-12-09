@@ -325,14 +325,14 @@ export function SettingsForm({
                 variant={accent === "en-US" ? "primary" : "secondary"}
                 onClick={() => setAccent("en-US")}
               >
-                🇺🇸 Mỹ (US)
+                🇨🇳 Phổ Thông (Đại Lục)
               </Button>
               <Button
                 size="sm"
                 variant={accent === "en-GB" ? "primary" : "secondary"}
                 onClick={() => setAccent("en-GB")}
               >
-                🇬🇧 Anh (UK)
+                🇹🇼 Đài Loan (Quốc Ngữ)
               </Button>
             </div>
           </div>
