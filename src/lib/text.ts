@@ -30,6 +30,15 @@ export interface Cloze {
  * Trả về null nếu không tìm thấy từ trong câu.
  */
 export function makeCloze(sentence: string, word: string): Cloze | null {
+  if (/[\u4e00-\u9fff]/.test(word)) {
+    const idx = sentence.indexOf(word);
+    if (idx === -1) return null;
+    const blank = "____";
+    return {
+      text: sentence.slice(0, idx) + blank + sentence.slice(idx + word.length),
+      answer: word,
+    };
+  }
   const base = escapeRegExp(word);
   const stem = word.length > 3 ? escapeRegExp(word.slice(0, -1)) : base;
   const pattern = new RegExp(`\\b(${base}\\w*|${stem}(?:ies|ied|ing|ed|es|s)?)\\b`, "i");
