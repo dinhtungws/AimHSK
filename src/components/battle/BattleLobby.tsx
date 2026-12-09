@@ -10,7 +10,8 @@ import type { CefrLevel } from "@/types/content";
 import { ARENA_FLAT_DAMAGE, BATTLE_HEROES, BATTLE_MAPS, pickOpponentHero } from "./battle-data";
 import { playSkillSfx } from "./battle-sfx";
 import { MAP_BGM_TRACKS } from "./bgm-tracks";
-import { BattleSceneStacked } from "./stacked/BattleSceneStacked";
+import { ChibiFighter } from "./sprites/ChibiFighter";
+import { BattleScene3D } from "./three/BattleScene3D";
 import type { ActiveTurnFx, BattleHero, FighterState } from "./types";
 
 interface BattleLobbyProps {
@@ -161,7 +162,7 @@ export function BattleLobby({
         </div>
 
         <div className="relative aspect-[16/9] max-h-[380px] w-full overflow-hidden bg-emerald-950">
-          <BattleSceneStacked
+          <BattleScene3D
             level={level}
             playerHeroId={hero.id}
             opponentHeroId={opponent.id}
@@ -172,7 +173,6 @@ export function BattleLobby({
             playerDashingIn={previewDash}
             opponentDashingIn={false}
             activeVfx={previewVfx}
-            orbitTurn={orbitTurn}
             className="absolute inset-0 h-full w-full"
           />
         </div>
@@ -279,13 +279,11 @@ export function BattleLobby({
               >
                 <div>
                   <div className="relative flex h-28 items-center justify-center overflow-hidden rounded-xl border-2 border-ink/20 bg-paper">
-                    <img
-                      src={`/sprites/stacked/portraits/${item.id}.png`}
-                      alt={item.name}
-                      width={112}
-                      height={112}
-                      style={{ imageRendering: "pixelated" }}
-                      className="h-24 w-24 object-contain transition-transform duration-200 group-hover:scale-110"
+                    <ChibiFighter
+                      heroId={item.id}
+                      state={selected ? "victory" : "idle"}
+                      facing="right"
+                      className="h-24 w-24 transition-transform duration-200 group-hover:scale-110"
                     />
                   </div>
 
